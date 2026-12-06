@@ -1,0 +1,1626 @@
+﻿[
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_arnpvp_hat_01_v01_Desc_C",
+    "LocalizedName": "Triumphant Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_arnpvp_hat_01_v01_desc.BP_ipg_arnpvp_hat_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_arnpvp_hat_01_v02_IconInv.ipg_arnpvp_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_arnpvp_hat_01_v03_Desc_C",
+    "LocalizedName": "Fallen Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_arnpvp_hat_01_v03_desc.BP_ipg_arnpvp_hat_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_arnpvp_hat_01_v03_IconInv.ipg_arnpvp_hat_01_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_arnqst_hat_01_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) ARNQST Hat 01",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_arnqst_hat_01_desc.BP_ipg_arnqst_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_arnqst_hat_01_IconInv.ipg_arnqst_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_arnrac_hat_01_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) ARNRAC Hat 01",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_arnrac_hat_01_desc.BP_ipg_arnrac_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_arnrac_hat_01_IconInv.ipg_arnrac_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_atr_hat_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_atr_hat_01_desc.BP_ipg_atr_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_atr_hat_01_IconInv.ipg_atr_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_bdu_hat_01_Desc_C",
+    "LocalizedName": "Hat of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_bdu_hat_01_desc.BP_ipg_bdu_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_bdu_hat_01_IconInv.ipg_bdu_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_bel_hat_01_Desc_C",
+    "LocalizedName": "Belle's Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_bel_hat_01_desc.BP_ipg_bel_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_bel_hat_01_IconInv.ipg_bel_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_bhu_hat_01_Desc_C",
+    "LocalizedName": "Boarhunter Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_bhu_hat_01_desc.BP_ipg_bhu_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_bhu_hat_01_IconInv.ipg_bhu_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_bic_hat_01_Desc_C",
+    "LocalizedName": "Tundra Wanderer Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_bic_hat_01_desc.BP_ipg_bic_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_bic_hat_01_IconInv.ipg_bic_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_bkt_hat_01_Desc_C",
+    "LocalizedName": "Beyond the Pail Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_bkt_hat_01_desc.BP_ipg_bkt_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_bkt_hat_01_IconInv.ipg_bkt_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_brd_hat_01_Desc_C",
+    "LocalizedName": "Maestro Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_brd_hat_01_desc.BP_ipg_brd_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_brd_hat_01_IconInv.ipg_brd_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_bry_hat_01_Desc_C",
+    "LocalizedName": "Briggsy's Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_bry_hat_01_desc.BP_ipg_bry_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_bry_hat_01_IconInv.ipg_bry_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_bwb_hat_01_Desc_C",
+    "LocalizedName": "Crested Hat of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_bwb_hat_01_desc.BP_ipg_bwb_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_bwb_hat_01_IconInv.ipg_bwb_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_bwy_hat_01_Desc_C",
+    "LocalizedName": "Spirit of Blackwyche Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_bwy_hat_01_desc.BP_ipg_bwy_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_bwy_hat_01_IconInv.ipg_bwy_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_can_hat_01_Desc_C",
+    "LocalizedName": "Blasted Cannoneer Goggles",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_can_hat_01_desc.BP_ipg_can_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_can_hat_01_IconInv.ipg_can_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_cap_rwd_hat_01_Desc_C",
+    "LocalizedName": "Legendary Seafarer Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_cap_rwd_hat_01_desc.BP_ipg_cap_rwd_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_cap_rwd_hat_01_IconInv.ipg_cap_rwd_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_cgh_hat_01_Desc_C",
+    "LocalizedName": "Disgraced Gold Hoarders Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_cgh_hat_01_desc.BP_ipg_cgh_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_cgh_hat_01_IconInv.ipg_cgh_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_che_hat_01_Desc_C",
+    "LocalizedName": "Chef of the Seas Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_che_hat_01_desc.BP_ipg_che_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_chf_hat_01_IconInv.ipg_chf_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_chi_hat_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_chi_hat_01_desc.BP_ipg_chi_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_chi_hat_01_IconInv.ipg_chi_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_cme_hat_01_Desc_C",
+    "LocalizedName": "Disgraced Merchant Alliance Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_cme_hat_01_desc.BP_ipg_cme_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_cme_hat_01_IconInv.ipg_cme_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_cmr_hat_01_Desc_C",
+    "LocalizedName": "Checkmate Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_cmr_hat_01_desc.BP_ipg_cmr_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_cmr_hat_01_IconInv.ipg_cmr_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_cng_hat_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_cng_hat_01_dark_desc.BP_ipg_cng_hat_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_cng_hat_01_dark_IconInv.ipg_cng_hat_01_dark_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_con_hat_01_Desc_C",
+    "LocalizedName": "Regal Sovereign Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_con_hat_01_desc.BP_ipg_con_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_con_hat_01_IconInv.ipg_con_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_con_hat_01_e17_Desc_C",
+    "LocalizedName": "ipg_con_hat_01_e17",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_con_hat_01_e17_desc.BP_ipg_con_hat_01_e17_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_con_hat_01_legtav_Desc_C",
+    "LocalizedName": "ipg_con_hat_01_legtav",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_con_hat_01_legtav_desc.BP_ipg_con_hat_01_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_con_hat_01_legtav_IconInv.ipg_con_hat_01_legtav_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_con_hat_01_s02_Desc_C",
+    "LocalizedName": "Royal Sovereign Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_con_hat_01_s02_desc.BP_ipg_con_hat_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_con_hat_01_s02_IconInv.ipg_con_hat_01_s02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_con_hat_01_s03_Desc_C",
+    "LocalizedName": "Sovereign Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_con_hat_01_s03_desc.BP_ipg_con_hat_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_con_hat_01_s03_IconInv.ipg_con_hat_01_s03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_coo_hat_01_Desc_C",
+    "LocalizedName": "Disgraced Order of Souls Headband",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_coo_hat_01_desc.BP_ipg_coo_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_coo_hat_01_IconInv.ipg_coo_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_crg_hat_01_Desc_C",
+    "LocalizedName": "Courage of Captaincy Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_crg_hat_01_desc.BP_ipg_crg_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_crg_hat_01_IconInv.ipg_crg_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_ctg_hat_01_Desc_C",
+    "LocalizedName": "Shoreline Scouts Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_ctg_hat_01_desc.BP_ipg_ctg_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_ctg_hat_01_IconInv.ipg_ctg_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_ctr_hat_01_Desc_C",
+    "LocalizedName": "Gilded Phoenix Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_ctr_hat_01_desc.BP_ipg_ctr_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_ctr_hat_01_IconInv.ipg_ctr_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_eas_hat_01_ash_Desc_C",
+    "LocalizedName": "Hat of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_eas_hat_01_ash_desc.BP_ipg_eas_hat_01_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_eas_hat_01_ash_IconInv.ipg_eas_hat_01_ash_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_eas_hat_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_eas_hat_01_desc.BP_ipg_eas_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_eas_hat_01_IconInv.ipg_eas_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_eas_hat_01_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_eas_hat_01_v02_desc.BP_ipg_eas_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_eas_hat_01_v02_IconInv.ipg_eas_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_eas_hat_01_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_eas_hat_01_v03_desc.BP_ipg_eas_hat_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_eas_hat_01_v03_IconInv.ipg_eas_hat_01_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_eas_hat_02_ash_Desc_C",
+    "LocalizedName": "Crimson Hat of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_eas_hat_02_ash_desc.BP_ipg_eas_hat_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_eas_hat_02_ash_IconInv.ipg_eas_hat_02_ash_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_eas_hat_03_ash_Desc_C",
+    "LocalizedName": "Brimmed Hat of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_eas_hat_03_ash_desc.BP_ipg_eas_hat_03_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_eas_hat_03_ash_IconInv.ipg_eas_hat_03_ash_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_eld_hat_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_eld_hat_01_desc.BP_ipg_eld_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_eld_hat_01_IconInv.ipg_eld_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_exp_hat_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_exp_hat_01_desc.BP_ipg_exp_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_exp_hat_01_IconInv.ipg_exp_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_fear_hat_01_Desc_C",
+    "LocalizedName": "Wicked Web Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_fear_hat_01_desc.BP_ipg_fear_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_fear_hat_01_IconInv.ipg_fear_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_flm_hat_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_flm_hat_01_desc.BP_ipg_flm_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_dkf_hat_01_IconInv.ipg_dkf_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_fms_hat_01_Desc_C",
+    "LocalizedName": "Famous Pirate Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_fms_hat_01_desc.BP_ipg_fms_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_fms_hat_01_IconInv.ipg_fms_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_gdl_hat_01_Desc_C",
+    "LocalizedName": "Gold Leaf Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_gdl_hat_01_desc.BP_ipg_gdl_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_gdl_hat_01_IconInv.ipg_gdl_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_gkg_hat_01_Desc_C",
+    "LocalizedName": "King's Ransom Crown",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_gkg_hat_01_desc.BP_ipg_gkg_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_gkg_hat_01_IconInv.ipg_gkg_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_gkg_hat_01_v01_Desc_C",
+    "LocalizedName": "False King's Ransom Crown",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_gkg_hat_01_v01_desc.BP_ipg_gkg_hat_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_gkg_hat_01_v01_IconInv.ipg_gkg_hat_01_v01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_gpd_hat_01_Desc_C",
+    "LocalizedName": "Warring Seas Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_gpd_hat_01_desc.BP_ipg_gpd_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_gpd_hat_01_IconInv.ipg_gpd_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_01_Desc_C",
+    "LocalizedName": "Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_01_desc.BP_ipg_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_01_IconInv.ipg_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_01_e17_Desc_C",
+    "LocalizedName": "ipg_hat_01_e17",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_01_e17_desc.BP_ipg_hat_01_e17_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_01_s02_Desc_C",
+    "LocalizedName": "Renegade Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_01_s02_desc.BP_ipg_hat_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_01_s02_IconInv.ipg_hat_01_s02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_01_s03_Desc_C",
+    "LocalizedName": "Rogue Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_01_s03_desc.BP_ipg_hat_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_01_s03_IconInv.ipg_hat_01_s03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_02_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Hat 02",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_02_desc.BP_ipg_hat_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_02_IconInv.ipg_hat_02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_03_Desc_C",
+    "LocalizedName": "Hardy Ruffian Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_03_desc.BP_ipg_hat_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_03_IconInv.ipg_hat_03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_03_v02_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_03_v02_desc.BP_ipg_hat_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_03_v02_IconInv.ipg_hat_03_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_03_v03_Desc_C",
+    "LocalizedName": "Plucky Ruffian Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_03_v03_desc.BP_ipg_hat_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_03_v03_IconInv.ipg_hat_03_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_all_blk_Desc_C",
+    "LocalizedName": "Black Sailor Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_all_blk_desc.BP_ipg_hat_04_all_blk_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_all_blk_IconInv.ipg_hat_04_all_blk_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_all_blu_Desc_C",
+    "LocalizedName": "Blue Sailor Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_all_blu_desc.BP_ipg_hat_04_all_blu_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_all_blu_IconInv.ipg_hat_04_all_blu_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_all_grn_Desc_C",
+    "LocalizedName": "Green Sailor Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_all_grn_desc.BP_ipg_hat_04_all_grn_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_all_grn_IconInv.ipg_hat_04_all_grn_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_all_gry_Desc_C",
+    "LocalizedName": "Burgundy Sailor Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_all_gry_desc.BP_ipg_hat_04_all_gry_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_all_gry_IconInv.ipg_hat_04_all_gry_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_all_org_Desc_C",
+    "LocalizedName": "Orange Sailor Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_all_org_desc.BP_ipg_hat_04_all_org_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_all_org_IconInv.ipg_hat_04_all_org_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_all_prp_Desc_C",
+    "LocalizedName": "Purple Sailor Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_all_prp_desc.BP_ipg_hat_04_all_prp_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_all_prp_IconInv.ipg_hat_04_all_prp_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_all_red_Desc_C",
+    "LocalizedName": "Pink Sailor Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_all_red_desc.BP_ipg_hat_04_all_red_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_all_red_IconInv.ipg_hat_04_all_red_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_all_ylw_Desc_C",
+    "LocalizedName": "Yellow Sailor Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_all_ylw_desc.BP_ipg_hat_04_all_ylw_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_all_ylw_IconInv.ipg_hat_04_all_ylw_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_blue_Desc_C",
+    "LocalizedName": "Sailor Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_blue_desc.BP_ipg_hat_04_blue_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_blue_IconInv.ipg_hat_04_blue_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_Desc_C",
+    "LocalizedName": "Sailor Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_desc.BP_ipg_hat_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_IconInv.ipg_hat_04_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_04_red_Desc_C",
+    "LocalizedName": "Red Sailor Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_04_red_desc.BP_ipg_hat_04_red_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_04_red_IconInv.ipg_hat_04_red_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_05_Desc_C",
+    "LocalizedName": "Imperial Sovereign Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_05_desc.BP_ipg_hat_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_05_IconInv.ipg_hat_05_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_05_rstsku_01_Desc_C",
+    "LocalizedName": "Rusted Skulls Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_05_rstsku_01_desc.BP_ipg_hat_05_rstsku_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_05_rstsku_01_IconInv.ipg_hat_05_rstsku_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_05_v02_Desc_C",
+    "LocalizedName": "Emerald Imperial Sovereign Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_05_v02_desc.BP_ipg_hat_05_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_05_v02_IconInv.ipg_hat_05_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_05_v03_Desc_C",
+    "LocalizedName": "Stonewall Imperial Sovereign Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_05_v03_desc.BP_ipg_hat_05_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_05_v03_IconInv.ipg_hat_05_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_06_Desc_C",
+    "LocalizedName": "Crimson Corsair Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_06_desc.BP_ipg_hat_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_06_IconInv.ipg_hat_06_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_06_v02_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_06_v02_desc.BP_ipg_hat_06_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_06_v02_IconInv.ipg_hat_06_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_06_v03_Desc_C",
+    "LocalizedName": "Sandy Corsair Sea Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_06_v03_desc.BP_ipg_hat_06_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_06_v03_IconInv.ipg_hat_06_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_08_Desc_C",
+    "LocalizedName": "Executive Admiral Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_08_desc.BP_ipg_hat_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_08_IconInv.ipg_hat_08_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_08_v02_Desc_C",
+    "LocalizedName": "Redcoat Executive Admiral Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_08_v02_desc.BP_ipg_hat_08_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_08_v02_IconInv.ipg_hat_08_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_08_v03_Desc_C",
+    "LocalizedName": "Blackcoat Executive Admiral Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_08_v03_desc.BP_ipg_hat_08_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_08_v03_IconInv.ipg_hat_08_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_09_Desc_C",
+    "LocalizedName": "Slouch Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_09_desc.BP_ipg_hat_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_09_IconInv.ipg_hat_09_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_10_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Hat 10",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_10_desc.BP_ipg_hat_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_10_IconInv.ipg_hat_10_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_10_treat_Desc_C",
+    "LocalizedName": "Treater's Reward Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_10_treat_desc.BP_ipg_hat_10_treat_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_10_treat_IconInv.ipg_hat_10_treat_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_10_trick_Desc_C",
+    "LocalizedName": "Trickster's Reward Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_10_trick_desc.BP_ipg_hat_10_trick_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_10_trick_IconInv.ipg_hat_10_trick_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_10_v02_Desc_C",
+    "LocalizedName": "Rare Ruby Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_10_v02_desc.BP_ipg_hat_10_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_10_v02_IconInv.ipg_hat_10_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_11_Desc_C",
+    "LocalizedName": "Distinguished Admiral Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_11_desc.BP_ipg_hat_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_11_IconInv.ipg_hat_11_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_11_v02_Desc_C",
+    "LocalizedName": "Redcoat Grand Admiral Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_11_v02_desc.BP_ipg_hat_11_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_11_v02_IconInv.ipg_hat_11_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_11_v03_Desc_C",
+    "LocalizedName": "Grand Admiral Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_11_v03_desc.BP_ipg_hat_11_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_11_v03_IconInv.ipg_hat_11_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_12_Desc_C",
+    "LocalizedName": "Rugged Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_12_desc.BP_ipg_hat_12_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_12_IconInv.ipg_hat_12_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_13_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Hat 13",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_13_desc.BP_ipg_hat_13_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_13_IconInv.ipg_hat_13_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_14_Desc_C",
+    "LocalizedName": "Mauve Majestic Sovereign Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_14_desc.BP_ipg_hat_14_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_14_IconInv.ipg_hat_14_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_14_v02_Desc_C",
+    "LocalizedName": "Olive Majestic Sovereign Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_14_v02_desc.BP_ipg_hat_14_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_14_v02_IconInv.ipg_hat_14_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_14_v03_Desc_C",
+    "LocalizedName": "Majestic Sovereign Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_14_v03_desc.BP_ipg_hat_14_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_14_v03_IconInv.ipg_hat_14_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_16_Desc_C",
+    "LocalizedName": "Bilge Rat Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_16_desc.BP_ipg_hat_16_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_16_IconInv.ipg_hat_16_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_16_v02_Desc_C",
+    "LocalizedName": "Grimy Bilge Rat Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_16_v02_desc.BP_ipg_hat_16_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_16_v02_IconInv.ipg_hat_16_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_16_v03_Desc_C",
+    "LocalizedName": "Scurvy Bilge Rat Hat ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_16_v03_desc.BP_ipg_hat_16_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_16_v03_IconInv.ipg_hat_16_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_17_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Hat 17",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_17_desc.BP_ipg_hat_17_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_17_IconInv.ipg_hat_17_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_17_preblack_Desc_C",
+    "LocalizedName": "Black Dog Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_17_preblack_desc.BP_ipg_hat_17_preblack_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_17_preblack_IconInv.ipg_hat_17_preblack_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_17_tvs_Desc_C",
+    "LocalizedName": "Amethyst Mercenary Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_17_tvs_desc.BP_ipg_hat_17_tvs_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_17_tvs_IconInv.ipg_hat_17_tvs_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_17_xli_Desc_C",
+    "LocalizedName": "Mercenary Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_17_xli_desc.BP_ipg_hat_17_xli_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_17_xli_IconInv.ipg_hat_17_xli_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_17_yell_Desc_C",
+    "LocalizedName": "Golden Banana Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_17_yell_desc.BP_ipg_hat_17_yell_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_17_yell_IconInv.ipg_hat_17_yell_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_18_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Hat 18",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_18_desc.BP_ipg_hat_18_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_18_IconInv.ipg_hat_18_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_19_bmp_Desc_C",
+    "LocalizedName": "Hat of Unfeasibly Glorious Fame",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_19_bmp_desc.BP_ipg_hat_19_bmp_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_19_bmp_IconInv.ipg_hat_19_bmp_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_19_Desc_C",
+    "LocalizedName": "Explorer's Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_19_desc.BP_ipg_hat_19_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_19_IconInv.ipg_hat_19_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_20_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Hat ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_20_desc.BP_ipg_hat_20_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_20_IconInv.ipg_hat_20_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_20_v02_Desc_C",
+    "LocalizedName": "Dirty Rotten Bilge Rat Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_20_v02_desc.BP_ipg_hat_20_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_20_v02_IconInv.ipg_hat_20_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_20_v03_Desc_C",
+    "LocalizedName": "Foul Rotten Bilge Rat Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_20_v03_desc.BP_ipg_hat_20_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_20_v03_IconInv.ipg_hat_20_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_21_Desc_C",
+    "LocalizedName": "Seafoam Castaway Bilge Rat Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_21_desc.BP_ipg_hat_21_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_21_IconInv.ipg_hat_21_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_21_v02_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Hat ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_21_v02_desc.BP_ipg_hat_21_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_21_v02_IconInv.ipg_hat_21_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_21_v03_Desc_C",
+    "LocalizedName": "Bedraggled Castaway Bilge Rat Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_21_v03_desc.BP_ipg_hat_21_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_21_v03_IconInv.ipg_hat_21_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_22_Desc_C",
+    "LocalizedName": "Dashing Tricorne",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_22_desc.BP_ipg_hat_22_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_22_IconInv.ipg_hat_22_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_22_legtav_Desc_C",
+    "LocalizedName": "Mysterious Stranger Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_22_legtav_desc.BP_ipg_hat_22_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_22_legtav_IconInv.ipg_hat_22_legtav_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_23_Desc_C",
+    "LocalizedName": "Seafarer's Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_23_desc.BP_ipg_hat_23_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_23_IconInv.ipg_hat_23_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_24_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Hat 24",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_24_desc.BP_ipg_hat_24_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_24_IconInv.ipg_hat_24_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_25_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Hat 25",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_25_desc.BP_ipg_hat_25_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_25_IconInv.ipg_hat_25_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_controller_Desc_C",
+    "LocalizedName": "Ferryman Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_controller_desc.BP_ipg_hat_controller_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_controller_IconInv.ipg_hat_controller_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hat_hnt_02_Desc_C",
+    "LocalizedName": "Disgraced Hunter's Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hat_hnt_02_desc.BP_ipg_hat_hnt_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hat_hnt_02_IconInv.ipg_hat_hnt_02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hel_hat_01_Desc_C",
+    "LocalizedName": "Heroic Helm's Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hel_hat_01_desc.BP_ipg_hel_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hlm_hat_01_IconInv.ipg_hlm_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hwm_hat_01_Desc_C",
+    "LocalizedName": "Hunter Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hwm_hat_01_desc.BP_ipg_hwm_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hwm_hat_01_IconInv.ipg_hwm_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hwm_hat_01_v02_Desc_C",
+    "LocalizedName": "Dawn Hunter Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hwm_hat_01_v02_desc.BP_ipg_hwm_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hwm_hat_01_v02_IconInv.ipg_hwm_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hwm_hat_01_v03_Desc_C",
+    "LocalizedName": "Twilight Hunter Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hwm_hat_01_v03_desc.BP_ipg_hwm_hat_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hwm_hat_01_v03_IconInv.ipg_hwm_hat_01_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_hwm_hat_03_Desc_C",
+    "LocalizedName": "Nightfall Hunter Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_hwm_hat_03_desc.BP_ipg_hwm_hat_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_hwm_hat_03_IconInv.ipg_hwm_hat_03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_imr_hat_01_Desc_C",
+    "LocalizedName": "Coconut Headband",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_imr_hat_01_desc.BP_ipg_imr_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_imr_hat_01_IconInv.ipg_imr_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_irt_hat_01_Desc_C",
+    "LocalizedName": "Iron Turtle Hat ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_irt_hat_01_desc.BP_ipg_irt_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_irt_hat_01_IconInv.ipg_irt_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_irt_hat_02_Desc_C",
+    "LocalizedName": "Iron Turtle Masked Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_irt_hat_02_desc.BP_ipg_irt_hat_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_irt_hat_02_IconInv.ipg_irt_hat_02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_jst_hat_01_Desc_C",
+    "LocalizedName": "Motley Mariner Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_jst_hat_01_desc.BP_ipg_jst_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_jst_hat_01_IconInv.ipg_jst_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_kri_hat_01_Desc_C",
+    "LocalizedName": "Skin Scriber Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_kri_hat_01_desc.BP_ipg_kri_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_kri_hat_01_IconInv.ipg_kri_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_lck_hat_01_Desc_C",
+    "LocalizedName": "Lucky Hand Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_lck_hat_01_desc.BP_ipg_lck_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_lck_hat_01_IconInv.ipg_lck_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legblk_hat_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legblk_hat_01_desc.BP_ipg_legblk_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legblk_hat_01_IconInv.ipg_legblk_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legblk_hat_01_v02_Desc_C",
+    "LocalizedName": "Scorched Forsaken Ashes Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legblk_hat_01_v02_desc.BP_ipg_legblk_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legblk_hat_01_v02_IconInv.ipg_legblk_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legblk_hat_01_v03_Desc_C",
+    "LocalizedName": "Seared Forsaken Ashes Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legblk_hat_01_v03_desc.BP_ipg_legblk_hat_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legblk_hat_01_v03_IconInv.ipg_legblk_hat_01_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legcol_hat_01_Desc_C",
+    "LocalizedName": "Frostbite Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legcol_hat_01_desc.BP_ipg_legcol_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legcol_hat_01_IconInv.ipg_legcol_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legcra_hat_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legcra_hat_01_desc.BP_ipg_legcra_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legcra_hat_01_IconInv.ipg_legcra_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legcra_hat_01_v02_Desc_C",
+    "LocalizedName": "Azure Ocean Crawler Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legcra_hat_01_v02_desc.BP_ipg_legcra_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legcra_hat_01_v02_IconInv.ipg_legcra_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legcra_hat_01_v03_Desc_C",
+    "LocalizedName": "Deep Ocean Crawler Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legcra_hat_01_v03_desc.BP_ipg_legcra_hat_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legcra_hat_01_v03_IconInv.ipg_legcra_hat_01_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legfer_hat_01_Desc_C",
+    "LocalizedName": "Legendary Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legfer_hat_01_desc.BP_ipg_legfer_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legfer_hat_01_IconInv.ipg_legfer_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legfer_hat_01_legtav_Desc_C",
+    "LocalizedName": "Hats",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legfer_hat_01_legtav_desc.BP_ipg_legfer_hat_01_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legfer_hat_01_legtav_IconInv.ipg_legfer_hat_01_legtav_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_leggho_hat_01_Desc_C",
+    "LocalizedName": "Ghost Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_leggho_hat_01_desc.BP_ipg_leggho_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_leggho_hat_01_IconInv.ipg_leggho_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_leggho_hat_01_v02_Desc_C",
+    "LocalizedName": "Guardian Ghost Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_leggho_hat_01_v02_desc.BP_ipg_leggho_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_leggho_hat_01_v02_IconInv.ipg_leggho_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_leggho_hat_01_v03_Desc_C",
+    "LocalizedName": "ipg_leggho_hat_01_v03",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_leggho_hat_01_v03_desc.BP_ipg_leggho_hat_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_leggho_hat_01_v03_IconInv.ipg_leggho_hat_01_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legice_hat_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legice_hat_01_desc.BP_ipg_legice_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legice_hat_01_IconInv.ipg_legice_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legivo_hat_01_Desc_C",
+    "LocalizedName": "Cultured Aristocrat Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legivo_hat_01_desc.BP_ipg_legivo_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legivo_hat_01_IconInv.ipg_legivo_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legivo_hat_01_pnr_Desc_C",
+    "LocalizedName": "Silver Blade Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legivo_hat_01_pnr_desc.BP_ipg_legivo_hat_01_pnr_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legivo_hat_01_pnr_IconInv.ipg_legivo_hat_01_pnr_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legivo_hat_01_pnr_v02_Desc_C",
+    "LocalizedName": "Sapphire Blade Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legivo_hat_01_pnr_v02_desc.BP_ipg_legivo_hat_01_pnr_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legivo_hat_01_pnr_v02_IconInv.ipg_legivo_hat_01_pnr_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legivo_hat_01_v04_Desc_C",
+    "LocalizedName": "Accomplished Aristocrat Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legivo_hat_01_v04_desc.BP_ipg_legivo_hat_01_v04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legivo_hat_01_v04_IconInv.ipg_legivo_hat_01_v04_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legkra_hat_01_Desc_C",
+    "LocalizedName": "Kraken Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legkra_hat_01_desc.BP_ipg_legkra_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legkra_hat_01_IconInv.ipg_legkra_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legkra_hat_01_v02_Desc_C",
+    "LocalizedName": "Venomous Kraken Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legkra_hat_01_v02_desc.BP_ipg_legkra_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legkra_hat_01_v02_IconInv.ipg_legkra_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legkra_hat_01_v03_Desc_C",
+    "LocalizedName": "Inky Kraken Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legkra_hat_01_v03_desc.BP_ipg_legkra_hat_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legkra_hat_01_v03_IconInv.ipg_legkra_hat_01_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legpar_hat_01_Desc_C",
+    "LocalizedName": "Parrot Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legpar_hat_01_desc.BP_ipg_legpar_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legpar_hat_01_IconInv.ipg_legpar_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legpar_hat_01_ssd_Desc_C",
+    "LocalizedName": "Painted Peacock Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legpar_hat_01_ssd_desc.BP_ipg_legpar_hat_01_ssd_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legpar_hat_01_ssd_IconInv.ipg_legpar_hat_01_ssd_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legpar_hat_01_v02_Desc_C",
+    "LocalizedName": "Sunshine Parrot Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legpar_hat_01_v02_desc.BP_ipg_legpar_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legpar_hat_01_v02_IconInv.ipg_legpar_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legpar_hat_01_v03_Desc_C",
+    "LocalizedName": "Nightshine Parrot Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legpar_hat_01_v03_desc.BP_ipg_legpar_hat_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legpar_hat_01_v03_IconInv.ipg_legpar_hat_01_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legros_hat_01_Desc_C",
+    "LocalizedName": "Wild Rose Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legros_hat_01_desc.BP_ipg_legros_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legros_hat_01_IconInv.ipg_legros_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legros_hat_01_legtav_Desc_C",
+    "LocalizedName": "Hats",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legros_hat_01_legtav_desc.BP_ipg_legros_hat_01_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legros_hat_01_legtav_IconInv.ipg_legros_hat_01_legtav_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legros_hat_01_v02_Desc_C",
+    "LocalizedName": "Thriving Wild Rose Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legros_hat_01_v02_desc.BP_ipg_legros_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legros_hat_01_v02_IconInv.ipg_legros_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legske_hat_01_Desc_C",
+    "LocalizedName": "Bone Crusher Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legske_hat_01_desc.BP_ipg_legske_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legske_hat_01_IconInv.ipg_legske_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legske_hat_01_v02_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legske_hat_01_v02_desc.BP_ipg_legske_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legske_hat_01_v02_IconInv.ipg_legske_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legske_hat_01_v03_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legske_hat_01_v03_desc.BP_ipg_legske_hat_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legske_hat_01_v03_IconInv.ipg_legske_hat_01_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legske_hat_01_v05_Desc_C",
+    "LocalizedName": "Obsidian Bone Crusher Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legske_hat_01_v05_desc.BP_ipg_legske_hat_01_v05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legske_hat_01_v05_IconInv.ipg_legske_hat_01_v05_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legund_hat_01_Desc_C",
+    "LocalizedName": "Hat of The Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legund_hat_01_desc.BP_ipg_legund_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legund_hat_01_IconInv.ipg_legund_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legund_hat_01_v02_Desc_C",
+    "LocalizedName": "Hat of the Bristling Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legund_hat_01_v02_desc.BP_ipg_legund_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legund_hat_01_v02_IconInv.ipg_legund_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legund_hat_01_v03_Desc_C",
+    "LocalizedName": "Hat of The Silent Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legund_hat_01_v03_desc.BP_ipg_legund_hat_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legund_hat_01_v03_IconInv.ipg_legund_hat_01_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_legund_hat_01_v04_Desc_C",
+    "LocalizedName": "Hat of the Moonlit Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_legund_hat_01_v04_desc.BP_ipg_legund_hat_01_v04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_legund_hat_01_v04_IconInv.ipg_legund_hat_01_v04_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_lfh_hat_01_Desc_C",
+    "LocalizedName": "Flameheart's Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_lfh_hat_01_desc.BP_ipg_lfh_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_lfh_hat_01_IconInv.ipg_lfh_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_mdu_hat_01_Desc_C",
+    "LocalizedName": "Gorgon Headband",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mdu_hat_01_desc.BP_ipg_mdu_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mdu_hat_01_IconInv.ipg_mdu_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_mgh_hat_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mgh_hat_01_desc.BP_ipg_mgh_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mgh_hat_01_IconInv.ipg_mgh_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_mhs_hat_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mhs_hat_01_desc.BP_ipg_mhs_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mhs_hat_01_IconInv.ipg_mhs_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_Ipg_mst_hat_01_Desc_C",
+    "LocalizedName": "Morningstar Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mst_hat_01_desc.BP_Ipg_mst_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mst_hat_01_IconInv.ipg_mst_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_mst_hat_01_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Battle Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mst_hat_01_v02_desc.BP_ipg_mst_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mst_hat_01_v02_IconInv.ipg_mst_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_Ipg_mst_hat_02_Desc_C",
+    "LocalizedName": "Morningstar Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mst_hat_02_desc.BP_Ipg_mst_hat_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mst_hat_02_IconInv.ipg_mst_hat_02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_mst_hat_02_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Dress Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mst_hat_02_v02_desc.BP_ipg_mst_hat_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mst_hat_02_v02_IconInv.ipg_mst_hat_02_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_mst_hat_02_v03_Desc_C",
+    "LocalizedName": "Reigning Morningstar Battle Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mst_hat_02_v03_desc.BP_ipg_mst_hat_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mst_hat_02_v03_IconInv.ipg_mst_hat_02_v03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_mut_hat_01_Desc_C",
+    "LocalizedName": "Admiral Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mut_hat_01_desc.BP_ipg_mut_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mut_hat_01_IconInv.ipg_mut_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_mut_hat_01_s02_Desc_C",
+    "LocalizedName": "Ceremonial Admiral Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mut_hat_01_s02_desc.BP_ipg_mut_hat_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mut_hat_01_s02_IconInv.ipg_mut_hat_01_s02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_mut_hat_01_s03_Desc_C",
+    "LocalizedName": "Stygian Admiral Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_mut_hat_01_s03_desc.BP_ipg_mut_hat_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_mut_hat_01_s03_IconInv.ipg_mut_hat_01_s03_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_nhn_hat_01_Desc_C",
+    "LocalizedName": "Silver Sepulchre Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_nhn_hat_01_desc.BP_ipg_nhn_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_nhn_hat_01_IconInv.ipg_nhn_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_nhn_hat_01_v02_Desc_C",
+    "LocalizedName": "Sunlit Sepulchre Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_nhn_hat_01_v02_desc.BP_ipg_nhn_hat_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_nhn_hat_01_v02_IconInv.ipg_nhn_hat_01_v02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_plg_hat_01_Desc_C",
+    "LocalizedName": "Sawbones Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_plg_hat_01_desc.BP_ipg_plg_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_plg_hat_01_IconInv.ipg_plg_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_prl_hat_01_Desc_C",
+    "LocalizedName": "Pirate Lord Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_prl_hat_01_desc.BP_ipg_prl_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_prl_hat_01_IconInv.ipg_prl_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_pty_hat_01_Desc_C",
+    "LocalizedName": "Party Boat Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_pty_hat_01_desc.BP_ipg_pty_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_pty_hat_01_IconInv.ipg_pty_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_puf_hat_01_Desc_C",
+    "LocalizedName": "Startled Pufferfish Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_puf_hat_01_desc.BP_ipg_puf_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_puf_hat_01_IconInv.ipg_puf_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_roo_hat_01_Desc_C",
+    "LocalizedName": "Proud Plume Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_roo_hat_01_desc.BP_ipg_roo_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_roo_hat_01_IconInv.ipg_roo_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_roy_hat_01_Desc_C",
+    "LocalizedName": "Regal Fortune Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_roy_hat_01_desc.BP_ipg_roy_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_roy_hat_01_IconInv.ipg_roy_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_rpr_hat_01_Desc_C",
+    "LocalizedName": "Reaper's Bones Mask",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_rpr_hat_01_desc.BP_ipg_rpr_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Masks/ipg_rpr_hat_01_IconInv.ipg_rpr_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_rre_hat_01_Desc_C",
+    "LocalizedName": "Riptide Rodeo Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_rre_hat_01_desc.BP_ipg_rre_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_rre_hat_01_IconInv.ipg_rre_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_rub_hat_01_Desc_C",
+    "LocalizedName": "Rare Regalia Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_rub_hat_01_desc.BP_ipg_rub_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_rub_hat_01_IconInv.ipg_rub_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_s18_hat_01_Desc_C",
+    "LocalizedName": "Creepy Crawlers Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_s18_hat_01_desc.BP_ipg_s18_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_s18_hat_01_IconInv.ipg_s18_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_s19a_hat_01_Desc_C",
+    "LocalizedName": "Guardian Chief's Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_s19a_hat_01_desc.BP_ipg_s19a_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_s19a_hat_01_IconInv.ipg_s19a_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_s6_hat_01_Desc_C",
+    "LocalizedName": "Wreath of Wisdom Crown",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_s6_hat_01_desc.BP_ipg_s6_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_s6_hat_01_IconInv.ipg_s6_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_s7_hat_01_Desc_C",
+    "LocalizedName": "Seafarer's Sun Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_s7_hat_01_desc.BP_ipg_s7_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_s7_hat_01_IconInv.ipg_s7_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_s9_hat_02_Desc_C",
+    "LocalizedName": "Banana Beret Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_s9_hat_02_desc.BP_ipg_s9_hat_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_s9_hat_02_IconInv.ipg_s9_hat_02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_sfl_hat_01_Desc_C",
+    "LocalizedName": "Scene Stealer Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_sfl_hat_01_desc.BP_ipg_sfl_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_sfl_hat_01_IconInv.ipg_sfl_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_slc_hat_02_Desc_C",
+    "LocalizedName": "Silver Coin Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_slc_hat_02_desc.BP_ipg_slc_hat_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_slc_hat_02_IconInv.ipg_slc_hat_02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_smc_hat_01_Desc_C",
+    "LocalizedName": "Stormfish Chaser Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_smc_hat_01_desc.BP_ipg_smc_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_smc_hat_01_IconInv.ipg_smc_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_sof_hat_01_Desc_C",
+    "LocalizedName": "Servant of the Flame Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_sof_hat_01_desc.BP_ipg_sof_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_sof_hat_01_IconInv.ipg_sof_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_spa_hat_01_Desc_C",
+    "LocalizedName": "Naval Commander Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_spa_hat_01_desc.BP_ipg_spa_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_spa_hat_01_IconInv.ipg_spa_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_spd_hat_01_Desc_C",
+    "LocalizedName": "Spider's Venom Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_spd_hat_01_desc.BP_ipg_spd_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_spd_hat_01_IconInv.ipg_spd_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_sth_hat_01_Desc_C",
+    "LocalizedName": "Midnight Blades Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_sth_hat_01_desc.BP_ipg_sth_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_sth_hat_01_IconInv.ipg_sth_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_tor_hat_01_Desc_C",
+    "LocalizedName": "Dynasty of the Deep Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_tor_hat_01_desc.BP_ipg_tor_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_tor_hat_01_IconInv.ipg_tor_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_trd_hat_01_Desc_C",
+    "LocalizedName": "Well-Travelled Trader Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_trd_hat_01_desc.BP_ipg_trd_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_trd_hat_01_IconInv.ipg_trd_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_tvc_hat_01_Desc_C",
+    "LocalizedName": "Feline Bandana",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_tvc_hat_01_desc.BP_ipg_tvc_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_tvc_hat_01_IconInv.ipg_tvc_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_vnt_hat_01_Desc_C",
+    "LocalizedName": "Banded Chaperon Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_vnt_hat_01_desc.BP_ipg_vnt_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_vnt_hat_01_IconInv.ipg_vnt_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_wbn_hat_01_Desc_C",
+    "LocalizedName": "Wishbone Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_wbn_hat_01_desc.BP_ipg_wbn_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_wbn_hat_01_IconInv.ipg_wbn_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_wih_hat_01_Desc_C",
+    "LocalizedName": "Coral Coven Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_wih_hat_01_desc.BP_ipg_wih_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_wih_hat_01_IconInv.ipg_wih_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_yr1_hat_01_Desc_C",
+    "LocalizedName": "Golden Sailor Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_yr1_hat_01_desc.BP_ipg_yr1_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_yr1_hat_01_IconInv.ipg_yr1_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_yul_hat_01_Desc_C",
+    "LocalizedName": "Bell Brigade Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_yul_hat_01_desc.BP_ipg_yul_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_yul_hat_01_IconInv.ipg_yul_hat_01_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_yul_hat_02_Desc_C",
+    "LocalizedName": "Red Festive Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_yul_hat_02_desc.BP_ipg_yul_hat_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_yul_hat_02_IconInv.ipg_yul_hat_02_IconInv"
+  },
+  {
+    "Type": "Hat",
+    "Name": "BP_ipg_yul_hat_02_v02_Desc_C",
+    "LocalizedName": "Black Festive Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hats/bp_ipg_yul_hat_02_v02_desc.BP_ipg_yul_hat_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hats/ipg_yul_hat_02_v02_IconInv.ipg_yul_hat_02_v02_IconInv"
+  }
+]

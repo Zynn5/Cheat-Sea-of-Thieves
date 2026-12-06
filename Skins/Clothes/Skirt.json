@@ -1,0 +1,146 @@
+﻿[
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_01_Desc_C",
+    "LocalizedName": "Survivor's Layer Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_01_desc.BP_ipg_skirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_01_IconInv.ipg_skirt_01_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_01_v02_Desc_C",
+    "LocalizedName": "Oceanside Layer Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_01_v02_desc.BP_ipg_skirt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_01_v02_IconInv.ipg_skirt_01_v02_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_01_v03_Desc_C",
+    "LocalizedName": "Treetop Layer Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_01_v03_desc.BP_ipg_skirt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_01_v03_IconInv.ipg_skirt_01_v03_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_02_Desc_C",
+    "LocalizedName": "Daring Hip Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_02_desc.BP_ipg_skirt_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_02_IconInv.ipg_skirt_02_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_02_v02_Desc_C",
+    "LocalizedName": "Wanderer's Hip Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_02_v02_desc.BP_ipg_skirt_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_02_v02_IconInv.ipg_skirt_02_v02_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_02_v03_Desc_C",
+    "LocalizedName": "Noir Hip Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_02_v03_desc.BP_ipg_skirt_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_02_v03_IconInv.ipg_skirt_02_v03_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_03_Desc_C",
+    "LocalizedName": "Beach Comber Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_03_desc.BP_ipg_skirt_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_03_IconInv.ipg_skirt_03_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_03_v02_Desc_C",
+    "LocalizedName": "Noir Light Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_03_v02_desc.BP_ipg_skirt_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_03_v02_IconInv.ipg_skirt_03_v02_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_03_v03_Desc_C",
+    "LocalizedName": "Starlight Light Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_03_v03_desc.BP_ipg_skirt_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_03_v03_IconInv.ipg_skirt_03_v03_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_04_Desc_C",
+    "LocalizedName": "Ancient's Loincloth Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_04_desc.BP_ipg_skirt_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_04_IconInv.ipg_skirt_04_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_04_v02_Desc_C",
+    "LocalizedName": "Emerald Loincloth Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_04_v02_desc.BP_ipg_skirt_04_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_04_v02_IconInv.ipg_skirt_04_v02_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_04_v03_Desc_C",
+    "LocalizedName": "Dusk Loincloth Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_04_v03_desc.BP_ipg_skirt_04_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_04_v03_IconInv.ipg_skirt_04_v03_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_05_Desc_C",
+    "LocalizedName": "Sun Worshipper Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_05_desc.BP_ipg_skirt_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_05_IconInv.ipg_skirt_05_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_05_v02_Desc_C",
+    "LocalizedName": "Sandy Back Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_05_v02_desc.BP_ipg_skirt_05_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_05_v02_IconInv.ipg_skirt_05_v02_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_05_v03_Desc_C",
+    "LocalizedName": "Orchid Back Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_05_v03_desc.BP_ipg_skirt_05_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_05_v03_IconInv.ipg_skirt_05_v03_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_06_Desc_C",
+    "LocalizedName": "Swashbuckler's Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_06_desc.BP_ipg_skirt_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_06_IconInv.ipg_skirt_06_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_06_v02_Desc_C",
+    "LocalizedName": "Earthen Belt and Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_06_v02_desc.BP_ipg_skirt_06_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_06_v02_IconInv.ipg_skirt_06_v02_IconInv"
+  },
+  {
+    "Type": "Skirt",
+    "Name": "BP_ipg_skirt_06_v03_Desc_C",
+    "LocalizedName": "Seafarer's Belt and Skirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Skirts/bp_ipg_skirt_06_v03_desc.BP_ipg_skirt_06_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Skirts/ipg_skirt_06_v03_IconInv.ipg_skirt_06_v03_IconInv"
+  }
+]

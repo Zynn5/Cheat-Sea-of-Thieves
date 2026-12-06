@@ -1,0 +1,994 @@
+﻿[
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_atr_hair_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Stalwart Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_atr_hair_01_desc.BP_ipg_atr_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_atr_hair_01_IconInv.ipg_atr_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_atr_hair_02_Desc_C",
+    "LocalizedName": "Dark Adventurers Stylish Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_atr_hair_02_desc.BP_ipg_atr_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_atr_hair_02_IconInv.ipg_atr_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_atr_hair_03_Desc_C",
+    "LocalizedName": "Dark Adventurers Plaited Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_atr_hair_03_desc.BP_ipg_atr_hair_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_atr_hair_03_IconInv.ipg_atr_hair_03_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_atr_hair_04_Desc_C",
+    "LocalizedName": "Dark Adventurers Blowout Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_atr_hair_04_desc.BP_ipg_atr_hair_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_atr_hair_04_IconInv.ipg_atr_hair_04_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_bdu_hair_01_Desc_C",
+    "LocalizedName": "Lick-Back Hair of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_bdu_hair_01_desc.BP_ipg_bdu_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_bdu_hair_01_IconInv.ipg_bdu_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_bdu_hair_02_Desc_C",
+    "LocalizedName": "Lengthy Hair of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_bdu_hair_02_desc.BP_ipg_bdu_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_bdu_hair_02_IconInv.ipg_bdu_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_bwb_hair_01_Desc_C",
+    "LocalizedName": "Dusty Hair of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_bwb_hair_01_desc.BP_ipg_bwb_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_bwb_hair_01_IconInv.ipg_bwb_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_cgh_hair_01_Desc_C",
+    "LocalizedName": "Gold Hoarders Flowing Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_cgh_hair_01_desc.BP_ipg_cgh_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_cgh_hair_01_IconInv.ipg_cgh_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_cgh_hair_02_Desc_C",
+    "LocalizedName": "Gold Hoarders Coiffed Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_cgh_hair_02_desc.BP_ipg_cgh_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_cgh_hair_02_IconInv.ipg_cgh_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_cme_hair_02_Desc_C",
+    "LocalizedName": "Merchant Alliance Regulation Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_cme_hair_02_desc.BP_ipg_cme_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_cme_hair_02_IconInv.ipg_cme_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_cng_hair_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Medusa Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_cng_hair_01_dark_desc.BP_ipg_cng_hair_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_cng_hair_01_dark_IconInv.ipg_cng_hair_01_dark_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_cng_hair_02_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Snake Tail Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_cng_hair_02_dark_desc.BP_ipg_cng_hair_02_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_cng_hair_02_dark_IconInv.ipg_cng_hair_02_dark_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_coo_hair_01_Desc_C",
+    "LocalizedName": "Order of Souls Ordained Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_coo_hair_01_desc.BP_ipg_coo_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_coo_hair_01_IconInv.ipg_coo_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_coo_hair_02_Desc_C",
+    "LocalizedName": "Order of Souls Fateful Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_coo_hair_02_desc.BP_ipg_coo_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_coo_hair_02_IconInv.ipg_coo_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_crg_hair_01_Desc_C",
+    "LocalizedName": "Courage of Captaincy Wild Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_crg_hair_01_desc.BP_ipg_crg_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_crg_hair_01_IconInv.ipg_crg_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_crg_hair_02_Desc_C",
+    "LocalizedName": "Courage of Captaincy Refined Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_crg_hair_02_desc.BP_ipg_crg_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_crg_hair_02_IconInv.ipg_crg_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_dpt_hair_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Disarming Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_dpt_hair_01_desc.BP_ipg_dpt_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_dpt_hair_01_IconInv.ipg_dpt_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_dpt_hair_02_Desc_C",
+    "LocalizedName": "Daring Deceiver's Charming Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_dpt_hair_02_desc.BP_ipg_dpt_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_dpt_hair_02_IconInv.ipg_dpt_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_eas_hair_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_eas_hair_01_desc.BP_ipg_eas_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_eas_hair_01_IconInv.ipg_eas_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_eas_hair_02_ash_Desc_C",
+    "LocalizedName": "Hair of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_eas_hair_02_ash_desc.BP_ipg_eas_hair_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_eas_hair_02_ash_IconInv.ipg_eas_hair_02_ash_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_eas_hair_02_Desc_C",
+    "LocalizedName": "ipg_eas_hair_02",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_eas_hair_02_desc.BP_ipg_eas_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_eas_hair_02_IconInv.ipg_eas_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_eas_hair_02_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_eas_hair_02_v02_desc.BP_ipg_eas_hair_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_eas_hair_02_v02_IconInv.ipg_eas_hair_02_v02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_eld_hair_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Immaculate Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_eld_hair_01_desc.BP_ipg_eld_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_eld_hair_01_IconInv.ipg_eld_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_eld_hair_02_Desc_C",
+    "LocalizedName": "Prosperous Privateer Glamorous Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_eld_hair_02_desc.BP_ipg_eld_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_eld_hair_02_IconInv.ipg_eld_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_exp_hair_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Bobbed Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_exp_hair_01_desc.BP_ipg_exp_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_exp_hair_01_IconInv.ipg_exp_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_exp_hair_02_Desc_C",
+    "LocalizedName": "Intrepid Explorer Braided Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_exp_hair_02_desc.BP_ipg_exp_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_exp_hair_02_IconInv.ipg_exp_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_fear_hair_01_Desc_C",
+    "LocalizedName": "Wicked Web Swept Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_fear_hair_01_desc.BP_ipg_fear_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_fear_hair_01_IconInv.ipg_fear_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_fear_hair_02_Desc_C",
+    "LocalizedName": "Wicked Web Bunched Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_fear_hair_02_desc.BP_ipg_fear_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_fear_hair_02_IconInv.ipg_fear_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_flm_hair_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Burnt Stake Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_flm_hair_01_desc.BP_ipg_flm_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_dkf_hair_01_IconInv.ipg_dkf_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_flm_hair_02_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Gold Pin Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_flm_hair_02_desc.BP_ipg_flm_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_dkf_hair_02_IconInv.ipg_dkf_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_fms_hair_01_Desc_C",
+    "LocalizedName": "Famous Pirate Hotshot Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_fms_hair_01_desc.BP_ipg_fms_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_fms_hair_01_IconInv.ipg_fms_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_fms_hair_02_Desc_C",
+    "LocalizedName": "Famous Pirate Headliner Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_fms_hair_02_desc.BP_ipg_fms_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_fms_hair_02_IconInv.ipg_fms_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_gdl_hair_01_Desc_C",
+    "LocalizedName": "Gold Leaf Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_gdl_hair_01_desc.BP_ipg_gdl_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_gdl_hair_01_IconInv.ipg_gdl_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_gpd_hair_01_Desc_C",
+    "LocalizedName": "Warring Seas Patchy Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_gpd_hair_01_desc.BP_ipg_gpd_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_gpd_hair_01_IconInv.ipg_gpd_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_gpd_hair_02_Desc_C",
+    "LocalizedName": "Warring Seas Wild Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_gpd_hair_02_desc.BP_ipg_gpd_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_gpd_hair_02_IconInv.ipg_gpd_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_01_Desc_C",
+    "LocalizedName": "Big Wavy Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_01_desc.BP_ipg_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_01_IconInv.ipg_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_03_Desc_C",
+    "LocalizedName": "Up 'n' Down Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_03_desc.BP_ipg_hair_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_03_IconInv.ipg_hair_03_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_04_Desc_C",
+    "LocalizedName": "Combed Over Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_04_desc.BP_ipg_hair_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_04_IconInv.ipg_hair_04_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_05_Desc_C",
+    "LocalizedName": "Executive Admiral Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_05_desc.BP_ipg_hair_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_05_IconInv.ipg_hair_05_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_06_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_06_desc.BP_ipg_hair_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_06_IconInv.ipg_hair_06_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_07_Desc_C",
+    "LocalizedName": "Cascade Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_07_desc.BP_ipg_hair_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_07_IconInv.ipg_hair_07_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_08_Desc_C",
+    "LocalizedName": "Sea Dog Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_08_desc.BP_ipg_hair_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_08_IconInv.ipg_hair_08_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_09_Desc_C",
+    "LocalizedName": "Bilge Rat Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_09_desc.BP_ipg_hair_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_09_IconInv.ipg_hair_09_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_10_Desc_C",
+    "LocalizedName": "Cornrows",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_10_desc.BP_ipg_hair_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_10_IconInv.ipg_hair_10_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_11_Desc_C",
+    "LocalizedName": "Majestic Sovereign Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_11_desc.BP_ipg_hair_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_11_IconInv.ipg_hair_11_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_12_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_12_desc.BP_ipg_hair_12_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_12_IconInv.ipg_hair_12_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_13_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_13_desc.BP_ipg_hair_13_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_13_IconInv.ipg_hair_13_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_14_Desc_C",
+    "LocalizedName": "Sweeping Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_14_desc.BP_ipg_hair_14_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_14_IconInv.ipg_hair_14_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_15_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_15_desc.BP_ipg_hair_15_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_15_IconInv.ipg_hair_15_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_16_Desc_C",
+    "LocalizedName": "Grand Admiral Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_16_desc.BP_ipg_hair_16_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_16_IconInv.ipg_hair_16_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_17_Desc_C",
+    "LocalizedName": "Stuck Down Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_17_desc.BP_ipg_hair_17_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_17_IconInv.ipg_hair_17_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_18_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_18_desc.BP_ipg_hair_18_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_18_IconInv.ipg_hair_18_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_19_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_19_desc.BP_ipg_hair_19_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_19_IconInv.ipg_hair_19_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_20_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_20_desc.BP_ipg_hair_20_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_20_IconInv.ipg_hair_20_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_21_Desc_C",
+    "LocalizedName": "Choppy",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_21_desc.BP_ipg_hair_21_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_21_IconInv.ipg_hair_21_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_22_Desc_C",
+    "LocalizedName": "Neat Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_22_desc.BP_ipg_hair_22_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_22_IconInv.ipg_hair_22_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_23_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_23_desc.BP_ipg_hair_23_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_23_IconInv.ipg_hair_23_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_24_Desc_C",
+    "LocalizedName": "Admiral Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_24_desc.BP_ipg_hair_24_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_24_IconInv.ipg_hair_24_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_25_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_25_desc.BP_ipg_hair_25_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_25_IconInv.ipg_hair_25_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_26_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_26_desc.BP_ipg_hair_26_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_26_IconInv.ipg_hair_26_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_27_Desc_C",
+    "LocalizedName": "Slicked Back Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_27_desc.BP_ipg_hair_27_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_27_IconInv.ipg_hair_27_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_28_Desc_C",
+    "LocalizedName": "Chic",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_28_desc.BP_ipg_hair_28_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_28_IconInv.ipg_hair_28_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_29_Desc_C",
+    "LocalizedName": "Low Bun Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_29_desc.BP_ipg_hair_29_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_29_IconInv.ipg_hair_29_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_30_Desc_C",
+    "LocalizedName": "Dreads",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_30_desc.BP_ipg_hair_30_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_30_IconInv.ipg_hair_30_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_31_Desc_C",
+    "LocalizedName": "Slightly Tousled Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_31_desc.BP_ipg_hair_31_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_31_IconInv.ipg_hair_31_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_32_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_32_desc.BP_ipg_hair_32_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_32_IconInv.ipg_hair_32_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_33_Desc_C",
+    "LocalizedName": "Sovereign Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_33_desc.BP_ipg_hair_33_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_33_IconInv.ipg_hair_33_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_34_Desc_C",
+    "LocalizedName": "Imperial Sovereign Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_34_desc.BP_ipg_hair_34_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_34_IconInv.ipg_hair_34_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_35_Desc_C",
+    "LocalizedName": "Parted",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_35_desc.BP_ipg_hair_35_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_35_IconInv.ipg_hair_35_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_36_Desc_C",
+    "LocalizedName": "Long Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_36_desc.BP_ipg_hair_36_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_36_IconInv.ipg_hair_36_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_37_Desc_C",
+    "LocalizedName": "Ponytail Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_37_desc.BP_ipg_hair_37_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_37_IconInv.ipg_hair_37_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_38_Desc_C",
+    "LocalizedName": "Topknot Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_38_desc.BP_ipg_hair_38_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_38_IconInv.ipg_hair_38_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_39_Desc_C",
+    "LocalizedName": "Slick Comb Over Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_39_desc.BP_ipg_hair_39_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_39_IconInv.ipg_hair_39_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_40_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_40_desc.BP_ipg_hair_40_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_40_IconInv.ipg_hair_40_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_41_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_41_desc.BP_ipg_hair_41_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_41_IconInv.ipg_hair_41_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_42_Desc_C",
+    "LocalizedName": "High Society",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_42_desc.BP_ipg_hair_42_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_42_IconInv.ipg_hair_42_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_43_Desc_C",
+    "LocalizedName": "Tousled",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_43_desc.BP_ipg_hair_43_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_43_IconInv.ipg_hair_43_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_44_Desc_C",
+    "LocalizedName": "Afro",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_44_desc.BP_ipg_hair_44_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_44_IconInv.ipg_hair_44_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_45_Desc_C",
+    "LocalizedName": "Short Afro",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_45_desc.BP_ipg_hair_45_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_45_IconInv.ipg_hair_45_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_46_Desc_C",
+    "LocalizedName": "Big Afro",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_46_desc.BP_ipg_hair_46_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_46_IconInv.ipg_hair_46_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_47_Desc_C",
+    "LocalizedName": "Bandana Afro",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_47_desc.BP_ipg_hair_47_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_47_IconInv.ipg_hair_47_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_48_Desc_C",
+    "LocalizedName": "High Bun",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_48_desc.BP_ipg_hair_48_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_48_IconInv.ipg_hair_48_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_npc_goldhoarder_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_npc_goldhoarder_desc.BP_ipg_hair_npc_goldhoarder_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_npc_goldhoarder_IconInv.ipg_hair_npc_goldhoarder_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_npc_potionseller_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_npc_potionseller_desc.BP_ipg_hair_npc_potionseller_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_npc_potionseller_IconInv.ipg_hair_npc_potionseller_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hair_pirate_09_Desc_C",
+    "LocalizedName": "Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hair_pirate_09_desc.BP_ipg_hair_pirate_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hair_pirate_09_IconInv.ipg_hair_pirate_09_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_hal_hair_01_Desc_C",
+    "LocalizedName": "Hair of the Damned",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_hal_hair_01_desc.BP_ipg_hal_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_hal_hair_01_IconInv.ipg_hal_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_lck_hair_01_Desc_C",
+    "LocalizedName": "Lucky Hand Lustrous Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_lck_hair_01_desc.BP_ipg_lck_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_lck_hair_01_IconInv.ipg_lck_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_lck_hair_02_Desc_C",
+    "LocalizedName": "Lucky Hand Styled Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_lck_hair_02_desc.BP_ipg_lck_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_lck_hair_02_IconInv.ipg_lck_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legblk_hair_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Singed Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legblk_hair_01_desc.BP_ipg_legblk_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legblk_hair_01_IconInv.ipg_legblk_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legblk_hair_02_Desc_C",
+    "LocalizedName": "Forsaken Ashes Frazzled Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legblk_hair_02_desc.BP_ipg_legblk_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legblk_hair_02_IconInv.ipg_legblk_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legcol_hair_01_Desc_C",
+    "LocalizedName": "Frostbite Topknot Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legcol_hair_01_desc.BP_ipg_legcol_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legcol_hair_01_IconInv.ipg_legcol_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legcol_hair_02_Desc_C",
+    "LocalizedName": "Frostbite Braided Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legcol_hair_02_desc.BP_ipg_legcol_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legcol_hair_02_IconInv.ipg_legcol_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legcra_hair_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legcra_hair_01_desc.BP_ipg_legcra_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legcra_hair_01_IconInv.ipg_legcra_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legfer_hair_01_Desc_C",
+    "LocalizedName": "Legendary Lengthy Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legfer_hair_01_desc.BP_ipg_legfer_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legfer_hair_01_IconInv.ipg_legfer_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legfer_hair_02_Desc_C",
+    "LocalizedName": "Legendary Updo Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legfer_hair_02_desc.BP_ipg_legfer_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legfer_hair_02_IconInv.ipg_legfer_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legice_hair_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Frigid Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legice_hair_01_desc.BP_ipg_legice_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legice_hair_01_IconInv.ipg_legice_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legice_hair_02_Desc_C",
+    "LocalizedName": "Frozen Horizon Tundra Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legice_hair_02_desc.BP_ipg_legice_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legice_hair_02_IconInv.ipg_legice_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legivo_hair_01_Desc_C",
+    "LocalizedName": "Aristocrat Classy Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legivo_hair_01_desc.BP_ipg_legivo_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legivo_hair_01_IconInv.ipg_legivo_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legivo_hair_02_Desc_C",
+    "LocalizedName": "Aristocrat Ostentatious Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legivo_hair_02_desc.BP_ipg_legivo_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legivo_hair_02_IconInv.ipg_legivo_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legkra_hair_01_Desc_C",
+    "LocalizedName": "Kraken Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legkra_hair_01_desc.BP_ipg_legkra_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legkra_hair_01_IconInv.ipg_legkra_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legpar_hair_01_Desc_C",
+    "LocalizedName": "Parrot Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legpar_hair_01_desc.BP_ipg_legpar_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legpar_hair_01_IconInv.ipg_legpar_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legros_hair_01_Desc_C",
+    "LocalizedName": "Wild Rose Waxed Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legros_hair_01_desc.BP_ipg_legros_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legros_hair_01_IconInv.ipg_legros_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legros_hair_02_Desc_C",
+    "LocalizedName": "Wild Rose Floral Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legros_hair_02_desc.BP_ipg_legros_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legros_hair_02_IconInv.ipg_legros_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legske_hair_01_Desc_C",
+    "LocalizedName": "Bone Crusher High-Tie Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legske_hair_01_desc.BP_ipg_legske_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legske_hair_01_IconInv.ipg_legske_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legske_hair_02_Desc_C",
+    "LocalizedName": "Bone Crusher Adorned Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legske_hair_02_desc.BP_ipg_legske_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legske_hair_02_IconInv.ipg_legske_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legund_hair_01_Desc_C",
+    "LocalizedName": "Tagged Hair of the Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legund_hair_01_desc.BP_ipg_legund_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legund_hair_01_IconInv.ipg_legund_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_legund_hair_02_Desc_C",
+    "LocalizedName": "Dipped Hair of the Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_legund_hair_02_desc.BP_ipg_legund_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_legund_hair_02_IconInv.ipg_legund_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_mgh_hair_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Short Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_mgh_hair_01_desc.BP_ipg_mgh_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_mgh_hair_01_IconInv.ipg_mgh_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_mgh_hair_02_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Medium Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_mgh_hair_02_desc.BP_ipg_mgh_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_mgh_hair_02_IconInv.ipg_mgh_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_mhs_hair_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_mhs_hair_01_desc.BP_ipg_mhs_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_mhs_hair_01_IconInv.ipg_mhs_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_mhs_hair_02_Desc_C",
+    "LocalizedName": "Master of the High Seas Loose Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_mhs_hair_02_desc.BP_ipg_mhs_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_mhs_hair_02_IconInv.ipg_mhs_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_Ipg_mst_hair_01_Desc_C",
+    "LocalizedName": "Morningstar Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_mst_hair_01_desc.BP_Ipg_mst_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_mst_hair_01_IconInv.ipg_mst_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_shw_hair_01_Desc_C",
+    "LocalizedName": "Shadow Tide Suave Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_shw_hair_01_desc.BP_ipg_shw_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_shw_hair_01_IconInv.ipg_shw_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_shw_hair_02_Desc_C",
+    "LocalizedName": "Shadow Tide Serene Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_shw_hair_02_desc.BP_ipg_shw_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_shw_hair_02_IconInv.ipg_shw_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_slc_hair_01_Desc_C",
+    "LocalizedName": "Silver Coin Pinned Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_slc_hair_01_desc.BP_ipg_slc_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_slc_hair_01_IconInv.ipg_slc_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_slc_hair_02_Desc_C",
+    "LocalizedName": "Silver Coin Slick Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_slc_hair_02_desc.BP_ipg_slc_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_slc_hair_02_IconInv.ipg_slc_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_spa_hair_01_Desc_C",
+    "LocalizedName": "Naval Commander Short Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_spa_hair_01_desc.BP_ipg_spa_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_spa_hair_01_IconInv.ipg_spa_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_spa_hair_02_Desc_C",
+    "LocalizedName": "Naval Commander Long Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_spa_hair_02_desc.BP_ipg_spa_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_spa_hair_02_IconInv.ipg_spa_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_spd_hair_01_Desc_C",
+    "LocalizedName": "Spider's Venom Swept-Back Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_spd_hair_01_desc.BP_ipg_spd_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_spd_hair_01_IconInv.ipg_spd_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_spd_hair_02_Desc_C",
+    "LocalizedName": "Spider's Venom Bun Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_spd_hair_02_desc.BP_ipg_spd_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_spd_hair_02_IconInv.ipg_spd_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_sth_hair_01_Desc_C",
+    "LocalizedName": "Midnight Blades Tied Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_sth_hair_01_desc.BP_ipg_sth_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_sth_hair_01_IconInv.ipg_sth_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_sth_hair_02_Desc_C",
+    "LocalizedName": "Midnight Blades Twin-Plait Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_sth_hair_02_desc.BP_ipg_sth_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_sth_hair_02_IconInv.ipg_sth_hair_02_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_yul_hair_01_Desc_C",
+    "LocalizedName": "Bell Brigade Streaked Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_yul_hair_01_desc.BP_ipg_yul_hair_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_yul_hair_01_IconInv.ipg_yul_hair_01_IconInv"
+  },
+  {
+    "Type": "Hair",
+    "Name": "BP_ipg_yul_hair_02_Desc_C",
+    "LocalizedName": "Bell Brigade Tied Hair",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hair/bp_ipg_yul_hair_02_desc.BP_ipg_yul_hair_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hair/ipg_yul_hair_02_IconInv.ipg_yul_hair_02_IconInv"
+  }
+]

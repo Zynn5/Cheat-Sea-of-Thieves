@@ -1,0 +1,1458 @@
+[
+  {
+    "Type": "Sniper",
+    "Name": "wpn_musket_02_a",
+    "LocalizedName": "Musketeer Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_musket_02_a.wpn_musket_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_musket_02_a_IconInv.wpn_musket_02_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_01_a",
+    "LocalizedName": "(PLACEHOLDER) Sniper Rifle 01 A",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_01_a.wpn_sniper_rifle_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_01_a_IconInv.wpn_sniper_rifle_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_01_b",
+    "LocalizedName": "(PLACEHOLDER) Sniper Rifle 01 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_01_b.wpn_sniper_rifle_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_01_b_IconInv.wpn_sniper_rifle_01_b_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_01_c",
+    "LocalizedName": "(PLACEHOLDER) Sniper Rifle 01 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_01_c.wpn_sniper_rifle_01_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_01_c_IconInv.wpn_sniper_rifle_01_c_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_02_a",
+    "LocalizedName": "Seasoned Sailor Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_02_a.wpn_sniper_rifle_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_02_a_IconInv.wpn_sniper_rifle_02_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_02_b",
+    "LocalizedName": "(PLACEHOLDER) Sniper Rifle 02 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_02_b.wpn_sniper_rifle_02_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_02_b_IconInv.wpn_sniper_rifle_02_b_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_02_c",
+    "LocalizedName": "(PLACEHOLDER) Sniper Rifle 02 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_02_c.wpn_sniper_rifle_02_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_02_c_IconInv.wpn_sniper_rifle_02_c_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_03_a",
+    "LocalizedName": "(PLACEHOLDER) Sniper Rifle 03 A",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_03_a.wpn_sniper_rifle_03_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_03_a_IconInv.wpn_sniper_rifle_03_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_03_b",
+    "LocalizedName": "(PLACEHOLDER) Sniper Rifle 03 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_03_b.wpn_sniper_rifle_03_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_03_b_IconInv.wpn_sniper_rifle_03_b_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_03_c",
+    "LocalizedName": "(PLACEHOLDER) Sniper Rifle 03 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_03_c.wpn_sniper_rifle_03_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_03_c_IconInv.wpn_sniper_rifle_03_c_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_03_d",
+    "LocalizedName": "(PLACEHOLDER) Sniper Rifle 03 D",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_03_d.wpn_sniper_rifle_03_d",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_03_d_IconInv.wpn_sniper_rifle_03_d_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_anc_01_a",
+    "LocalizedName": "Ancient Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_anc_01_a.wpn_sniper_rifle_anc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_anc_01_a_IconInv.wpn_sniper_rifle_anc_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ann_01_a",
+    "LocalizedName": "Lustrous Legend Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ann_01_a.wpn_sniper_rifle_ann_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ann_01_a_IconInv.wpn_sniper_rifle_ann_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_01_a",
+    "LocalizedName": "Glorious Sea Dog Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_01_a.wpn_sniper_rifle_arn_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arn_01_a_IconInv.wpn_sniper_rifle_arn_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_01_a_v01",
+    "LocalizedName": "Triumphant Sea Dog Eye of Reach ",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_01_a.wpn_sniper_rifle_arn_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_arn_01_a_v01.wpn_sniper_rifle_arn_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arn_01_a_v01_IconInv.wpn_sniper_rifle_arn_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_01_a_v02",
+    "LocalizedName": "Fallen Sea Dog Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_01_a.wpn_sniper_rifle_arn_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_arn_01_a_v02.wpn_sniper_rifle_arn_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arn_01_a_v02_IconInv.wpn_sniper_rifle_arn_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_azr_01_a",
+    "LocalizedName": "Azure Scout Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_azr_01_a.wpn_sniper_rifle_arn_azr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arn_azr_01_a_IconInv.wpn_sniper_rifle_arn_azr_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_jak_01_a",
+    "LocalizedName": "Flaming Jackal Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_jak_01_a.wpn_sniper_rifle_arn_jak_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arn_jak_01_a_IconInv.wpn_sniper_rifle_arn_jak_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_jak_01_a_v02",
+    "LocalizedName": "Golden Chaser Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_jak_01_a.wpn_sniper_rifle_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_sniper_rifle_arn_gch_01_a.wpn_sniper_rifle_arn_gch_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arn_jak_01_a_v02_IconInv.wpn_sniper_rifle_arn_jak_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_jak_01_a_v03",
+    "LocalizedName": "Lucky Rover Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_jak_01_a.wpn_sniper_rifle_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_sniper_rifle_arn_rov_01_a.wpn_sniper_rifle_arn_rov_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arn_jak_01_a_v03_IconInv.wpn_sniper_rifle_arn_jak_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_jak_01_a_v04",
+    "LocalizedName": "Regal Hound Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_jak_01_a.wpn_sniper_rifle_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_sniper_rifle_arnrho_01_a.wpn_sniper_rifle_arnrho_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arn_jak_01_a_v04_IconInv.wpn_sniper_rifle_arn_jak_01_a_v04_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_jak_01_a_v05",
+    "LocalizedName": "Good Boy Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_jak_01_a.wpn_sniper_rifle_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_sniper_rifle_arnboy_01_a.wpn_sniper_rifle_arnboy_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arnboy_a_IconInv.wpn_sniper_rifle_arnboy_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_jak_01_a_v06",
+    "LocalizedName": "Midnight Prowler Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_jak_01_a.wpn_sniper_rifle_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_sniper_rifle_arnmnp_01_a.wpn_sniper_rifle_arnmnp_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arn_01_a_v06_IconInv.wpn_sniper_rifle_arn_01_a_v06_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_arn_luc_01_a",
+    "LocalizedName": "Lucky Hand Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_arn_luc_01_a.wpn_sniper_rifle_arn_luc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_arn_luc_01_a_IconInv.wpn_sniper_rifle_arn_luc_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ash_01_a",
+    "LocalizedName": "Eye of Reach of the Ashen Dragon",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ash_01_a.wpn_sniper_rifle_ash_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ash_01_a_IconInv.wpn_sniper_rifle_ash_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_aws_01_a",
+    "LocalizedName": "Cartographer Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_aws_01_a.wpn_sniper_rifle_aws_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_aws_01_a_IconInv.wpn_sniper_rifle_aws_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ban_01_a",
+    "LocalizedName": "Cronch Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ban_01_a.wpn_sniper_rifle_ban_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ban_01_a_IconInv.wpn_sniper_rifle_ban_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bcr_01_a",
+    "LocalizedName": "Bonechiller Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bcr_01_a.wpn_sniper_rifle_bcr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bcr_01_a_IconInv.wpn_sniper_rifle_bcr_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bdg_01_a",
+    "LocalizedName": "Obsidian Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bdg_01_a.wpn_sniper_rifle_bdg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bdg_01_a_IconInv.wpn_sniper_rifle_bdg_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bdg_01_a_v01",
+    "LocalizedName": "Ruby Viper Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bdg_01_a.wpn_sniper_rifle_bdg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_bdg_01_a_v01.wpn_sniper_rifle_bdg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bdg_01_a_v01_IconInv.wpn_sniper_rifle_bdg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bdg_01_a_v02",
+    "LocalizedName": "Cobalt Kestrel Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bdg_01_a.wpn_sniper_rifle_bdg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_bdg_01_a_v02.wpn_sniper_rifle_bdg_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bdg_01_a_v02_IconInv.wpn_sniper_rifle_bdg_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bhu_01_a",
+    "LocalizedName": "Boarhunter Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bhu_01_a.wpn_sniper_rifle_bhu_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bhu_01_a_IconInv.wpn_sniper_rifle_bhu_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bic_01_a",
+    "LocalizedName": "Tundra Wanderer Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bic_01_a.wpn_sniper_rifle_bic_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bic_01_a_IconInv.wpn_sniper_rifle_bic_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bik_01_a",
+    "LocalizedName": "Islehopper Outlaw Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bik_01_a.wpn_sniper_rifle_bik_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bik_01_a_IconInv.wpn_sniper_rifle_bik_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bik_01_a_v02",
+    "LocalizedName": "Stone Islehopper Outlaw Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bik_01_a.wpn_sniper_rifle_bik_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_bik_01_a_v02.wpn_sniper_rifle_bik_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bik_01_a_v02_IconInv.wpn_sniper_rifle_bik_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_blb_01_a",
+    "LocalizedName": "Placeholder Name",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_blb_01_a.wpn_sniper_rifle_blb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_blb_01_a_IconInv.wpn_sniper_rifle_blb_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_blb_01_a_v02",
+    "LocalizedName": "Dire Dark Warsmith Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_blb_01_a.wpn_sniper_rifle_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_blb_01_a_v02.wpn_sniper_rifle_blb_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_blb_01_a_v02_IconInv.wpn_sniper_rifle_blb_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_blb_01_a_v03",
+    "LocalizedName": "Damned Dark Warsmith Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_blb_01_a.wpn_sniper_rifle_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_blb_01_a_v03.wpn_sniper_rifle_blb_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_blb_01_a_v03_IconInv.wpn_sniper_rifle_blb_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ble_01_a",
+    "LocalizedName": "Alter Ego Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ble_01_a.wpn_sniper_rifle_ble_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ble_01_a_IconInv.wpn_sniper_rifle_ble_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_blk_01_a",
+    "LocalizedName": "Forsaken Ashes Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_blk_01_a.wpn_sniper_rifle_blk_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_blk_01_a_IconInv.wpn_sniper_rifle_blk_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_blk_01_a_v01",
+    "LocalizedName": "Scorched Forsaken Ashes Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_blk_01_a.wpn_sniper_rifle_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_blk_01_a_v01.wpn_sniper_rifle_blk_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_blk_01_a_v01_IconInv.wpn_sniper_rifle_blk_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_blk_01_a_v02",
+    "LocalizedName": "Seared Forsaken Ashes Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_blk_01_a.wpn_sniper_rifle_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_blk_01_a_v02.wpn_sniper_rifle_blk_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_blk_01_a_v02_IconInv.wpn_sniper_rifle_blk_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bns_01_a",
+    "LocalizedName": "Bleakheart Banshee Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bns_01_a.wpn_sniper_rifle_bns_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bns_01_a_IconInv.wpn_sniper_rifle_bns_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bot_01_a",
+    "LocalizedName": "'Launch Crew' Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bot_01_a.wpn_sniper_rifle_bot_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bot_01_a_IconInv.wpn_sniper_rifle_bot_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bot_01_a_v01",
+    "LocalizedName": "X Marks the Spot Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bot_01_a.wpn_sniper_rifle_bot_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_sniper_rifle_ten_01_a.wpn_sniper_rifle_ten_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ten_01_a_IconInv.wpn_sniper_rifle_ten_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_bwy_01_a",
+    "LocalizedName": "Spirit of Blackwyche Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_bwy_01_a.wpn_sniper_rifle_bwy_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_bwy_01_a_IconInv.wpn_sniper_rifle_bwy_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_cde_01_a",
+    "LocalizedName": "LeChuck's Legacy Eye of Reach",
+    "ModelPath": "",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_cde_01_a_IconInv.wpn_sniper_rifle_cde_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_cel_01_a",
+    "LocalizedName": "Lodestar Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_cel_01_a.wpn_sniper_rifle_cel_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_cel_01_a_IconInv.wpn_sniper_rifle_cel_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_cel_01_b",
+    "LocalizedName": "Cardinal Lodestar Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_cel_01_b.wpn_sniper_rifle_cel_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_cel_01_b_IconInv.wpn_sniper_rifle_cel_01_b_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_chi_01_a",
+    "LocalizedName": "Fates of Fortune Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_chi_01_a.wpn_sniper_rifle_chi_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_chi_01_a_IconInv.wpn_sniper_rifle_chi_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_cmr_01",
+    "LocalizedName": "Checkmate Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_cmr_01.wpn_sniper_rifle_cmr_01",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_cmr_01_IconInv.wpn_sniper_rifle_cmr_01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_col_01_a",
+    "LocalizedName": "Frostbite Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_col_01_a.wpn_sniper_rifle_col_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_col_01_a_IconInv.wpn_sniper_rifle_col_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_cor_01_a",
+    "LocalizedName": "Dashing Duellist Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_cor_01_a.wpn_sniper_rifle_cor_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_cor_01_a_IconInv.wpn_sniper_rifle_cor_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_cra_01_a",
+    "LocalizedName": "Ocean Crawler Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_cra_01_a.wpn_sniper_rifle_cra_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_cra_01_a_IconInv.wpn_sniper_rifle_cra_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_cra_01_a_v01",
+    "LocalizedName": "Azure Ocean Crawler Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_cra_01_a.wpn_sniper_rifle_cra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_cra_01_a_v01.wpn_sniper_rifle_cra_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_cra_01_a_v01_IconInv.wpn_sniper_rifle_cra_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_cra_01_a_v02",
+    "LocalizedName": "Deep Ocean Crawler Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_cra_01_a.wpn_sniper_rifle_cra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_cra_01_a_v02.wpn_sniper_rifle_cra_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_cra_01_a_v02_IconInv.wpn_sniper_rifle_cra_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_cre_01_a",
+    "LocalizedName": "Gilded Phoenix Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_cre_01_a.wpn_sniper_rifle_cre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_cre_01_a_IconInv.wpn_sniper_rifle_cre_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_crv_01_a",
+    "LocalizedName": "Carpenter’s Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_crv_01_a.wpn_sniper_rifle_crv_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_crv_01_a_IconInv.wpn_sniper_rifle_crv_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_crv_01_a_v01",
+    "LocalizedName": "Ironwood Carpenter’s Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_crv_01_a.wpn_sniper_rifle_crv_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_crv_01_a_v01.wpn_sniper_rifle_crv_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_crv_01_a_v01_IconInv.wpn_sniper_rifle_crv_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_crv_01_a_v02",
+    "LocalizedName": "Stonebark Carpenter’s Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_crv_01_a.wpn_sniper_rifle_crv_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_crv_01_a_v02.wpn_sniper_rifle_crv_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_crv_01_a_v02_IconInv.wpn_sniper_rifle_crv_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ctg_01_a",
+    "LocalizedName": "Shoreline Scouts Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ctg_01_a.wpn_sniper_rifle_ctg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ctg_01_a_IconInv.wpn_sniper_rifle_ctg_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_dco_01_a",
+    "LocalizedName": "Dark Skies Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_dco_01_a.wpn_sniper_rifle_dco_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_dco_01_a_IconInv.wpn_sniper_rifle_dco_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_dde_01_a",
+    "LocalizedName": "Wrecker Wrangler Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_dde_01_a.wpn_sniper_rifle_dde_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_dde_01_a_IconInv.wpn_sniper_rifle_dde_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ddf_01_a",
+    "LocalizedName": "Pirate Pugilist Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ddf_01_a.wpn_sniper_rifle_ddf_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ddf_01_a_IconInv.wpn_sniper_rifle_ddf_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_eas_01_a",
+    "LocalizedName": "Eastern Winds Jade Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_eas_01_a.wpn_sniper_rifle_eas_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_eas_01_a_IconInv.wpn_sniper_rifle_eas_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_eas_01_a_v01",
+    "LocalizedName": "Eastern Winds Sapphire Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_eas_01_a.wpn_sniper_rifle_eas_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_eas_01_a_v01.wpn_sniper_rifle_eas_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_eas_01_a_v01_IconInv.wpn_sniper_rifle_eas_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_eas_01_a_v02",
+    "LocalizedName": "Eastern Winds Ruby Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_eas_01_a.wpn_sniper_rifle_eas_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_eas_01_a_v02.wpn_sniper_rifle_eas_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_eas_01_a_v02_IconInv.wpn_sniper_rifle_eas_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ecp_01_a",
+    "LocalizedName": "Eclipse Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ecp_01_a.wpn_sniper_rifle_ecp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ecp_01_a_IconInv.wpn_sniper_rifle_ecp_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_elb_01_a",
+    "LocalizedName": "Royal Sovereign Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_elb_01_a.wpn_sniper_rifle_elb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_elb_01_a_IconInv.wpn_sniper_rifle_elb_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_elb_01_a_v01",
+    "LocalizedName": "Imperial Sovereign Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_elb_01_a.wpn_sniper_rifle_elb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_elb_01_a_v01.wpn_sniper_rifle_elb_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_elb_01_a_v01_IconInv.wpn_sniper_rifle_elb_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_elb_01_a_v02",
+    "LocalizedName": "Sovereign Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_elb_01_a.wpn_sniper_rifle_elb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_elb_01_a_v02.wpn_sniper_rifle_elb_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_elb_01_a_v02_IconInv.wpn_sniper_rifle_elb_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_eri_01_a",
+    "LocalizedName": "Lightbearer Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_eri_01_a.wpn_sniper_rifle_eri_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_eri_01_a_IconInv.wpn_sniper_rifle_eri_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_evp_01_a",
+    "LocalizedName": "Mad Monkey Eye of Reach",
+    "ModelPath": "",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_evp_01_a_IconInv.wpn_sniper_rifle_evp_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_fhu_01_a",
+    "LocalizedName": "Prehistoric Plunderer Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_fhu_01_a.wpn_sniper_rifle_fhu_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_fhu_01_a_IconInv.wpn_sniper_rifle_fhu_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_frb_01_a",
+    "LocalizedName": "Dark Adventurers Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_frb_01_a.wpn_sniper_rifle_frb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_frb_01_a_IconInv.wpn_sniper_rifle_frb_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_gdl_01_a",
+    "LocalizedName": "Gold Leaf Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_gdl_01_a.wpn_sniper_rifle_gdl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_gdl_01_a_IconInv.wpn_sniper_rifle_gdl_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_gho_01_a",
+    "LocalizedName": "Ghost Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_gho_01_a.wpn_sniper_rifle_gho_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_gho_01_a_IconInv.wpn_sniper_rifle_gho_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_gho_01_a_v01",
+    "LocalizedName": "Guardian Ghost Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_gho_01_a.wpn_sniper_rifle_gho_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_gho_01_a_v01.wpn_sniper_rifle_gho_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_gho_01_a_v01_IconInv.wpn_sniper_rifle_gho_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_gkg_01_a",
+    "LocalizedName": "King's Ransom Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_gkg_01_a.wpn_sniper_rifle_gkg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_gkg_01_a_IconInv.wpn_sniper_rifle_gkg_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_gkg_01_a_v01",
+    "LocalizedName": "False King's Ransom Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_gkg_01_a.wpn_sniper_rifle_gkg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_gkg_01_a_v01.wpn_sniper_rifle_gkg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_gkg_01_a_v01_IconInv.wpn_sniper_rifle_gkg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_gla_01_a",
+    "LocalizedName": "Graveyard Gladiator Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_gla_01_a.wpn_sniper_rifle_gla_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_gla_01_a_IconInv.wpn_sniper_rifle_gla_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_gld_01_a",
+    "LocalizedName": "Gold Hoarders Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_gld_01_a.wpn_sniper_rifle_gld_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_gld_01_a_IconInv.wpn_sniper_rifle_gld_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_gld_ghw_01_a",
+    "LocalizedName": "Tribute Peak Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_gld_ghw_01_a.wpn_sniper_rifle_gld_ghw_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_gld_ghw_01_a_IconInv.wpn_sniper_rifle_gld_ghw_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_gnl_01_a",
+    "LocalizedName": "Golden Nile Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_gnl_01_a.wpn_sniper_rifle_gnl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_gnl_01_a_IconInv.wpn_sniper_rifle_gnl_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_grd_01_a",
+    "LocalizedName": "Bosun Brewmaster Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_grd_01_a.wpn_sniper_rifle_grd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_grd_01_a_IconInv.wpn_sniper_rifle_grd_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_grm_01_a",
+    "LocalizedName": "Inner Sanctum Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_grm_01_a.wpn_sniper_rifle_grm_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_grm_01_a_IconInv.wpn_sniper_rifle_grm_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_hal_01_a",
+    "LocalizedName": "Soulflame Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_hal_01_a.wpn_sniper_rifle_hal_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_hal_01_a_IconInv.wpn_sniper_rifle_hal_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_hlo_02_a",
+    "LocalizedName": "Infinite Depths Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_hlo_02_a.wpn_sniper_rifle_hlo_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_hlo_02_a_IconInv.wpn_sniper_rifle_hlo_02_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_hnt_01_a",
+    "LocalizedName": "Living Depths Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_hnt_01_a.wpn_sniper_rifle_hnt_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_hnt_01_a_IconInv.wpn_sniper_rifle_hnt_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_hwm_01_a",
+    "LocalizedName": "Hunter Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_hwm_01_a.wpn_sniper_rifle_hwm_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_hwm_01_a_IconInv.wpn_sniper_rifle_hwm_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_hwm_01_a_v01",
+    "LocalizedName": "Dawn Hunter Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_hwm_01_a.wpn_sniper_rifle_hwm_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_hwm_01_a_v01.wpn_sniper_rifle_hwm_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_hwm_01_a_v01_IconInv.wpn_sniper_rifle_hwm_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_hwm_01_a_v02",
+    "LocalizedName": "Twilight Hunter Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_hwm_01_a.wpn_sniper_rifle_hwm_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_hwm_01_a_v02.wpn_sniper_rifle_hwm_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_hwm_01_a_v02_IconInv.wpn_sniper_rifle_hwm_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_hwm_02_a",
+    "LocalizedName": "Meridian Hunter Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_hwm_02_a.wpn_sniper_rifle_hwm_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_hwm_02_a_IconInv.wpn_sniper_rifle_hwm_02_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ice_01_a",
+    "LocalizedName": "Frozen Horizon Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ice_01_a.wpn_sniper_rifle_ice_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ice_01_a_IconInv.wpn_sniper_rifle_ice_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ild_01_a",
+    "LocalizedName": "Beachcomber's Bounty Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ild_01_a.wpn_sniper_rifle_ild_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ild_01_a_IconInv.wpn_sniper_rifle_ild_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_irt_01_a",
+    "LocalizedName": "Iron Turtle Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_irt_01_a.wpn_sniper_rifle_irt_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_irt_01_a_IconInv.wpn_sniper_rifle_irt_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ivo_01_a",
+    "LocalizedName": "Cultured Aristocrat Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ivo_01_a.wpn_sniper_rifle_ivo_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ivo_01_a_IconInv.wpn_sniper_rifle_ivo_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ivo_01_a_v02",
+    "LocalizedName": "Aristocrat Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ivo_01_a.wpn_sniper_rifle_ivo_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_ivo_01_a_v02.wpn_sniper_rifle_ivo_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ivo_01_a_v02_IconInv.wpn_sniper_rifle_ivo_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_jlf_01_a",
+    "LocalizedName": "Sting Tide Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_jlf_01_a.wpn_sniper_rifle_jlf_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_jlf_01_a_IconInv.wpn_sniper_rifle_jlf_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_jms_01_a",
+    "LocalizedName": "Deadlock Jailer Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_jms_01_a.wpn_sniper_rifle_jms_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_jms_01_a_IconInv.wpn_sniper_rifle_jms_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_jst_01_a",
+    "LocalizedName": "[PH] Dark Jester Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_jst_01_a.wpn_sniper_rifle_jst_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_jst_01_a_IconInv.wpn_sniper_rifle_jst_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_kil_01_b",
+    "LocalizedName": "Cutthroat Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_kil_01_b.wpn_sniper_rifle_kil_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_kil_01_b_IconInv.wpn_sniper_rifle_kil_01_b_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_klw_01_a",
+    "LocalizedName": "Killer Whale Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_klw_01_a.wpn_sniper_rifle_klw_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_klw_01_a_IconInv.wpn_sniper_rifle_klw_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_kra_01_a",
+    "LocalizedName": "Kraken Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_kra_01_a.wpn_sniper_rifle_kra_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_kra_01_a_IconInv.wpn_sniper_rifle_kra_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_kra_01_a_v01",
+    "LocalizedName": "Venomous Kraken Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_kra_01_a.wpn_sniper_rifle_kra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_kra_01_a_v01.wpn_sniper_rifle_kra_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_kra_01_a_v01_IconInv.wpn_sniper_rifle_kra_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_kra_01_a_v02",
+    "LocalizedName": "Inky Kraken Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_kra_01_a.wpn_sniper_rifle_kra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_kra_01_a_v02.wpn_sniper_rifle_kra_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_kra_01_a_v02_IconInv.wpn_sniper_rifle_kra_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_kri_01_a",
+    "LocalizedName": "Skin Scriber Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_kri_01_a.wpn_sniper_rifle_kri_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_kri_01_a_IconInv.wpn_sniper_rifle_kri_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_leg_01_a",
+    "LocalizedName": "Legendary Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_leg_01_a.wpn_sniper_rifle_leg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_leg_01_a_IconInv.wpn_sniper_rifle_leg_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_leg_01_a_v01",
+    "LocalizedName": "Legendary Fortune Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_leg_01_a.wpn_sniper_rifle_leg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_sniper_rifle_leg_01_a_v01.wpn_sniper_rifle_leg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_leg_01_a_v01_IconInv.wpn_sniper_rifle_leg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_lfs_01_a",
+    "LocalizedName": "Lionfish Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_lfs_01_a.wpn_sniper_rifle_lfs_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_lfs_01_a_IconInv.wpn_sniper_rifle_lfs_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_lmp_01_a",
+    "LocalizedName": "Lamplighter Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_lmp_01_a.wpn_sniper_rifle_lmp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_lmp_01_a_IconInv.wpn_sniper_rifle_lmp_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_lun_01_a",
+    "LocalizedName": "Lunar Festival Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_lun_01_a.wpn_sniper_rifle_lun_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_lun_01_a_IconInv.wpn_sniper_rifle_lun_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_mdu_01_a",
+    "LocalizedName": "Gorgon Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_mdu_01_a.wpn_sniper_rifle_mdu_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_mdu_01_a_IconInv.wpn_sniper_rifle_mdu_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_mnt_01_a",
+    "LocalizedName": "Labyrinth Looter Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_mnt_01_a.wpn_sniper_rifle_mnt_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_mnt_01_a_IconInv.wpn_sniper_rifle_mnt_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_mrh_01_a",
+    "LocalizedName": "Merchant Alliance Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_mrh_01_a.wpn_sniper_rifle_mrh_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_mrh_01_a_IconInv.wpn_sniper_rifle_mrh_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_mrh_gmu_01_a",
+    "LocalizedName": "Merchant Ambassador Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_mrh_gmu_01_a.wpn_sniper_rifle_mrh_gmu_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_mrh_gmu_01_a_IconInv.wpn_sniper_rifle_mrh_gmu_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_nhn_01_a",
+    "LocalizedName": "Silver Sepulchre Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_nhn_01_a.wpn_sniper_rifle_nhn_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_nhn_01_a_IconInv.wpn_sniper_rifle_nhn_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_nhn_01_a_v01",
+    "LocalizedName": "Sunlit Sepulchre Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_nhn_01_a.wpn_sniper_rifle_nhn_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_nhn_01_a_v01.wpn_sniper_rifle_nhn_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_nhn_01_a_v01_IconInv.wpn_sniper_rifle_nhn_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_oos_01_a",
+    "LocalizedName": "Order of Souls Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_oos_01_a.wpn_sniper_rifle_oos_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_oos_01_a_IconInv.wpn_sniper_rifle_oos_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_oos_dre_01_a",
+    "LocalizedName": "Relic of Darkness Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_oos_dre_01_a.wpn_sniper_rifle_oos_dre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_oos_dre_01_a_IconInv.wpn_sniper_rifle_oos_dre_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_owl_01_a",
+    "LocalizedName": "Soaring Oracle Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_owl_01_a.wpn_sniper_rifle_owl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_owl_01_a_IconInv.wpn_sniper_rifle_owl_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_par_01_a",
+    "LocalizedName": "Parrot Eye Of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_par_01_a.wpn_sniper_rifle_par_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_par_01_a_IconInv.wpn_sniper_rifle_par_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_par_01_a_v01",
+    "LocalizedName": "Sunshine Parrot Eye Of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_par_01_a.wpn_sniper_rifle_par_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_par_01_a_v01.wpn_sniper_rifle_par_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_par_01_a_v01_IconInv.wpn_sniper_rifle_par_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_par_01_a_v02",
+    "LocalizedName": "Nightshine Parrot Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_par_01_a.wpn_sniper_rifle_par_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_par_01_a_v02.wpn_sniper_rifle_par_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_par_01_a_v02_IconInv.wpn_sniper_rifle_par_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_pin_01_a",
+    "LocalizedName": "Paradise Garden Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_pin_01_a.wpn_sniper_rifle_pin_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_pin_01_a_IconInv.wpn_sniper_rifle_pin_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_pio_01_a",
+    "LocalizedName": "Silver Blade Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_pio_01_a.wpn_sniper_rifle_pio_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_pio_01_a_IconInv.wpn_sniper_rifle_pio_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_pio_01_a_v01",
+    "LocalizedName": "Sapphire Blade Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_pio_01_a.wpn_sniper_rifle_pio_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_pio_01_a_v01.wpn_sniper_rifle_pio_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_pio_01_a_v01_IconInv.wpn_sniper_rifle_pio_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_plg_01_a",
+    "LocalizedName": "Sawbones Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_plg_01_a.wpn_sniper_rifle_plg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_plg_01_a_IconInv.wpn_sniper_rifle_plg_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_plt_01_a",
+    "LocalizedName": "Mandrake Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_plt_01_a.wpn_sniper_rifle_plt_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_plt_01_a_IconInv.wpn_sniper_rifle_plt_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_pol_01_a",
+    "LocalizedName": "Admiral Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_pol_01_a.wpn_sniper_rifle_pol_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_pol_01_a_IconInv.wpn_sniper_rifle_pol_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_pol_01_a_v01",
+    "LocalizedName": "Ceremonial Admiral Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_pol_01_a.wpn_sniper_rifle_pol_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_pol_01_a_v01.wpn_sniper_rifle_pol_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_pol_01_a_v01_IconInv.wpn_sniper_rifle_pol_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_pol_01_a_v02",
+    "LocalizedName": "Grand Admiral Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_pol_01_a.wpn_sniper_rifle_pol_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_pol_01_a_v02.wpn_sniper_rifle_pol_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_pol_01_a_v02_IconInv.wpn_sniper_rifle_pol_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_prm_xms_01_a",
+    "LocalizedName": "Festival of Giving Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_prm_xms_01_a.wpn_sniper_rifle_prm_xms_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_prm_xms_01_a_IconInv.wpn_sniper_rifle_prm_xms_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_pty_01_a",
+    "LocalizedName": "Party Boat Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_pty_01_a.wpn_sniper_rifle_pty_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_pty_01_a_IconInv.wpn_sniper_rifle_pty_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_pum_01_a",
+    "LocalizedName": "Jack O' Looter Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_pum_01_a.wpn_sniper_rifle_pum_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_pum_01_a_IconInv.wpn_sniper_rifle_pum_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_pyr_01_a",
+    "LocalizedName": "Barrel Bombardier Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_pyr_01_a.wpn_sniper_rifle_pyr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_pyr_01_a_IconInv.wpn_sniper_rifle_pyr_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_rea_mys_01_a",
+    "LocalizedName": "Masked Renegade Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_rea_mys_01_a.wpn_sniper_rifle_rea_mys_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_rea_mys_01_a_IconInv.wpn_sniper_rifle_rea_mys_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_roc_01_a",
+    "LocalizedName": "Rococo Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_roc_01_a.wpn_sniper_rifle_roc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_roc_01_a_IconInv.wpn_sniper_rifle_roc_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ros_01_a_v01",
+    "LocalizedName": "Thriving Wild Rose Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ros_01_a.wpn_sniper_rifle_ros_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_ros_01_a_v01.wpn_sniper_rifle_ros_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ros_01_a_v01_IconInv.wpn_sniper_rifle_ros_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_ros_01_a_v02",
+    "LocalizedName": "Wild Rose v02 Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_ros_01_a.wpn_sniper_rifle_ros_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_ros_01_a_v02.wpn_sniper_rifle_ros_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_ros_01_a_v02_IconInv.wpn_sniper_rifle_ros_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_roy_01_a",
+    "LocalizedName": "Regal Fortune Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_roy_01_a.wpn_sniper_rifle_roy_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_roy_01_a_IconInv.wpn_sniper_rifle_roy_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_rpr_01_a_v01",
+    "LocalizedName": "Legendary Spirit Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_rpr_01_a.wpn_sniper_rifle_rpr_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_rpr_01_a_v01.wpn_sniper_rifle_rpr_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_rpr_01_a_v01_IconInv.wpn_sniper_rifle_rpr_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_rpr_02_a",
+    "LocalizedName": "Reaper's Bones Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_rpr_02_a.wpn_sniper_rifle_rpr_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_rpr_02_a_IconInv.wpn_sniper_rifle_rpr_02_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_rre_01_a",
+    "LocalizedName": "Riptide Rodeo Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_rre_01_a.wpn_sniper_rifle_rre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_rre_01_a_IconInv.wpn_sniper_rifle_rre_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_rrv_01_a",
+    "LocalizedName": "Royal Revenge Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_rrv_01_a.wpn_sniper_rifle_rrv_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_rrv_01_a_IconInv.wpn_sniper_rifle_rrv_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_rvn_01_a",
+    "LocalizedName": "Ravenwood Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_rvn_01_a.wpn_sniper_rifle_rvn_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_rvn_01_a_IconInv.wpn_sniper_rifle_rvn_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_s4_01_a",
+    "LocalizedName": "The Ballista Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_s4_01_a.wpn_sniper_rifle_s4_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_s4_01_a_IconInv.wpn_sniper_rifle_s4_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_s7_01_a",
+    "LocalizedName": "Splash Fight Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_s7_01_a.wpn_sniper_rifle_s7_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_s7_01_a_IconInv.wpn_sniper_rifle_s7_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_sab_01_a",
+    "LocalizedName": "Night Wulf Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_sab_01_a.wpn_sniper_rifle_sab_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_sab_01_a_IconInv.wpn_sniper_rifle_sab_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_sab_01_a_v01",
+    "LocalizedName": "Lone Night Wulf Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_sab_01_a.wpn_sniper_rifle_sab_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_sab_01_a_v01.wpn_sniper_rifle_sab_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_sab_01_a_v01_IconInv.wpn_sniper_rifle_sab_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_sak_01_a",
+    "LocalizedName": "Spring Blossom Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_sak_01_a.wpn_sniper_rifle_sak_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_sak_01_a_IconInv.wpn_sniper_rifle_sak_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_sdr_01_a",
+    "LocalizedName": "Sea Serpent Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_sdr_01_a.wpn_sniper_rifle_sdr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_sdr_01_a_IconInv.wpn_sniper_rifle_sdr_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_sfl_01_a",
+    "LocalizedName": "Scene Stealer Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_sfl_01_a.wpn_sniper_rifle_sfl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_sfl_01_a_IconInv.wpn_sniper_rifle_sfl_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_shd_01_a",
+    "LocalizedName": "Bilge Rat Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_shd_01_a.wpn_sniper_rifle_shd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_shd_01_a_IconInv.wpn_sniper_rifle_shd_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_shd_01_a_v01",
+    "LocalizedName": "Castaway Bilge Rat Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_shd_01_a.wpn_sniper_rifle_shd_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_shd_01_a_v01.wpn_sniper_rifle_shd_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_shd_01_a_v01_IconInv.wpn_sniper_rifle_shd_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_shd_01_a_v02",
+    "LocalizedName": "Scurvy Bilge Rat Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_shd_01_a.wpn_sniper_rifle_shd_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_shd_01_a_v02.wpn_sniper_rifle_shd_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_shd_01_a_v02_IconInv.wpn_sniper_rifle_shd_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_shs_01_a",
+    "LocalizedName": "Radiant Comet Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_shs_01_a.wpn_sniper_rifle_shs_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_shs_01_a_IconInv.wpn_sniper_rifle_shs_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_skl_01_a",
+    "LocalizedName": "Bone Crusher Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_skl_01_a.wpn_sniper_rifle_skl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_skl_01_a_IconInv.wpn_sniper_rifle_skl_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_skl_01_a_v01",
+    "LocalizedName": "Fearless Bone Crusher Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_skl_01_a.wpn_sniper_rifle_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_skl_01_a_v01.wpn_sniper_rifle_skl_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_skl_01_a_v01_IconInv.wpn_sniper_rifle_skl_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_skl_01_a_v02",
+    "LocalizedName": "Bone Crusher Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_skl_01_a.wpn_sniper_rifle_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_skl_01_a_v02.wpn_sniper_rifle_skl_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_skl_01_a_v02_IconInv.wpn_sniper_rifle_skl_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_skl_01_a_v03",
+    "LocalizedName": "Obsidian Bone Crusher Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_skl_01_a.wpn_sniper_rifle_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_skl_01_a_v03.wpn_sniper_rifle_skl_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_skl_01_b_IconInv.wpn_sniper_rifle_skl_01_b_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_slc_01_a",
+    "LocalizedName": "Silver Coin Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_slc_01_a.wpn_sniper_rifle_slc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_slc_01_a_IconInv.wpn_sniper_rifle_slc_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_smc_01_a",
+    "LocalizedName": "Stormfish Chaser Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_smc_01_a.wpn_sniper_rifle_smc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_smc_01_a_IconInv.wpn_sniper_rifle_smc_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_smp_01_a",
+    "LocalizedName": "Sailor Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_smp_01_a.wpn_sniper_rifle_smp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_smp_01_a_IconInv.wpn_sniper_rifle_smp_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_smp_01_a_v03",
+    "LocalizedName": "Eye of Reach of the Damned",
+    "ModelPath": "/Game/Models/VFX/capsule_invertednormals.capsule_invertednormals",
+    "MaterialPath": "/Game/Materials/Instances/Ghosts/M_shroud_wieldable.M_shroud_wieldable",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_smp_01_a_v03_IconInv.wpn_sniper_rifle_smp_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_snd_01_a",
+    "LocalizedName": "Dreamers' Dust Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_snd_01_a.wpn_sniper_rifle_snd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_snd_01_a_IconInv.wpn_sniper_rifle_snd_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_sos_01_a",
+    "LocalizedName": "Sea of Sands Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_sos_01_a.wpn_sniper_rifle_sos_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_sos_01_a_IconInv.wpn_sniper_rifle_sos_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_tnk_01_a",
+    "LocalizedName": "Rogue Tinkerer Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_tnk_01_a.wpn_sniper_rifle_tnk_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_tnk_01_a_IconInv.wpn_sniper_rifle_tnk_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_tor_01_a",
+    "LocalizedName": "Dynasty of the Deep Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_tor_01_a.wpn_sniper_rifle_tor_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_tor_01_a_IconInv.wpn_sniper_rifle_tor_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_und_01_a",
+    "LocalizedName": "Eye of Reach of The Wailing Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_und_01_a.wpn_sniper_rifle_und_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_und_01_a_IconInv.wpn_sniper_rifle_und_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_und_01_a_v01",
+    "LocalizedName": "Eye of Reach of the Bristling Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_und_01_a.wpn_sniper_rifle_und_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_und_01_a_v01.wpn_sniper_rifle_und_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_und_01_a_v01_IconInv.wpn_sniper_rifle_und_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_und_01_a_v02",
+    "LocalizedName": "Eye of Reach of the Silent Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_und_01_a.wpn_sniper_rifle_und_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_und_01_a_v02.wpn_sniper_rifle_und_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_und_01_a_v02_IconInv.wpn_sniper_rifle_und_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_val_01_a",
+    "LocalizedName": "Reaper's Heart Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_val_01_a.wpn_sniper_rifle_val_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_val_01_a_IconInv.wpn_sniper_rifle_val_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_vmp_01_a",
+    "LocalizedName": "Crimson Crypt Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_vmp_01_a.wpn_sniper_rifle_vmp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_vmp_01_a_IconInv.wpn_sniper_rifle_vmp_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_wih_01_a",
+    "LocalizedName": "Coral Coven Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_wih_01_a.wpn_sniper_rifle_wih_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_wih_01_a_IconInv.wpn_sniper_rifle_wih_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_win_01_a",
+    "LocalizedName": "Shining Pegasus Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_win_01_a.wpn_sniper_rifle_win_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_win_01_a_IconInv.wpn_sniper_rifle_win_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_win_01_a_v01",
+    "LocalizedName": "Smouldering Pegasus Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_win_01_a.wpn_sniper_rifle_win_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_win_01_a_v01.wpn_sniper_rifle_win_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_win_01_a_v01_IconInv.wpn_sniper_rifle_win_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_wth_01_a",
+    "LocalizedName": "Sea Dog Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_wth_01_a.wpn_sniper_rifle_wth_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_wth_01_a_IconInv.wpn_sniper_rifle_wth_01_a_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_wth_01_a_v01",
+    "LocalizedName": "Ruffian Sea Dog Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_wth_01_a.wpn_sniper_rifle_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_wth_01_a_v01.wpn_sniper_rifle_wth_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_wth_01_a_v01_IconInv.wpn_sniper_rifle_wth_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_wth_01_a_v02",
+    "LocalizedName": "Rogue Sea Dog Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_wth_01_a.wpn_sniper_rifle_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_wth_01_a_v02.wpn_sniper_rifle_wth_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_wth_01_a_v02_IconInv.wpn_sniper_rifle_wth_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_wth_01_a_v03",
+    "LocalizedName": "Rascal Sea Dog Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_wth_01_a.wpn_sniper_rifle_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_sniper_rifle_wth_01_a_v03.wpn_sniper_rifle_wth_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_wth_01_a_v03_IconInv.wpn_sniper_rifle_wth_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sniper",
+    "Name": "wpn_sniper_rifle_xli_01_a",
+    "LocalizedName": "Mercenary Eye of Reach",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_sniper_rifle_xli_01_a.wpn_sniper_rifle_xli_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/EyeOfReach/wpn_sniper_rifle_xli_01_a_IconInv.wpn_sniper_rifle_xli_01_a_IconInv"
+  }
+]

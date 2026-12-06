@@ -1,0 +1,1010 @@
+﻿[
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_01_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set I",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_01_desc.BP_tattoo_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_1_IconInv.tattoo_set_1_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_02_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set II",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_02_desc.BP_tattoo_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_2_IconInv.tattoo_set_2_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_03_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set III",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_03_desc.BP_tattoo_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_3_IconInv.tattoo_set_3_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_04_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set IV",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_04_desc.BP_tattoo_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_4_IconInv.tattoo_set_4_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_05_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XVII",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_05_desc.BP_tattoo_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_generic_IconInv.tattoo_set_generic_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_06_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set V",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_06_desc.BP_tattoo_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_5_IconInv.tattoo_set_5_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_07_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set VI",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_07_desc.BP_tattoo_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_6_IconInv.tattoo_set_6_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_08_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XVIII",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_08_desc.BP_tattoo_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_generic_IconInv.tattoo_set_generic_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_09_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XIX",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_09_desc.BP_tattoo_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_generic_IconInv.tattoo_set_generic_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_10_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set VII",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_10_desc.BP_tattoo_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_7_IconInv.tattoo_set_7_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_11_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set VIII",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_11_desc.BP_tattoo_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_8_IconInv.tattoo_set_8_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_12_Desc_C",
+    "LocalizedName": "Ancient Ward Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_12_desc.BP_tattoo_12_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_pirate_12_IconInv.tattoo_body_set_pirate_12_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_13_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set IX",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_13_desc.BP_tattoo_13_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_9_IconInv.tattoo_set_9_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_14_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set X",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_14_desc.BP_tattoo_14_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_10_IconInv.tattoo_set_10_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_15_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XI",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_15_desc.BP_tattoo_15_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_11_IconInv.tattoo_set_11_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_16_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XII",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_16_desc.BP_tattoo_16_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_12_IconInv.tattoo_set_12_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_17_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XXI",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_17_desc.BP_tattoo_17_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_generic_IconInv.tattoo_set_generic_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_18_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XIII",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_18_desc.BP_tattoo_18_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_13_IconInv.tattoo_set_13_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_19_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XXII",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_19_desc.BP_tattoo_19_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_generic_IconInv.tattoo_set_generic_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_20_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XIV",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_20_desc.BP_tattoo_20_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_14_IconInv.tattoo_set_14_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_21_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XV",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_21_desc.BP_tattoo_21_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_15_IconInv.tattoo_set_15_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_22_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XVI",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_22_desc.BP_tattoo_22_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_16_IconInv.tattoo_set_16_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_23_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XXIII",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_23_desc.BP_tattoo_23_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_generic_IconInv.tattoo_set_generic_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_24_Desc_C",
+    "LocalizedName": "Sailor Tattoo Set XXIV",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_24_desc.BP_tattoo_24_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_generic_IconInv.tattoo_set_generic_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_atr_01_col_Desc_C",
+    "LocalizedName": "Dark Adventurers Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_atr_01_col_desc.BP_tattoo_atr_01_col_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_DarkAdventurer_IconInv.tattoo_body_set_DarkAdventurer_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_body_mhs_01_Desc_C",
+    "LocalizedName": "Fabled Fins Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_body_mhs_01_desc.BP_tattoo_body_mhs_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_17_Branded_TattooInv.tattoo_Season_17_Branded_TattooInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_Chicken_Desc_C",
+    "LocalizedName": "Dawn Caller Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_chicken_desc.BP_tattoo_Chicken_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_hnt_chicken_IconInv.tattoo_set_hnt_chicken_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_chi_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_chi_01_desc.BP_tattoo_chi_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Fates_of_Fortune_Golden_Chimera.tattoo_Fates_of_Fortune_Golden_Chimera"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_constellation_Desc_C",
+    "LocalizedName": "Ancient Skies Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_constellation_desc.BP_tattoo_constellation_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_13_Umbra.tattoo_Season_13_Umbra"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_dvr_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_dvr_01_desc.BP_tattoo_dvr_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_FS_IconInv.tattoo_set_FS_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_eld_01_col_Desc_C",
+    "LocalizedName": "Cartographer Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_eld_01_col_desc.BP_tattoo_eld_01_col_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_August_2023.tattoo_August_2023"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_kri_01_Desc_C",
+    "LocalizedName": "Skin Scriber Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_kri_01_desc.BP_tattoo_kri_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_KrakenInv.tattoo_KrakenInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_pig_Desc_C",
+    "LocalizedName": "Wild Hog Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_pig_desc.BP_tattoo_pig_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_hnt_pig_IconInv.tattoo_set_hnt_pig_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_potionseller_01_Desc_C",
+    "LocalizedName": "tattoo_potionseller_01",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_potionseller_01_desc.BP_tattoo_potionseller_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_roy_01_Desc_C",
+    "LocalizedName": "Regal Fortune Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_roy_01_desc.BP_tattoo_roy_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_15_Royal_Fotune_IconPrv.tattoo_Season_15_Royal_Fotune_IconPrv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s10_01_Desc_C",
+    "LocalizedName": "Gilded Sovereign Tattoo ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s10_01_desc.BP_tattoo_s10_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_10.tattoo_Season_10"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s11_01_Desc_C",
+    "LocalizedName": "Swift-Winged Wayfarer Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s11_01_desc.BP_tattoo_s11_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_11.tattoo_Season_11"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s12_01_Desc_C",
+    "LocalizedName": "Famed Buccaneer Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s12_01_desc.BP_tattoo_s12_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_March_2024_02.tattoo_March_2024_02"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s14_01_Desc_C",
+    "LocalizedName": "Shadow of the Fox Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s14_01_desc.BP_tattoo_s14_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_14_IconInv.tattoo_Season_14_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s14_02_Desc_C",
+    "LocalizedName": "Shadow Tide Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s14_02_desc.BP_tattoo_s14_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_14_2_IconInv.tattoo_Season_14_2_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s15_01_Desc_C",
+    "LocalizedName": "Call of the Seas Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s15_01_desc.BP_tattoo_s15_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_season15_IconInv.tattoo_season15_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s16_01_Desc_C",
+    "LocalizedName": "Tattoo of Bone and Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s16_01_desc.BP_tattoo_s16_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_16_Branded_TattooInv.tattoo_Season_16_Branded_TattooInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s18_01_Desc_C",
+    "LocalizedName": "Mark of the Widow Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s18_01_desc.BP_tattoo_s18_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_18_TattooInv.tattoo_Season_18_TattooInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s19_01_Desc_C",
+    "LocalizedName": "Fearless Warrior Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s19_01_desc.BP_tattoo_s19_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_19Inv.tattoo_Season_19Inv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s4_01_Desc_C",
+    "LocalizedName": "Tattoo of the Siren's Wrath",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s4_01_desc.BP_tattoo_s4_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_s4_IconInv.tattoo_body_set_s4_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s5_01_Desc_C",
+    "LocalizedName": "Tattoo of Ancient Gold",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s5_01_desc.BP_tattoo_s5_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_s5_IconInv.tattoo_body_set_s5_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s6_01_Desc_C",
+    "LocalizedName": "Tattoo of Dark Relics",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s6_01_desc.BP_tattoo_s6_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_S6_IconInv.tattoo_body_set_S6_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s7_01_Desc_C",
+    "LocalizedName": "Tattoo of Perilous Seas",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s7_01_desc.BP_tattoo_s7_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_S7_IconInv.tattoo_body_set_S7_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s8_01_col_Desc_C",
+    "LocalizedName": "Tattoo of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s8_01_col_desc.BP_tattoo_s8_01_col_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_S8_IconInv.tattoo_body_set_S8_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_s9_01_Desc_C",
+    "LocalizedName": "Tattoo of the Gilded Age",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_s9_01_desc.BP_tattoo_s9_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_S9_IconInv.tattoo_body_set_S9_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_ashenage_01_col_Desc_C",
+    "LocalizedName": "Tattoo of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_ashenage_01_col_desc.BP_tattoo_set_ashenage_01_col_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_Ashen_IconInv.tattoo_set_Ashen_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_ashenlords_01_col_Desc_C",
+    "LocalizedName": "Grimm's Bane Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_ashenlords_01_col_desc.BP_tattoo_set_ashenlords_01_col_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_ashenlord_01_IconInv.tattoo_set_ashenlord_01_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_ashenlords_02_col_Desc_C",
+    "LocalizedName": "Ruth's Bane Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_ashenlords_02_col_desc.BP_tattoo_set_ashenlords_02_col_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_ashenlord_02_IconInv.tattoo_set_ashenlord_02_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_ashenlords_03_col_Desc_C",
+    "LocalizedName": "Horatio's Bane Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_ashenlords_03_col_desc.BP_tattoo_set_ashenlords_03_col_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_ashenlord_03_IconInv.tattoo_set_ashenlord_03_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_ashenlords_04_col_Desc_C",
+    "LocalizedName": "Chi's Bane Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_ashenlords_04_col_desc.BP_tattoo_set_ashenlords_04_col_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_ashenlord_04_IconInv.tattoo_set_ashenlord_04_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_cold_01_Desc_C",
+    "LocalizedName": "Shroudbreaker Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_cold_01_desc.BP_tattoo_set_cold_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_SeasonOne_IconInv.tattoo_set_SeasonOne_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_combat_Desc_C",
+    "LocalizedName": "Combat Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_combat_desc.BP_tattoo_set_combat_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_combat_IconInv.tattoo_set_combat_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_fear_Desc_C",
+    "LocalizedName": "Tattoo of Fear",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_fear_desc.BP_tattoo_set_fear_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_flameheart_01_Desc_C",
+    "LocalizedName": "Flameheart's Revenge Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_flameheart_01_desc.BP_tattoo_set_flameheart_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Body_Set_Flameheart_IconInv.tattoo_Body_Set_Flameheart_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_games_Desc_C",
+    "LocalizedName": "Games Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_games_desc.BP_tattoo_set_games_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_games_IconInv.tattoo_set_games_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_grogmanay_01_Desc_C",
+    "LocalizedName": "Bilge Rat Celebration Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_grogmanay_01_desc.BP_tattoo_set_grogmanay_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_grogmany_IconInv.tattoo_body_set_grogmany_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_hzn_01_Desc_C",
+    "LocalizedName": "Tattoo of the Blue Horizon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_hzn_01_desc.BP_tattoo_set_hzn_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_hzn_01_IconInv.tattoo_set_hzn_01_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_jewellery_Desc_C",
+    "LocalizedName": "Jewelry Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_jewellery_desc.BP_tattoo_set_jewellery_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_jewellery_IconInv.tattoo_set_jewellery_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_lot_01_Desc_C",
+    "LocalizedName": "Flags of Friendship Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_lot_01_desc.BP_tattoo_set_lot_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_loot_01_IconInv.tattoo_set_loot_01_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_mer_01_Desc_C",
+    "LocalizedName": "Tattoos of the Ocean Deep",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_mer_01_desc.BP_tattoo_set_mer_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_mer_IconInv.tattoo_body_set_mer_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_apparition_01_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Apparition Tattoo 1",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_apparition_01_desc.BP_tattoo_set_npc_apparition_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_apparition_02_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Apparition Tattoo 2",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_apparition_02_desc.BP_tattoo_set_npc_apparition_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_apparition_03_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Apparition Tattoo 3",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_apparition_03_desc.BP_tattoo_set_npc_apparition_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_events_bil_01_Desc_C",
+    "LocalizedName": "Duke Tribute Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_events_bil_01_desc.BP_tattoo_set_npc_events_bil_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_18_RatInv.tattoo_Season_18_RatInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_hideout_01_Desc_C",
+    "LocalizedName": "Life of a Legend Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_hideout_01_desc.BP_tattoo_set_npc_hideout_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_legends_IconInv.tattoo_body_set_legends_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_larinna_01_Desc_C",
+    "LocalizedName": "Larinna Tribute Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_larinna_01_desc.BP_tattoo_set_npc_larinna_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_September_2023.tattoo_September_2023"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_bsp_01_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC BSP Potion Seller Tattoo 1",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_bsp_01_desc.BP_tattoo_set_npc_potionseller_bsp_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_bsp_02_Desc_C",
+    "LocalizedName": "Trader Tattoo III",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_bsp_02_desc.BP_tattoo_set_npc_potionseller_bsp_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_bsp_02.tattoo_bsp_02"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_bsp_03_Desc_C",
+    "LocalizedName": "Trader Tattoo II",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_bsp_03_desc.BP_tattoo_set_npc_potionseller_bsp_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_bsp_03.tattoo_bsp_03"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Potion Seller Tattoo 0",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_desc.BP_tattoo_set_npc_potionseller_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_dvr_01_Desc_C",
+    "LocalizedName": "Trader Tattoo I",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_dvr_01_desc.BP_tattoo_set_npc_potionseller_dvr_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_dvr_01.tattoo_dvr_01"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_wld_01_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC WLD Potion Seller Tattoo 1",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_wld_01_desc.BP_tattoo_set_npc_potionseller_wld_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_wld_02_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC WLD Potion Seller Tattoo 2",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_wld_02_desc.BP_tattoo_set_npc_potionseller_wld_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_wld_03_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC WLD Potion Seller Tattoo 3",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_wld_03_desc.BP_tattoo_set_npc_potionseller_wld_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_wsp_01_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC WSP Potion Seller Tattoo 1",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_wsp_01_desc.BP_tattoo_set_npc_potionseller_wsp_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_wsp_02_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC WSP Potion Seller Tattoo 2",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_wsp_02_desc.BP_tattoo_set_npc_potionseller_wsp_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_potionseller_wsp_03_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC WSP Potion Seller Tattoo 3",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_potionseller_wsp_03_desc.BP_tattoo_set_npc_potionseller_wsp_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_seamark_01_Desc_C",
+    "LocalizedName": "Seamark Tribute Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_seamark_01_desc.BP_tattoo_set_npc_seamark_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_March_2024.tattoo_March_2024"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_stitcherjim_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Stitcher Jim's Tattoos",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_stitcherjim_desc.BP_tattoo_set_npc_stitcherjim_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wild_01_Desc_C",
+    "LocalizedName": "Sea Beasts Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wild_01_desc.BP_tattoo_set_npc_wild_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Body_Set_NPC_Wild_1_IconInv.tattoo_Body_Set_NPC_Wild_1_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wild_02_Desc_C",
+    "LocalizedName": "Veiled Bat Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wild_02_desc.BP_tattoo_set_npc_wild_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_13_Bat.tattoo_Season_13_Bat"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wild_03_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wild Tattoo 3",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wild_03_desc.BP_tattoo_set_npc_wild_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wild_04_Desc_C",
+    "LocalizedName": "Whalebone Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wild_04_desc.BP_tattoo_set_npc_wild_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Body_Set_NPC_Wild_4_IconInv.tattoo_Body_Set_NPC_Wild_4_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wild_05_Desc_C",
+    "LocalizedName": "Tentacled Terror Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wild_05_desc.BP_tattoo_set_npc_wild_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Body_Set_NPC_Wild_5_IconInv.tattoo_Body_Set_NPC_Wild_5_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wild_06_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wild Tattoo 6",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wild_06_desc.BP_tattoo_set_npc_wild_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wild_07_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wild Tattoo 7",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wild_07_desc.BP_tattoo_set_npc_wild_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wild_08_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wild Tattoo 8",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wild_08_desc.BP_tattoo_set_npc_wild_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wild_09_Desc_C",
+    "LocalizedName": "Affiliate Alliance Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wild_09_desc.BP_tattoo_set_npc_wild_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_AffiliateAlliance.tattoo_body_set_AffiliateAlliance"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wild_10_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wild Tattoo 10",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wild_10_desc.BP_tattoo_set_npc_wild_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wsp_01_Desc_C",
+    "LocalizedName": "Safe Travels Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wsp_01_desc.BP_tattoo_set_npc_wsp_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_May_Storytellers.tattoo_May_Storytellers"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wsp_02_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wsp Tattoo 2",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wsp_02_desc.BP_tattoo_set_npc_wsp_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wsp_03_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wsp Tattoo 3",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wsp_03_desc.BP_tattoo_set_npc_wsp_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wsp_04_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wsp Tattoo 4",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wsp_04_desc.BP_tattoo_set_npc_wsp_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wsp_05_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wsp Tattoo 5",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wsp_05_desc.BP_tattoo_set_npc_wsp_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wsp_06_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wsp Tattoo 6",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wsp_06_desc.BP_tattoo_set_npc_wsp_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wsp_07_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wsp Tattoo 7",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wsp_07_desc.BP_tattoo_set_npc_wsp_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_npc_wsp_08_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Wsp Tattoo 8",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_npc_wsp_08_desc.BP_tattoo_set_npc_wsp_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_que_cursail_Desc_C",
+    "LocalizedName": "Bone Crusher Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_que_cursail_desc.BP_tattoo_set_que_cursail_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_skeleton_IconInv.tattoo_set_skeleton_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_que_shark_Desc_C",
+    "LocalizedName": "Hungering Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_que_shark_desc.BP_tattoo_set_que_shark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_que_shark_IconInv.tattoo_set_que_shark_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_que_starthief_Desc_C",
+    "LocalizedName": "Constellation Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_que_starthief_desc.BP_tattoo_set_que_starthief_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_tal_StarsOfAThief_IconPrv.tattoo_set_tal_StarsOfAThief_IconPrv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_sailing_Desc_C",
+    "LocalizedName": "Sailing Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_sailing_desc.BP_tattoo_set_sailing_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_sailing_IconInv.tattoo_set_sailing_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_sakura_01_Desc_C",
+    "LocalizedName": "Forest's Blessing Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_sakura_01_desc.BP_tattoo_set_sakura_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_s6_sakura_IconInv.tattoo_body_set_s6_sakura_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_01_Desc_C",
+    "LocalizedName": "The Pirate Scribes Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_01_desc.BP_tattoo_set_umb_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_08_IconInv.tattoo_set_umb_08_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_02_Desc_C",
+    "LocalizedName": "The Loveable Rogues Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_02_desc.BP_tattoo_set_umb_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_03_IconInv.tattoo_set_umb_03_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_03_Desc_C",
+    "LocalizedName": "The Sea's Most Wanted Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_03_desc.BP_tattoo_set_umb_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_01_IconInv.tattoo_set_umb_01_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_04_Desc_C",
+    "LocalizedName": "The Insatiable Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_04_desc.BP_tattoo_set_umb_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_04_IconInv.tattoo_set_umb_04_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_05_Desc_C",
+    "LocalizedName": "The Artistic Souls Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_05_desc.BP_tattoo_set_umb_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_06_IconInv.tattoo_set_umb_06_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_06_Desc_C",
+    "LocalizedName": "The Daredevils Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_06_desc.BP_tattoo_set_umb_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_02_IconInv.tattoo_set_umb_02_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_07_Desc_C",
+    "LocalizedName": "The Swashbucklers Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_07_desc.BP_tattoo_set_umb_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_05_IconInv.tattoo_set_umb_05_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_08_Desc_C",
+    "LocalizedName": "The Early Settlers Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_08_desc.BP_tattoo_set_umb_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_10_IconInv.tattoo_set_umb_10_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_09_Desc_C",
+    "LocalizedName": "The Piratical Jokers Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_09_desc.BP_tattoo_set_umb_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_07_IconInv.tattoo_set_umb_07_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_10_Desc_C",
+    "LocalizedName": "The Gift Givers Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_10_desc.BP_tattoo_set_umb_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_09_IconInv.tattoo_set_umb_09_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_umb_11_Desc_C",
+    "LocalizedName": "Umbra's Chronicle Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_umb_11_desc.BP_tattoo_set_umb_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_umb_11_IconInv.tattoo_set_umb_11_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_set_underwater_Desc_C",
+    "LocalizedName": "Tattoo Set of The Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_set_underwater_desc.BP_tattoo_set_underwater_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_underwater_IconInv.tattoo_set_underwater_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_shark_Desc_C",
+    "LocalizedName": "Sharpened Teeth Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_shark_desc.BP_tattoo_shark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_hnt_fish_IconInv.tattoo_set_hnt_fish_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_smuggler_01_Desc_C",
+    "LocalizedName": "Smugglers' League Illicit Ink Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_smuggler_01_desc.BP_tattoo_smuggler_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_17_Smugglers_TattooInv.tattoo_Season_17_Smugglers_TattooInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_snake_Desc_C",
+    "LocalizedName": "Serpentâ€™s Scale Tattoo Set",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_snake_desc.BP_tattoo_snake_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_set_hnt_snake_IconInv.tattoo_set_hnt_snake_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_spd_01_Desc_C",
+    "LocalizedName": "Widow's Weave Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_spd_01_desc.BP_tattoo_spd_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_Season_18_SpiderInv.tattoo_Season_18_SpiderInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_thanksg_01_Desc_C",
+    "LocalizedName": "Feast of Bounty Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_thanksg_01_desc.BP_tattoo_thanksg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_bounty_IconInv.tattoo_body_set_bounty_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_und_01_Desc_C",
+    "LocalizedName": "Jewels of the Deep Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_und_01_desc.BP_tattoo_und_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_jewel_IconInv.tattoo_body_set_jewel_IconInv"
+  },
+  {
+    "Type": "Tattoos",
+    "Name": "BP_tattoo_xma_01_col_Desc_C",
+    "LocalizedName": "Wreath of Winter Tattoo",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_tattoos/bp_tattoo_xma_01_col_desc.BP_tattoo_xma_01_col_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Tattoos/tattoo_body_set_festival_of_giving_S5_IconInv.tattoo_body_set_festival_of_giving_S5_IconInv"
+  }
+]

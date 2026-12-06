@@ -1,0 +1,594 @@
+﻿[
+  {
+    "Type": "Makeup",
+    "Name": "BP_kraken_facepaint_Desc_C",
+    "LocalizedName": "Kraken",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_kraken_facepaint_desc.BP_kraken_facepaint_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_hnt_01_IconInv.makeup_hnt_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_40th_anniv_01_Desc_C",
+    "LocalizedName": "Ruby Celebrations Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_40th_anniv_01_desc.BP_makeup_40th_anniv_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_40th_anniv_01_IconInv.makeup_40th_anniv_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_40th_anniv_01_v02_Desc_C",
+    "LocalizedName": "Ruby Celebrations Lipstick",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_40th_anniv_01_v02_desc.BP_makeup_40th_anniv_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_40th_anniv_01_v02_IconInv.makeup_40th_anniv_01_v02_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_40th_anniv_01_v03_Desc_C",
+    "LocalizedName": "Ruby Celebrations Eyeshadow",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_40th_anniv_01_v03_desc.BP_makeup_40th_anniv_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_40th_anniv_01_v03_IconInv.makeup_40th_anniv_01_v03_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_ancient_01_Desc_C",
+    "LocalizedName": "Undying",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_ancient_01_desc.BP_makeup_ancient_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_ancient_01_IconInv.makeup_ancient_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_ashenage_01_Desc_C",
+    "LocalizedName": "Warpaint of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_ashenage_01_desc.BP_makeup_ashenage_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_ashenage_01_IconInv.makeup_ashenage_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_asianopera_01_Desc_C",
+    "LocalizedName": "Eastern Opera",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_asianopera_01_desc.BP_makeup_asianopera_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_asianopera_01_IconInv.makeup_asianopera_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_atr_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Sombre Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_atr_01_desc.BP_makeup_atr_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_atr_01_IconInv.makeup_atr_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_atr_02_Desc_C",
+    "LocalizedName": "Dark Adventurers Surly Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_atr_02_desc.BP_makeup_atr_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_atr_02_IconInv.makeup_atr_02_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_atr_03_Desc_C",
+    "LocalizedName": "Dark Adventurers Severe Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_atr_03_desc.BP_makeup_atr_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_atr_03_IconInv.makeup_atr_03_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_awp_01_Desc_C",
+    "LocalizedName": "Guardians of Fortune Warpaint",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_awp_01_desc.BP_makeup_awp_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_awp_01_IconInv.makeup_awp_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_blackeye_01_Desc_C",
+    "LocalizedName": "Black Eye",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_blackeye_01_desc.BP_makeup_blackeye_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_blackeye_01_IconInv.makeup_blackeye_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_captain_daggers_Desc_C",
+    "LocalizedName": "Stream Sailor",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_captain_daggers_desc.BP_makeup_captain_daggers_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_captain_daggers_IconInv.makeup_captain_daggers_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_diamonds_01_Desc_C",
+    "LocalizedName": "Diamond",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_diamonds_01_desc.BP_makeup_diamonds_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_diamonds_01_IconInv.makeup_diamonds_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_dwp_01_Desc_C",
+    "LocalizedName": "Dark Brethren Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_dwp_01_desc.BP_makeup_dwp_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_dwp_01_IconInv.makeup_dwp_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_fear_01_Desc_C",
+    "LocalizedName": "Face of Fear",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_fear_01_desc.BP_makeup_fear_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_fear_01_IconInv.makeup_fear_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_flash_01_Desc_C",
+    "LocalizedName": "One-Eye",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_flash_01_desc.BP_makeup_flash_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_flash_01_IconInv.makeup_flash_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_flash_02_Desc_C",
+    "LocalizedName": "Shade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_flash_02_desc.BP_makeup_flash_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_flash_02_IconInv.makeup_flash_02_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_flash_03_Desc_C",
+    "LocalizedName": "Stripe",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_flash_03_desc.BP_makeup_flash_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_flash_03_IconInv.makeup_flash_03_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_flash_04_Desc_C",
+    "LocalizedName": "Shadows",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_flash_04_desc.BP_makeup_flash_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_flash_04_IconInv.makeup_flash_04_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_flash_05_Desc_C",
+    "LocalizedName": "Brave",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_flash_05_desc.BP_makeup_flash_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_flash_05_IconInv.makeup_flash_05_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_flash_06_Desc_C",
+    "LocalizedName": "Sawtooth",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_flash_06_desc.BP_makeup_flash_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_flash_06_IconInv.makeup_flash_06_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_flm_01_Desc_C",
+    "LocalizedName": "Flameheart's Revenge Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_flm_01_desc.BP_makeup_flm_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s13_01_IconInv.makeup_s13_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_fod_01_Desc_C",
+    "LocalizedName": "Skullface",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_fod_01_desc.BP_makeup_fod_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_fod_01_IconInv.makeup_fod_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_fod_02_Desc_C",
+    "LocalizedName": "Ghostlight",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_fod_02_desc.BP_makeup_fod_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_fod_02_IconInv.makeup_fod_02_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_fod_03_Desc_C",
+    "LocalizedName": "Fatefire",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_fod_03_desc.BP_makeup_fod_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_fod_03_IconInv.makeup_fod_03_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_goth_01_Desc_C",
+    "LocalizedName": "Reaper",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_goth_01_desc.BP_makeup_goth_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_goth_01_IconInv.makeup_goth_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_grogmanay_01_Desc_C",
+    "LocalizedName": "Bilge Rat Celebration Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_grogmanay_01_desc.BP_makeup_grogmanay_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_grogmanay_01_IconInv.makeup_grogmanay_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_hal_01_Desc_C",
+    "LocalizedName": "Facepaint of the Damned",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_hal_01_desc.BP_makeup_hal_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_hal_01_IconInv.makeup_hal_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_hln_01_Desc_C",
+    "LocalizedName": "The Ferryman",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_hln_01_desc.BP_makeup_hln_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_hln_01_IconInv.makeup_hln_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_hln_02_Desc_C",
+    "LocalizedName": "Witch Markings",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_hln_02_desc.BP_makeup_hln_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_hln_02_IconInv.makeup_hln_02_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_hln_03_Desc_C",
+    "LocalizedName": "It's Alive! ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_hln_03_desc.BP_makeup_hln_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_hln_03_IconInv.makeup_hln_03_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_hln_04_Desc_C",
+    "LocalizedName": "Raven",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_hln_04_desc.BP_makeup_hln_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_hln_04_IconInv.makeup_hln_04_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_hzn_01_Desc_C",
+    "LocalizedName": "Makeup of the Blue Horizon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_hzn_01_desc.BP_makeup_hzn_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_hzn_01_IconInv.makeup_hzn_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_jst_01_Desc_C",
+    "LocalizedName": "Motley Mariner Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_jst_01_desc.BP_makeup_jst_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_jst_01_IconInv.makeup_jst_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_legblk_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_legblk_01_desc.BP_makeup_legblk_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_legblk_01_IconInv.makeup_legblk_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_lot_01_Desc_C",
+    "LocalizedName": "Flags of Friendship Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_lot_01_desc.BP_makeup_lot_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_lot_01_IconInv.makeup_lot_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_mer_01_Desc_C",
+    "LocalizedName": "Makeup of the Ocean Deep",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_mer_01_desc.BP_makeup_mer_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_mer_01_IconInv.makeup_mer_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_pvp_01_Desc_C",
+    "LocalizedName": "[PH]War Paint",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_pvp_01_desc.BP_makeup_pvp_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_pvp_01_IconPrv.makeup_pvp_01_IconPrv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_pyr_01_Desc_C",
+    "LocalizedName": "Misfire Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_pyr_01_desc.BP_makeup_pyr_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_pyr_01_IconInv.makeup_pyr_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_roc_01_Desc_C",
+    "LocalizedName": "Rococo Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_roc_01_desc.BP_makeup_roc_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_roc_01_IconInv.makeup_roc_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_rstsku_01_Desc_C",
+    "LocalizedName": "Rusted Skulls Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_rstsku_01_desc.BP_makeup_rstsku_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_rstsku_01_IconInv.makeup_rstsku_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_rwp_01_Desc_C",
+    "LocalizedName": "Servants of the Flame Warpaint",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_rwp_01_desc.BP_makeup_rwp_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_rwp_01_IconInv.makeup_rwp_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s10_01_Desc_C",
+    "LocalizedName": "Gilded Sovereign Makeup ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s10_01_desc.BP_makeup_s10_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s10_01_IconInv.makeup_s10_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s11_01_Desc_C",
+    "LocalizedName": "Swift-Winged Wayfarer Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s11_01_desc.BP_makeup_s11_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s11_01_IconInv.makeup_s11_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s12_01_Desc_C",
+    "LocalizedName": "Famed Buccaneer Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s12_01_desc.BP_makeup_s12_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s12_01_IconInv.makeup_s12_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s14_01_Desc_C",
+    "LocalizedName": "Shadow of the Fox Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s14_01_desc.BP_makeup_s14_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s14_01_IconInv.makeup_s14_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s15_01_Desc_C",
+    "LocalizedName": "Call of the Seas Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s15_01_desc.BP_makeup_s15_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s15_01_IconInv.makeup_s15_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s16_01_Desc_C",
+    "LocalizedName": "Makeup of Bone and Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s16_01_desc.BP_makeup_s16_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s16_01_IconInv.makeup_s16_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s17_01_Desc_C",
+    "LocalizedName": "Fabled Fins Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s17_01_desc.BP_makeup_s17_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s17_01_IconInv.makeup_s17_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s18_01_Desc_C",
+    "LocalizedName": "Widow's Weave Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s18_01_desc.BP_makeup_s18_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s18_01_IconInv.makeup_s18_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s19_01_Desc_C",
+    "LocalizedName": "Fearless Warrior Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s19_01_desc.BP_makeup_s19_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s19_01_IconInv.makeup_s19_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s4_01_Desc_C",
+    "LocalizedName": "Makeup of the Siren's Wrath",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s4_01_desc.BP_makeup_s4_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s4_01_IconInv.makeup_s4_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s5_01_Desc_C",
+    "LocalizedName": "Makeup of Ancient Gold",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s5_01_desc.BP_makeup_s5_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s5_01_IconInv.makeup_s5_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s6_01_Desc_C",
+    "LocalizedName": "Makeup of Dark Relics",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s6_01_desc.BP_makeup_s6_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s6_01_IconInv.makeup_s6_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s7_01_Desc_C",
+    "LocalizedName": "Makeup of Perilous Seas",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s7_01_desc.BP_makeup_s7_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s7_01_IconInv.makeup_s7_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s8_01_Desc_C",
+    "LocalizedName": "Makeup of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s8_01_desc.BP_makeup_s8_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s8_01_IconInv.makeup_s8_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_s9_01_Desc_C",
+    "LocalizedName": "Makeup of the Gilded Age",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_s9_01_desc.BP_makeup_s9_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_s9_01_IconInv.makeup_s9_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_set_cold_01_Desc_C",
+    "LocalizedName": "Shroudbreaker Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_set_cold_01_desc.BP_makeup_set_cold_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_set_cold_01_IconInv.makeup_set_cold_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_thanksg_01_Desc_C",
+    "LocalizedName": "Feast of Bounty Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_thanksg_01_desc.BP_makeup_thanksg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_thanksg_01_IconInv.makeup_thanksg_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_tribal_01_Desc_C",
+    "LocalizedName": "Blooded Warrior",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_tribal_01_desc.BP_makeup_tribal_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_tribal_01_IconInv.makeup_tribal_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_tribal_02_Desc_C",
+    "LocalizedName": "Warface",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_tribal_02_desc.BP_makeup_tribal_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_tribal_02_IconInv.makeup_tribal_02_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_tribal_03_Desc_C",
+    "LocalizedName": "Ghostfinder",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_tribal_03_desc.BP_makeup_tribal_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_tribal_03_IconInv.makeup_tribal_03_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_tribal_04_Desc_C",
+    "LocalizedName": "Chieftain",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_tribal_04_desc.BP_makeup_tribal_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_tribal_04_IconInv.makeup_tribal_04_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_und_01_Desc_C",
+    "LocalizedName": "Jewels of the Deep Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_und_01_desc.BP_makeup_und_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_und_01_IconInv.makeup_und_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_victorian_01_Desc_C",
+    "LocalizedName": "Dandy",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_victorian_01_desc.BP_makeup_victorian_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_victorian_01_IconInv.makeup_victorian_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_victorian_02_Desc_C",
+    "LocalizedName": "Masque",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_victorian_02_desc.BP_makeup_victorian_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_victorian_02_IconInv.makeup_victorian_02_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_wld_01_Desc_C",
+    "LocalizedName": "Mystic",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_wld_01_desc.BP_makeup_wld_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_wld_01_IconInv.makeup_wld_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_wld_02_Desc_C",
+    "LocalizedName": "Weeper",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_wld_02_desc.BP_makeup_wld_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_wld_02_IconInv.makeup_wld_02_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_wld_03_Desc_C",
+    "LocalizedName": "Angelfish",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_wld_03_desc.BP_makeup_wld_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_wld_03_IconInv.makeup_wld_03_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_wld_04_Desc_C",
+    "LocalizedName": "Skystrike",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_wld_04_desc.BP_makeup_wld_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_wld_04_IconInv.makeup_wld_04_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_wld_05_Desc_C",
+    "LocalizedName": "Soul Patch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_wld_05_desc.BP_makeup_wld_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_wld_05_IconInv.makeup_wld_05_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_makeup_xma_01_Desc_C",
+    "LocalizedName": "Wreath of Winter Makeup",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_makeup_xma_01_desc.BP_makeup_xma_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_xma_01_IconInv.makeup_xma_01_IconInv"
+  },
+  {
+    "Type": "Makeup",
+    "Name": "BP_megalodon_facepaint_Desc_C",
+    "LocalizedName": "Megalodon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Liv_Makeup_Shop/bp_megalodon_facepaint_desc.BP_megalodon_facepaint_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Liv_Makeup_Shop/makeup_hnt_02_IconInv.makeup_hnt_02_IconInv"
+  }
+]

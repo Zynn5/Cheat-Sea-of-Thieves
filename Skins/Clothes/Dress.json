@@ -1,0 +1,1146 @@
+﻿[
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_arnpvp_dress_01_Desc_C",
+    "LocalizedName": "Glorious Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_arnpvp_dress_01_desc.BP_ipg_arnpvp_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_arnpvp_dress_01_IconInv.ipg_arnpvp_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_arnpvp_dress_01_v01_Desc_C",
+    "LocalizedName": "Triumphant Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_arnpvp_dress_01_v01_desc.BP_ipg_arnpvp_dress_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_arnpvp_dress_01_v02_IconInv.ipg_arnpvp_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_arnpvp_dress_01_v03_Desc_C",
+    "LocalizedName": "Fallen Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_arnpvp_dress_01_v03_desc.BP_ipg_arnpvp_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_arnpvp_dress_01_v03_IconInv.ipg_arnpvp_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_atr_dress_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_atr_dress_01_desc.BP_ipg_atr_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_atr_dress_01_IconInv.ipg_atr_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bdu_dress_01_Desc_C",
+    "LocalizedName": "Dress of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bdu_dress_01_desc.BP_ipg_bdu_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bdu_dress_01_IconInv.ipg_bdu_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bil_dress_01_Desc_C",
+    "LocalizedName": "Bilge Rat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bil_dress_01_desc.BP_ipg_bil_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bil_dress_01_IconInv.ipg_bil_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bil_dress_01_v02_Desc_C",
+    "LocalizedName": "Grimy Bilge Rat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bil_dress_01_v02_desc.BP_ipg_bil_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bil_dress_01_v02_IconInv.ipg_bil_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bil_dress_01_v03_Desc_C",
+    "LocalizedName": "Scurvy Bilge Rat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bil_dress_01_v03_desc.BP_ipg_bil_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bil_dress_01_v03_IconInv.ipg_bil_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bil_dress_02_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bil_dress_02_desc.BP_ipg_bil_dress_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bil_dress_02_IconInv.ipg_bil_dress_02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bil_dress_02_v02_Desc_C",
+    "LocalizedName": "Dirty Rotten Bilge Rat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bil_dress_02_v02_desc.BP_ipg_bil_dress_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bil_dress_02_v02_IconInv.ipg_bil_dress_02_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bil_dress_02_v03_Desc_C",
+    "LocalizedName": "Foul Rotten Bilge Rat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bil_dress_02_v03_desc.BP_ipg_bil_dress_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bil_dress_02_v03_IconInv.ipg_bil_dress_02_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bil_dress_03_Desc_C",
+    "LocalizedName": "Seafoam Castaway Bilge Rat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bil_dress_03_desc.BP_ipg_bil_dress_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bil_dress_03_IconInv.ipg_bil_dress_03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bil_dress_03_v02_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bil_dress_03_v02_desc.BP_ipg_bil_dress_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bil_dress_03_v02_IconInv.ipg_bil_dress_03_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bil_dress_03_v03_Desc_C",
+    "LocalizedName": "Bedraggled Castaway Bilge Rat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bil_dress_03_v03_desc.BP_ipg_bil_dress_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bil_dress_03_v03_IconInv.ipg_bil_dress_03_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bll_dress_01_Desc_C",
+    "LocalizedName": "Belle's Mysterious Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bll_dress_01_desc.BP_ipg_bll_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bll_dress_01_IconInv.ipg_bll_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bwb_dress_01_Desc_C",
+    "LocalizedName": "Dress of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bwb_dress_01_desc.BP_ipg_bwb_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bwb_dress_01_IconInv.ipg_bwb_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_bwy_dress_01_Desc_C",
+    "LocalizedName": "Spirit of Blackwyche Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_bwy_dress_01_desc.BP_ipg_bwy_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_bwy_dress_01_IconInv.ipg_bwy_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_cdl_dress_01_Desc_C",
+    "LocalizedName": "Tailor's Apron",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_cdl_dress_01_desc.BP_ipg_cdl_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_cdl_dress_01_IconInv.ipg_cdl_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_cgh_dress_01_Desc_C",
+    "LocalizedName": "Gold Hoarders Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_cgh_dress_01_desc.BP_ipg_cgh_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_cgh_dress_01_IconInv.ipg_cgh_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_chi_dress_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_chi_dress_01_desc.BP_ipg_chi_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_chi_dress_01_IconInv.ipg_chi_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_cme_dress_01_Desc_C",
+    "LocalizedName": "Merchant Alliance Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_cme_dress_01_desc.BP_ipg_cme_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_cme_dress_01_IconInv.ipg_cme_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_cng_dress_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_cng_dress_01_dark_desc.BP_ipg_cng_dress_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_cng_dress_01_dark_IconInv.ipg_cng_dress_01_dark_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_con_dress_01_Desc_C",
+    "LocalizedName": "Regal Sovereign Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_con_dress_01_desc.BP_ipg_con_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_con_dress_01_IconInv.ipg_con_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_con_dress_01_v02_Desc_C",
+    "LocalizedName": "Royal Sovereign Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_con_dress_01_v02_desc.BP_ipg_con_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_con_dress_01_v02_IconInv.ipg_con_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_con_dress_01_v03_Desc_C",
+    "LocalizedName": "Sovereign Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_con_dress_01_v03_desc.BP_ipg_con_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_con_dress_01_v03_IconInv.ipg_con_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_con_dress_02_Desc_C",
+    "LocalizedName": "Imperial Sovereign Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_con_dress_02_desc.BP_ipg_con_dress_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_con_dress_02_IconInv.ipg_con_dress_02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_con_dress_02_v02_Desc_C",
+    "LocalizedName": "Emerald Imperial Sovereign Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_con_dress_02_v02_desc.BP_ipg_con_dress_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_con_dress_02_v02_IconInv.ipg_con_dress_02_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_con_dress_02_v03_Desc_C",
+    "LocalizedName": "Stonewall Imperial Sovereign Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_con_dress_02_v03_desc.BP_ipg_con_dress_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_con_dress_02_v03_IconInv.ipg_con_dress_02_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_con_dress_03_Desc_C",
+    "LocalizedName": "Mauve Majestic Sovereign Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_con_dress_03_desc.BP_ipg_con_dress_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_con_dress_03_IconInv.ipg_con_dress_03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_con_dress_03_v02_Desc_C",
+    "LocalizedName": "Olive Majestic Sovereign Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_con_dress_03_v02_desc.BP_ipg_con_dress_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/dresses/ipg_con_dress_03_v02_IconInv.ipg_con_dress_03_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_con_dress_03_v03_Desc_C",
+    "LocalizedName": "Majestic Sovereign Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_con_dress_03_v03_desc.BP_ipg_con_dress_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_con_dress_03_v03_IconInv.ipg_con_dress_03_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_coo_dress_01_Desc_C",
+    "LocalizedName": "Order of Souls Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_coo_dress_01_desc.BP_ipg_coo_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_coo_dress_01_IconInv.ipg_coo_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_crg_dress_01_Desc_C",
+    "LocalizedName": "Courage of Captaincy Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_crg_dress_01_desc.BP_ipg_crg_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_crg_dress_01_IconInv.ipg_crg_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_ctr_dress_01_Desc_C",
+    "LocalizedName": "Gilded Phoenix Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_ctr_dress_01_desc.BP_ipg_ctr_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_ctr_dress_01_IconInv.ipg_ctr_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dch_dress_01_Desc_C",
+    "LocalizedName": "Devilish Duchess Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dch_dress_01_desc.BP_ipg_dch_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dch_dress_01_IconInv.ipg_dch_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dpt_dress_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dpt_dress_01_desc.BP_ipg_dpt_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dpt_dress_01_IconInv.ipg_dpt_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_01_Desc_C",
+    "LocalizedName": "Dresses",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_01_desc.BP_ipg_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_01_IconInv.ipg_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_02_Desc_C",
+    "LocalizedName": "Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_02_desc.BP_ipg_dress_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_02_IconInv.ipg_dress_02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_02_s02_Desc_C",
+    "LocalizedName": "Renegade Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_02_s02_desc.BP_ipg_dress_02_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_02_s02_IconInv.ipg_dress_02_s02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_02_s03_Desc_C",
+    "LocalizedName": "Rogue Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_02_s03_desc.BP_ipg_dress_02_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_02_s03_IconInv.ipg_dress_02_s03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_03_Desc_C",
+    "LocalizedName": "Sailor Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_03_desc.BP_ipg_dress_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_03_IconInv.ipg_dress_03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_04_Desc_C",
+    "LocalizedName": "Crimson Corsair Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_04_desc.BP_ipg_dress_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_04_IconInv.ipg_dress_04_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_04_v02_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_04_v02_desc.BP_ipg_dress_04_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_04_v02_IconInv.ipg_dress_04_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_04_v03_Desc_C",
+    "LocalizedName": "Sandy Corsair Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_04_v03_desc.BP_ipg_dress_04_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_04_v03_IconInv.ipg_dress_04_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_05_Desc_C",
+    "LocalizedName": "Hardy Ruffian Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_05_desc.BP_ipg_dress_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_05_IconInv.ipg_dress_05_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_05_v02_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_05_v02_desc.BP_ipg_dress_05_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_05_v02_IconInv.ipg_dress_05_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_05_v03_Desc_C",
+    "LocalizedName": "Plucky Ruffian Sea Dog Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_05_v03_desc.BP_ipg_dress_05_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_05_v03_IconInv.ipg_dress_05_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_06_Desc_C",
+    "LocalizedName": "Refined Corset Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_06_desc.BP_ipg_dress_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_06_IconInv.ipg_dress_06_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_06_v02_Desc_C",
+    "LocalizedName": "Garden Corset Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_06_v02_desc.BP_ipg_dress_06_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_06_v02_IconInv.ipg_dress_06_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_06_v03_Desc_C",
+    "LocalizedName": "Nighttime Corset Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_06_v03_desc.BP_ipg_dress_06_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_06_v03_IconInv.ipg_dress_06_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_07_Desc_C",
+    "LocalizedName": "Carefree Summer Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_07_desc.BP_ipg_dress_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_07_IconInv.ipg_dress_07_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_07_v02_Desc_C",
+    "LocalizedName": "Seafarer's Summer Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_07_v02_desc.BP_ipg_dress_07_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_07_v02_IconInv.ipg_dress_07_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_07_v03_Desc_C",
+    "LocalizedName": "Forest Summer Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_07_v03_desc.BP_ipg_dress_07_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_07_v03_IconInv.ipg_dress_07_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_08_Desc_C",
+    "LocalizedName": "Smuggler's Nimble Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_08_desc.BP_ipg_dress_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_08_IconInv.ipg_dress_08_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_08_v02_Desc_C",
+    "LocalizedName": "Climber's Active Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_08_v02_desc.BP_ipg_dress_08_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_08_v02_IconInv.ipg_dress_08_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_08_v03_Desc_C",
+    "LocalizedName": "Undersea Active Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_08_v03_desc.BP_ipg_dress_08_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_08_v03_IconInv.ipg_dress_08_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_09_Desc_C",
+    "LocalizedName": "Adventurer's Jacket Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_09_desc.BP_ipg_dress_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_09_IconInv.ipg_dress_09_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_09_v02_Desc_C",
+    "LocalizedName": "Dark Jacket Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_09_v02_desc.BP_ipg_dress_09_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_09_v02_IconInv.ipg_dress_09_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_09_v03_Desc_C",
+    "LocalizedName": "Pale Jacket Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_09_v03_desc.BP_ipg_dress_09_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_09_v03_IconInv.ipg_dress_09_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_10_Desc_C",
+    "LocalizedName": "Elegant Two Tone Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_10_desc.BP_ipg_dress_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_10_IconInv.ipg_dress_10_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_10_v02_Desc_C",
+    "LocalizedName": "Wilds Two Tone Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_10_v02_desc.BP_ipg_dress_10_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_10_v02_IconInv.ipg_dress_10_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_10_v03_Desc_C",
+    "LocalizedName": "Ocean Two Tone Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_10_v03_desc.BP_ipg_dress_10_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_10_v03_IconInv.ipg_dress_10_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_11_Desc_C",
+    "LocalizedName": "Dainty Short Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_11_desc.BP_ipg_dress_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_11_IconInv.ipg_dress_11_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_11_v02_Desc_C",
+    "LocalizedName": "Party Short Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_11_v02_desc.BP_ipg_dress_11_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_11_v02_IconInv.ipg_dress_11_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_11_v03_Desc_C",
+    "LocalizedName": "Tavern Short Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_11_v03_desc.BP_ipg_dress_11_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_11_v03_IconInv.ipg_dress_11_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_13_Desc_C",
+    "LocalizedName": "Runner's Split Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_13_desc.BP_ipg_dress_13_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_13_IconInv.ipg_dress_13_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_13_v02_Desc_C",
+    "LocalizedName": "Acrobat's Split Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_13_v02_desc.BP_ipg_dress_13_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_13_v02_IconInv.ipg_dress_13_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_dress_13_v03_Desc_C",
+    "LocalizedName": "Assassin's Split Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_dress_13_v03_desc.BP_ipg_dress_13_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dress_13_v03_IconInv.ipg_dress_13_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_eas_dress_01_ash_Desc_C",
+    "LocalizedName": "Dress of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_eas_dress_01_ash_desc.BP_ipg_eas_dress_01_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_eas_dress_01_ash_IconInv.ipg_eas_dress_01_ash_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_eas_dress_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_eas_dress_01_desc.BP_ipg_eas_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_eas_dress_01_IconInv.ipg_eas_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_eas_dress_01_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_eas_dress_01_v02_desc.BP_ipg_eas_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_eas_dress_01_v02_IconInv.ipg_eas_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_eas_dress_01_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_eas_dress_01_v03_desc.BP_ipg_eas_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_eas_dress_01_v03_IconInv.ipg_eas_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_eas_dress_02_ash_Desc_C",
+    "LocalizedName": "Wrap Dress of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_eas_dress_02_ash_desc.BP_ipg_eas_dress_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_eas_dress_02_ash_IconInv.ipg_eas_dress_02_ash_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_eas_dress_02_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Wrap Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_eas_dress_02_v02_desc.BP_ipg_eas_dress_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_eas_dress_02_v02_IconInv.ipg_eas_dress_02_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_eas_dress_02_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Wrap Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_eas_dress_02_v03_desc.BP_ipg_eas_dress_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_eas_dress_02_v03_IconInv.ipg_eas_dress_02_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_eas_dress_03_ash_Desc_C",
+    "LocalizedName": "Aproned Dress of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_eas_dress_03_ash_desc.BP_ipg_eas_dress_03_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_eas_dress_03_ash_IconInv.ipg_eas_dress_03_ash_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_eld_dress_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_eld_dress_01_desc.BP_ipg_eld_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_eld_dress_01_IconInv.ipg_eld_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_exp_dress_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_exp_dress_01_desc.BP_ipg_exp_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_exp_dress_01_IconInv.ipg_exp_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_fear_dress_01_Desc_C",
+    "LocalizedName": "Wicked Web Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_fear_dress_01_desc.BP_ipg_fear_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_fear_dress_01_IconInv.ipg_fear_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_flm_dress_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_flm_dress_01_desc.BP_ipg_flm_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_dkf_dress_01_IconInv.ipg_dkf_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_fms_dress_01_Desc_C",
+    "LocalizedName": "Famous Pirate Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_fms_dress_01_desc.BP_ipg_fms_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_fms_dress_01_IconInv.ipg_fms_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_gpd_dress_01_Desc_C",
+    "LocalizedName": "Warring Seas Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_gpd_dress_01_desc.BP_ipg_gpd_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_gpd_dress_01_IconInv.ipg_gpd_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_hwm_dress_01_Desc_C",
+    "LocalizedName": "Hunter Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_hwm_dress_01_desc.BP_ipg_hwm_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_hwm_dress_01_IconInv.ipg_hwm_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_hwm_dress_01_v02_Desc_C",
+    "LocalizedName": "Dawn Hunter Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_hwm_dress_01_v02_desc.BP_ipg_hwm_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_hwm_dress_01_v02_IconInv.ipg_hwm_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_hwm_dress_01_v03_Desc_C",
+    "LocalizedName": "Twilight Hunter Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_hwm_dress_01_v03_desc.BP_ipg_hwm_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_hwm_dress_01_v03_IconInv.ipg_hwm_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_hwm_dress_03_Desc_C",
+    "LocalizedName": "Nightfall Hunter Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_hwm_dress_03_desc.BP_ipg_hwm_dress_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_hwm_dress_03_IconInv.ipg_hwm_dress_03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_lck_dress_01_Desc_C",
+    "LocalizedName": "Lucky Hand Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_lck_dress_01_desc.BP_ipg_lck_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_lck_dress_01_IconInv.ipg_lck_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legblk_dress_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legblk_dress_01_desc.BP_ipg_legblk_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legblk_dress_01_IconInv.ipg_legblk_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legblk_dress_01_rstsku_02_Desc_C",
+    "LocalizedName": "Rusted Skulls Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legblk_dress_01_rstsku_02_desc.BP_ipg_legblk_dress_01_rstsku_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legblk_dress_01_rstsku_02_IconInv.ipg_legblk_dress_01_rstsku_02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legblk_dress_01_v02_Desc_C",
+    "LocalizedName": "Scorched Forsaken Ashes Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legblk_dress_01_v02_desc.BP_ipg_legblk_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legblk_dress_01_v02_IconInv.ipg_legblk_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legblk_dress_01_v03_Desc_C",
+    "LocalizedName": "Seared Forsaken Ashes Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legblk_dress_01_v03_desc.BP_ipg_legblk_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legblk_dress_01_v03_IconInv.ipg_legblk_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legcol_dress_01_Desc_C",
+    "LocalizedName": "Frostbite Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legcol_dress_01_desc.BP_ipg_legcol_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legcol_dress_01_IconInv.ipg_legcol_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legcra_dress_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legcra_dress_01_desc.BP_ipg_legcra_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legcra_dress_01_IconInv.ipg_legcra_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legcra_dress_01_v02_Desc_C",
+    "LocalizedName": "Azure Ocean Crawler Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legcra_dress_01_v02_desc.BP_ipg_legcra_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legcra_dress_01_v02_IconInv.ipg_legcra_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legcra_dress_01_v03_Desc_C",
+    "LocalizedName": "Deep Ocean Crawler Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legcra_dress_01_v03_desc.BP_ipg_legcra_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legcra_dress_01_v03_IconInv.ipg_legcra_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legfer_dress_01_Desc_C",
+    "LocalizedName": "Legendary Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legfer_dress_01_desc.BP_ipg_legfer_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legfer_dress_01_IconInv.ipg_legfer_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_leggho_dress_01_Desc_C",
+    "LocalizedName": "Ghost Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_leggho_dress_01_desc.BP_ipg_leggho_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_leggho_dress_01_IconInv.ipg_leggho_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legice_dress_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legice_dress_01_desc.BP_ipg_legice_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legice_dress_01_IconInv.ipg_legice_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legivo_dress_01_Desc_C",
+    "LocalizedName": "Cultured Aristocrat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legivo_dress_01_desc.BP_ipg_legivo_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legivo_dress_01_IconInv.ipg_legivo_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legivo_dress_01_pnr_Desc_C",
+    "LocalizedName": "Silver Blade Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legivo_dress_01_pnr_desc.BP_ipg_legivo_dress_01_pnr_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legivo_dress_01_pnr_IconInv.ipg_legivo_dress_01_pnr_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legivo_dress_01_pnr_v02_Desc_C",
+    "LocalizedName": "Sapphire Blade Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legivo_dress_01_pnr_v02_desc.BP_ipg_legivo_dress_01_pnr_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legivo_dress_01_pnr_v02_IconInv.ipg_legivo_dress_01_pnr_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legivo_dress_01_v02_Desc_C",
+    "LocalizedName": "Aristocrat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legivo_dress_01_v02_desc.BP_ipg_legivo_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legivo_dress_01_v02_IconInv.ipg_legivo_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legivo_dress_01_v03_Desc_C",
+    "LocalizedName": "Aristocrat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legivo_dress_01_v03_desc.BP_ipg_legivo_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legivo_dress_01_v03_IconInv.ipg_legivo_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legkra_dress_01_Desc_C",
+    "LocalizedName": "Kraken Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legkra_dress_01_desc.BP_ipg_legkra_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legkra_dress_01_IconInv.ipg_legkra_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legkra_dress_01_v02_Desc_C",
+    "LocalizedName": "Venomous Kraken Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legkra_dress_01_v02_desc.BP_ipg_legkra_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legkra_dress_01_v02_IconInv.ipg_legkra_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legkra_dress_01_v03_Desc_C",
+    "LocalizedName": "Inky Kraken Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legkra_dress_01_v03_desc.BP_ipg_legkra_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legkra_dress_01_v03_IconInv.ipg_legkra_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legpar_dress_01_Desc_C",
+    "LocalizedName": "Parrot Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legpar_dress_01_desc.BP_ipg_legpar_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legpar_dress_01_IconInv.ipg_legpar_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legpar_dress_01_v02_Desc_C",
+    "LocalizedName": "Sunshine Parrot Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legpar_dress_01_v02_desc.BP_ipg_legpar_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legpar_dress_01_v02_IconInv.ipg_legpar_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legpar_dress_01_v03_Desc_C",
+    "LocalizedName": "Nightshine Parrot Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legpar_dress_01_v03_desc.BP_ipg_legpar_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legpar_dress_01_v03_IconInv.ipg_legpar_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legros_dress_01_Desc_C",
+    "LocalizedName": "Wild Rose Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legros_dress_01_desc.BP_ipg_legros_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legros_dress_01_IconInv.ipg_legros_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legros_dress_01_v02_Desc_C",
+    "LocalizedName": "Thriving Wild Rose Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legros_dress_01_v02_desc.BP_ipg_legros_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legros_dress_01_v02_IconInv.ipg_legros_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legske_dress_01_Desc_C",
+    "LocalizedName": "Bone Crusher Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legske_dress_01_desc.BP_ipg_legske_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legske_dress_01_IconInv.ipg_legske_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legske_dress_01_V02_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legske_dress_01_v02_desc.BP_ipg_legske_dress_01_V02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legske_dress_01_v02_IconInv.ipg_legske_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legske_dress_01_V03_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legske_dress_01_v03_desc.BP_ipg_legske_dress_01_V03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legske_dress_01_v03_IconInv.ipg_legske_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legske_dress_01_V05_Desc_C",
+    "LocalizedName": "Obsidian Bone Crusher Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legske_dress_01_v05_desc.BP_ipg_legske_dress_01_V05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legske_dress_01_v05_IconInv.ipg_legske_dress_01_v05_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legund_dress_01_Desc_C",
+    "LocalizedName": "Dress of The Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legund_dress_01_desc.BP_ipg_legund_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legund_dress_01_IconInv.ipg_legund_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legund_dress_01_v02_Desc_C",
+    "LocalizedName": "Dress of the Bristling Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legund_dress_01_v02_desc.BP_ipg_legund_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legund_dress_01_v02_IconInv.ipg_legund_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_legund_dress_01_v03_Desc_C",
+    "LocalizedName": "Dress of The Silent Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_legund_dress_01_v03_desc.BP_ipg_legund_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_legund_dress_01_v03_IconInv.ipg_legund_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mgh_dress_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mgh_dress_01_desc.BP_ipg_mgh_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mgh_dress_01_IconInv.ipg_mgh_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mhs_dress_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mhs_dress_01_desc.BP_ipg_mhs_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mhs_dress_01_IconInv.ipg_mhs_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_Ipg_mst_dress_01_Desc_C",
+    "LocalizedName": "Morningstar Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mst_dress_01_desc.BP_Ipg_mst_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mst_dress_01_IconInv.ipg_mst_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mst_dress_01_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mst_dress_01_v02_desc.BP_ipg_mst_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mst_dress_01_v02_IconInv.ipg_mst_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mut_dress_01_Desc_C",
+    "LocalizedName": "Admiral Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mut_dress_01_desc.BP_ipg_mut_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mut_dress_01_IconInv.ipg_mut_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mut_dress_01_v02_Desc_C",
+    "LocalizedName": "Ceremonial Admiral Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mut_dress_01_v02_desc.BP_ipg_mut_dress_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mut_dress_01_v02_IconInv.ipg_mut_dress_01_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mut_dress_01_v03_Desc_C",
+    "LocalizedName": "Stygian Admiral Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mut_dress_01_v03_desc.BP_ipg_mut_dress_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mut_dress_01_v03_IconInv.ipg_mut_dress_01_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mut_dress_02_Desc_C",
+    "LocalizedName": "Executive Admiral Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mut_dress_02_desc.BP_ipg_mut_dress_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mut_dress_02_IconInv.ipg_mut_dress_02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mut_dress_02_v02_Desc_C",
+    "LocalizedName": "Redcoat Executive Admiral Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mut_dress_02_v02_desc.BP_ipg_mut_dress_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mut_dress_02_v02_IconInv.ipg_mut_dress_02_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mut_dress_02_v03_Desc_C",
+    "LocalizedName": "Blackcoat Executive Admiral Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mut_dress_02_v03_desc.BP_ipg_mut_dress_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mut_dress_02_v03_IconInv.ipg_mut_dress_02_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mut_dress_03_Desc_C",
+    "LocalizedName": "Distinguished Admiral Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mut_dress_03_desc.BP_ipg_mut_dress_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mut_dress_03_IconInv.ipg_mut_dress_03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mut_dress_03_v02_Desc_C",
+    "LocalizedName": "Redcoat Grand Admiral Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mut_dress_03_v02_desc.BP_ipg_mut_dress_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mut_dress_03_v02_IconInv.ipg_mut_dress_03_v02_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_mut_dress_03_v03_Desc_C",
+    "LocalizedName": "Grand Admiral Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_mut_dress_03_v03_desc.BP_ipg_mut_dress_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_mut_dress_03_v03_IconInv.ipg_mut_dress_03_v03_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_pty_dress_01_Desc_C",
+    "LocalizedName": "Party Boat Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_pty_dress_01_desc.BP_ipg_pty_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_pty_dress_01_IconInv.ipg_pty_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_roy_dress_01_Desc_C",
+    "LocalizedName": "Regal Fortune Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_roy_dress_01_desc.BP_ipg_roy_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_roy_dress_01_IconInv.ipg_roy_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_rpr_dress_01_Desc_C",
+    "LocalizedName": "Reaper's Bones Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_rpr_dress_01_desc.BP_ipg_rpr_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_rpr_dress_01_IconInv.ipg_rpr_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_s18_dress_01_Desc_C",
+    "LocalizedName": "Creepy Crawlers Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_s18_dress_01_desc.BP_ipg_s18_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_s18_dress_01_IconInv.ipg_s18_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_shw_dress_01_Desc_C",
+    "LocalizedName": "Shadow Tide Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_shw_dress_01_desc.BP_ipg_shw_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_shw_dress_01_IconInv.ipg_shw_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_slc_dress_01_Desc_C",
+    "LocalizedName": "Silver Coin Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_slc_dress_01_desc.BP_ipg_slc_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_slc_dress_01_IconInv.ipg_slc_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_spa_dress_01_Desc_C",
+    "LocalizedName": "Naval Commander Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_spa_dress_01_desc.BP_ipg_spa_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_spa_dress_01_IconInv.ipg_spa_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_spd_dress_01_Desc_C",
+    "LocalizedName": "Spider's Venom Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_spd_dress_01_desc.BP_ipg_spd_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_spd_dress_01_IconInv.ipg_spd_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_sth_dress_01_Desc_C",
+    "LocalizedName": "Midnight Blades Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_sth_dress_01_desc.BP_ipg_sth_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_sth_dress_01_IconInv.ipg_sth_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_wdl_dress_01_Desc_C",
+    "LocalizedName": "Weaponsmith's Apron",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_wdl_dress_01_desc.BP_ipg_wdl_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_wdl_dress_01_IconInv.ipg_wdl_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_wih_dress_01_Desc_C",
+    "LocalizedName": "Coral Coven Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_wih_dress_01_desc.BP_ipg_wih_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_wih_dress_01_IconInv.ipg_wih_dress_01_IconInv"
+  },
+  {
+    "Type": "Dress",
+    "Name": "BP_ipg_yul_dress_01_Desc_C",
+    "LocalizedName": "Bell Brigade Dress",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Dresses/bp_ipg_yul_dress_01_desc.BP_ipg_yul_dress_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Dresses/ipg_yul_dress_01_IconInv.ipg_yul_dress_01_IconInv"
+  }
+]

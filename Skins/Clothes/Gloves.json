@@ -1,0 +1,1298 @@
+﻿[
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_amw_gloves_01_Desc_C",
+    "LocalizedName": "Nightshade Sentry Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_amw_gloves_01_desc.BP_ipg_amw_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_amw_gloves_01_IconInv.ipg_amw_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_arnpvp_gloves_01_v01_Desc_C",
+    "LocalizedName": "Triumphant Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_arnpvp_gloves_01_v01_desc.BP_ipg_arnpvp_gloves_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_arnpvp_gloves_01_v02_IconInv.ipg_arnpvp_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_arnpvp_gloves_01_v03_Desc_C",
+    "LocalizedName": "Fallen Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_arnpvp_gloves_01_v03_desc.BP_ipg_arnpvp_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_arnpvp_gloves_01_v03_IconInv.ipg_arnpvp_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_atr_gloves_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_atr_gloves_01_desc.BP_ipg_atr_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_atr_gloves_01_IconInv.ipg_atr_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bdu_gloves_01_Desc_C",
+    "LocalizedName": "Gloves of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bdu_gloves_01_desc.BP_ipg_bdu_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_bdu_gloves_01_IconInv.ipg_bdu_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bhu_gloves_01_Desc_C",
+    "LocalizedName": "Boarhunter Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bhu_gloves_01_desc.BP_ipg_bhu_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_bhu_gloves_01_IconInv.ipg_bhu_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bic_gloves_01_Desc_C",
+    "LocalizedName": "Tundra Wanderer Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bic_gloves_01_desc.BP_ipg_bic_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_bic_gloves_01_IconInv.ipg_bic_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bil_gloves_01_Desc_C",
+    "LocalizedName": "Bilge Rat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bil_gloves_01_desc.BP_ipg_bil_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_bil_gloves_01_IconInv.ipg_bil_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bil_gloves_01_v02_Desc_C",
+    "LocalizedName": "Grimy Bilge Rat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bil_gloves_01_v02_desc.BP_ipg_bil_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_bil_gloves_01_v02_IconInv.ipg_bil_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bil_gloves_01_v03_Desc_C",
+    "LocalizedName": "Scurvy Bilge Rat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bil_gloves_01_v03_desc.BP_ipg_bil_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_bil_gloves_01_v03_IconInv.ipg_bil_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bil_gloves_02_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bil_gloves_02_desc.BP_ipg_bil_gloves_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_bil_gloves_02_IconInv.ipg_bil_gloves_02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bil_gloves_02_v02_Desc_C",
+    "LocalizedName": "Dirty Rotten Bilge Rat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bil_gloves_02_v02_desc.BP_ipg_bil_gloves_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_bil_gloves_02_v02_IconInv.ipg_bil_gloves_02_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bil_gloves_02_v03_Desc_C",
+    "LocalizedName": "Foul Rotten Bilge Rat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bil_gloves_02_v03_desc.BP_ipg_bil_gloves_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_bil_gloves_02_v03_IconInv.ipg_bil_gloves_02_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bry_gloves_01_Desc_C",
+    "LocalizedName": "Briggsy's Weatherbeaten Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bry_gloves_01_desc.BP_ipg_bry_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_bry_gloves_01_IconInv.ipg_bry_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bwb_gloves_01_Desc_C",
+    "LocalizedName": "Gloves of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bwb_gloves_01_desc.BP_ipg_bwb_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_bwb_gloves_01_IconInv.ipg_bwb_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_bwy_gloves_01_Desc_C",
+    "LocalizedName": "Spirit of Blackwyche Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_bwy_gloves_01_desc.BP_ipg_bwy_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_bwy_gloves_01_IconInv.ipg_bwy_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_can_gloves_01_Desc_C",
+    "LocalizedName": "Blasted Cannoneer Gloves ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_can_gloves_01_desc.BP_ipg_can_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_can_gloves_01_IconInv.ipg_can_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_cgh_gloves_01_Desc_C",
+    "LocalizedName": "Gold Hoarders Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_cgh_gloves_01_desc.BP_ipg_cgh_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_cgh_gloves_01_IconInv.ipg_cgh_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_che_gloves_01_Desc_C",
+    "LocalizedName": "Chef of the Seas Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_che_gloves_01_desc.BP_ipg_che_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_chf_gloves_01_IconInv.ipg_chf_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_chi_gloves_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_chi_gloves_01_desc.BP_ipg_chi_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_chi_gloves_01_IconInv.ipg_chi_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_cme_gloves_01_Desc_C",
+    "LocalizedName": "Merchant Alliance Plain Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_cme_gloves_01_desc.BP_ipg_cme_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_cme_gloves_01_IconInv.ipg_cme_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_cme_gloves_02_Desc_C",
+    "LocalizedName": "Merchant Alliance Padded Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_cme_gloves_02_desc.BP_ipg_cme_gloves_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_cme_gloves_02_IconInv.ipg_cme_gloves_02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_cmr_gloves_01_Desc_C",
+    "LocalizedName": "Checkmate Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_cmr_gloves_01_desc.BP_ipg_cmr_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_cmr_gloves_01_IconInv.ipg_cmr_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_cng_gloves_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_cng_gloves_01_dark_desc.BP_ipg_cng_gloves_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_cng_gloves_01_dark_IconInv.ipg_cng_gloves_01_dark_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_con_gloves_01_Desc_C",
+    "LocalizedName": "Regal Sovereign Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_con_gloves_01_desc.BP_ipg_con_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_con_gloves_01_IconInv.ipg_con_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_con_gloves_01_rstsku_02_Desc_C",
+    "LocalizedName": "Rusted Skulls Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_con_gloves_01_rstsku_02_desc.BP_ipg_con_gloves_01_rstsku_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_con_gloves_01_rstsku_02_IconInv.ipg_con_gloves_01_rstsku_02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_con_gloves_01_s02_Desc_C",
+    "LocalizedName": "Royal Sovereign Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_con_gloves_01_s02_desc.BP_ipg_con_gloves_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_con_gloves_01_s02_IconInv.ipg_con_gloves_01_s02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_con_gloves_01_s03_Desc_C",
+    "LocalizedName": "Sovereign Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_con_gloves_01_s03_desc.BP_ipg_con_gloves_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_con_gloves_01_s03_IconInv.ipg_con_gloves_01_s03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_coo_gloves_01_Desc_C",
+    "LocalizedName": "Order of Souls Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_coo_gloves_01_desc.BP_ipg_coo_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_coo_gloves_01_IconInv.ipg_coo_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_coo_gloves_01_ssd_Desc_C",
+    "LocalizedName": "Painted Peacock Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_coo_gloves_01_ssd_desc.BP_ipg_coo_gloves_01_ssd_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_coo_gloves_01_ssd_IconInv.ipg_coo_gloves_01_ssd_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_crg_gloves_01_Desc_C",
+    "LocalizedName": "Courage of Captaincy Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_crg_gloves_01_desc.BP_ipg_crg_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_crg_gloves_01_IconInv.ipg_crg_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_ctg_gloves_01_Desc_C",
+    "LocalizedName": "Shoreline Scouts Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_ctg_gloves_01_desc.BP_ipg_ctg_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_ctg_gloves_01_IconInv.ipg_ctg_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_ctr_gloves_01_Desc_C",
+    "LocalizedName": "Gilded Phoenix Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_ctr_gloves_01_desc.BP_ipg_ctr_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_ctr_gloves_01_IconInv.ipg_ctr_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_ddf_gloves_01_Desc_C",
+    "LocalizedName": "Pirate Pugilist Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_ddf_gloves_01_desc.BP_ipg_ddf_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_ddf_gloves_01_IconInv.ipg_ddf_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_dpt_gloves_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_dpt_gloves_01_desc.BP_ipg_dpt_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_dpt_gloves_01_IconInv.ipg_dpt_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eas_gloves_01_ash_Desc_C",
+    "LocalizedName": "Gloves of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eas_gloves_01_ash_desc.BP_ipg_eas_gloves_01_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eas_gloves_01_ash_IconInv.ipg_eas_gloves_01_ash_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eas_gloves_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eas_gloves_01_desc.BP_ipg_eas_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eas_gloves_01_IconInv.ipg_eas_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eas_gloves_01_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eas_gloves_01_v02_desc.BP_ipg_eas_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eas_gloves_01_v02_IconInv.ipg_eas_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eas_gloves_01_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eas_gloves_01_v03_desc.BP_ipg_eas_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eas_gloves_01_v03_IconInv.ipg_eas_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eas_gloves_02_ash_Desc_C",
+    "LocalizedName": "Silken Gloves of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eas_gloves_02_ash_desc.BP_ipg_eas_gloves_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eas_gloves_02_ash_IconInv.ipg_eas_gloves_02_ash_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eas_gloves_02_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Silken Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eas_gloves_02_v02_desc.BP_ipg_eas_gloves_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eas_gloves_02_v02_IconInv.ipg_eas_gloves_02_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eas_gloves_02_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Silken Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eas_gloves_02_v03_desc.BP_ipg_eas_gloves_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eas_gloves_02_v03_IconInv.ipg_eas_gloves_02_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eas_gloves_03_ash_Desc_C",
+    "LocalizedName": "Bejewelled Gloves of the Ashen Dragon ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eas_gloves_03_ash_desc.BP_ipg_eas_gloves_03_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eas_gloves_03_ash_IconInv.ipg_eas_gloves_03_ash_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eas_gloves_03_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Bejewelled Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eas_gloves_03_v02_desc.BP_ipg_eas_gloves_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eas_gloves_03_v02_IconInv.ipg_eas_gloves_03_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eas_gloves_03_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Bejewelled Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eas_gloves_03_v03_desc.BP_ipg_eas_gloves_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eas_gloves_03_v03_IconInv.ipg_eas_gloves_03_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_ecp_gloves_01_Desc_C",
+    "LocalizedName": "Eclipse Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_ecp_gloves_01_desc.BP_ipg_ecp_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_ecp_gloves_01_IconInv.ipg_ecp_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_eld_gloves_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_eld_gloves_01_desc.BP_ipg_eld_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_eld_gloves_01_IconInv.ipg_eld_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_exp_gloves_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_exp_gloves_01_desc.BP_ipg_exp_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_exp_gloves_01_IconInv.ipg_exp_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_fear_gloves_01_Desc_C",
+    "LocalizedName": "Wicked Web Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_fear_gloves_01_desc.BP_ipg_fear_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_fear_gloves_01_IconInv.ipg_fear_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_flm_gloves_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_flm_gloves_01_desc.BP_ipg_flm_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_dkf_gloves_01_IconInv.ipg_dkf_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_fms_gloves_01_Desc_C",
+    "LocalizedName": "Famous Pirate Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_fms_gloves_01_desc.BP_ipg_fms_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_fms_gloves_01_IconInv.ipg_fms_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_fsn_gloves_01_Desc_C",
+    "LocalizedName": "Fashionista's Finery Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_fsn_gloves_01_desc.BP_ipg_fsn_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_fsn_gloves_01_IconInv.ipg_fsn_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gdl_gloves_01_Desc_C",
+    "LocalizedName": "Gold Leaf Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gdl_gloves_01_desc.BP_ipg_gdl_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_gdl_gloves_01_IconInv.ipg_gdl_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gen_gloves_01_Desc_C",
+    "LocalizedName": "Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gen_gloves_01_desc.BP_ipg_gen_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gen_gloves_01_IconInv.ipg_gen_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_01_Desc_C",
+    "LocalizedName": "Sturdy Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_01_desc.BP_ipg_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_01_IconInv.ipg_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_02_Desc_C",
+    "LocalizedName": "Hardy Ruffian Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_02_desc.BP_ipg_gloves_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_02_IconInv.ipg_gloves_02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_02_v02_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_02_v02_desc.BP_ipg_gloves_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_02_v02_IconInv.ipg_gloves_02_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_02_v03_Desc_C",
+    "LocalizedName": "Plucky Ruffian Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_02_v03_desc.BP_ipg_gloves_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_02_v03_IconInv.ipg_gloves_02_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_03_Desc_C",
+    "LocalizedName": "Sailor Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_03_desc.BP_ipg_gloves_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_03_IconInv.ipg_gloves_03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_04_Desc_C",
+    "LocalizedName": "Seafoam Castaway Bilge Rat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_04_desc.BP_ipg_gloves_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_04_IconInv.ipg_gloves_04_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_04_innkeeper_wld_Desc_C",
+    "LocalizedName": "Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_04_innkeeper_wld_desc.BP_ipg_gloves_04_innkeeper_wld_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_04_innkeeper_wld_IconInv.ipg_gloves_04_innkeeper_wld_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_04_v02_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_04_v02_desc.BP_ipg_gloves_04_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_04_v02_IconInv.ipg_gloves_04_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_04_v03_Desc_C",
+    "LocalizedName": "Bedraggled Castaway Bilge Rat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_04_v03_desc.BP_ipg_gloves_04_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_04_v03_IconInv.ipg_gloves_04_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_05_Desc_C",
+    "LocalizedName": "Fingerless Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_05_desc.BP_ipg_gloves_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_05_IconInv.ipg_gloves_05_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_06_Desc_C",
+    "LocalizedName": "Admiral Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_06_desc.BP_ipg_gloves_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_06_IconInv.ipg_gloves_06_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_06_s02_Desc_C",
+    "LocalizedName": "Ceremonial Admiral Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_06_s02_desc.BP_ipg_gloves_06_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_06_s02_IconInv.ipg_gloves_06_s02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_06_s03_Desc_C",
+    "LocalizedName": "Stygian Admiral Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_06_s03_desc.BP_ipg_gloves_06_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_06_s03_IconInv.ipg_gloves_06_s03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_07_Desc_C",
+    "LocalizedName": "Mauve Majestic Sovereign Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_07_desc.BP_ipg_gloves_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_07_IconInv.ipg_gloves_07_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_07_v02_Desc_C",
+    "LocalizedName": "Olive Majestic Sovereign Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_07_v02_desc.BP_ipg_gloves_07_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_07_v02_IconInv.ipg_gloves_07_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_07_v03_Desc_C",
+    "LocalizedName": "Majestic Sovereign Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_07_v03_desc.BP_ipg_gloves_07_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_07_v03_IconInv.ipg_gloves_07_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_08_Desc_C",
+    "LocalizedName": "Crimson Corsair Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_08_desc.BP_ipg_gloves_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_08_IconInv.ipg_gloves_08_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_08_v02_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_08_v02_desc.BP_ipg_gloves_08_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_08_v02_IconInv.ipg_gloves_08_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_08_v03_Desc_C",
+    "LocalizedName": "Sandy Corsair Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_08_v03_desc.BP_ipg_gloves_08_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_08_v03_IconInv.ipg_gloves_08_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_09_Desc_C",
+    "LocalizedName": "Imperial Sovereign Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_09_desc.BP_ipg_gloves_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_09_IconInv.ipg_gloves_09_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_09_v02_Desc_C",
+    "LocalizedName": "Emerald Imperial Sovereign Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_09_v02_desc.BP_ipg_gloves_09_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_09_v02_IconInv.ipg_gloves_09_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_09_v03_Desc_C",
+    "LocalizedName": "Stonewall Imperial Sovereign Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_09_v03_desc.BP_ipg_gloves_09_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_09_v03_IconInv.ipg_gloves_09_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_10_Desc_C",
+    "LocalizedName": "Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_10_desc.BP_ipg_gloves_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_10_IconInv.ipg_gloves_10_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_10_preblack_Desc_C",
+    "LocalizedName": "Black Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_10_preblack_desc.BP_ipg_gloves_10_preblack_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_10_preblack_IconInv.ipg_gloves_10_preblack_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_10_tvs_Desc_C",
+    "LocalizedName": "Amethyst Mercenary Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_10_tvs_desc.BP_ipg_gloves_10_tvs_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_gloves_10_tvs_IconInv.ipg_gloves_10_tvs_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_10_xli_Desc_C",
+    "LocalizedName": "Mercenary Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_10_xli_desc.BP_ipg_gloves_10_xli_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_10_xli_IconInv.ipg_gloves_10_xli_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_10_yell_Desc_C",
+    "LocalizedName": "Golden Banana Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_10_yell_desc.BP_ipg_gloves_10_yell_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_gloves_10_yell_IconInv.ipg_gloves_10_yell_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_11_Desc_C",
+    "LocalizedName": "Executive Admiral Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_11_desc.BP_ipg_gloves_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_11_IconInv.ipg_gloves_11_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_11_v02_Desc_C",
+    "LocalizedName": "Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_11_v02_desc.BP_ipg_gloves_11_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_11_v02_IconInv.ipg_gloves_11_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_11_v03_Desc_C",
+    "LocalizedName": "Blackcoat Executive Admiral Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_11_v03_desc.BP_ipg_gloves_11_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_11_v03_IconInv.ipg_gloves_11_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_12_Desc_C",
+    "LocalizedName": "Distinguished Admiral Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_12_desc.BP_ipg_gloves_12_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_12_IconInv.ipg_gloves_12_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_12_v02_Desc_C",
+    "LocalizedName": "Redcoat Grand Admiral Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_12_v02_desc.BP_ipg_gloves_12_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_12_v02_IconInv.ipg_gloves_12_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_12_v03_Desc_C",
+    "LocalizedName": "Grand Admiral Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_12_v03_desc.BP_ipg_gloves_12_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_12_v03_IconInv.ipg_gloves_12_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_13_Desc_C",
+    "LocalizedName": "Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_13_desc.BP_ipg_gloves_13_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_13_IconInv.ipg_gloves_13_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_13_s02_Desc_C",
+    "LocalizedName": "Renegade Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_13_s02_desc.BP_ipg_gloves_13_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_13_s02_IconInv.ipg_gloves_13_s02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_13_s03_Desc_C",
+    "LocalizedName": "Rogue Sea Dog Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_13_s03_desc.BP_ipg_gloves_13_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_13_s03_IconInv.ipg_gloves_13_s03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_14_controller_Desc_C",
+    "LocalizedName": "Ferryman Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_14_controller_desc.BP_ipg_gloves_14_controller_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_14_controller_IconInv.ipg_gloves_14_controller_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_14_Desc_C",
+    "LocalizedName": "Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_14_desc.BP_ipg_gloves_14_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_14_IconInv.ipg_gloves_14_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_15_Desc_C",
+    "LocalizedName": "Adventurer's Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_15_desc.BP_ipg_gloves_15_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_gloves_15_IconInv.ipg_gloves_15_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gloves_rings_rub_01_Desc_C",
+    "LocalizedName": "Rare Regalia Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gloves_rings_rub_01_desc.BP_ipg_gloves_rings_rub_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_gloves_rings_rub_01_IconInv.ipg_gloves_rings_rub_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_gpd_gloves_01_Desc_C",
+    "LocalizedName": "Warring Seas Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_gpd_gloves_01_desc.BP_ipg_gpd_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_gpd_gloves_01_IconInv.ipg_gpd_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_hel_gloves_01_Desc_C",
+    "LocalizedName": "Heroic Helm's Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_hel_gloves_01_desc.BP_ipg_hel_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_hlm_gloves_01_IconInv.ipg_hlm_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_hwm_gloves_01_Desc_C",
+    "LocalizedName": "Hunter Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_hwm_gloves_01_desc.BP_ipg_hwm_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_hwm_gloves_01_IconInv.ipg_hwm_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_hwm_gloves_01_v02_Desc_C",
+    "LocalizedName": "Dawn Hunter Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_hwm_gloves_01_v02_desc.BP_ipg_hwm_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_hwm_gloves_01_v02_IconInv.ipg_hwm_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_hwm_gloves_01_v03_Desc_C",
+    "LocalizedName": "Twilight Hunter Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_hwm_gloves_01_v03_desc.BP_ipg_hwm_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_hwm_gloves_01_v03_IconInv.ipg_hwm_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_hwm_gloves_03_Desc_C",
+    "LocalizedName": "Nightfall Hunter Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_hwm_gloves_03_desc.BP_ipg_hwm_gloves_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_hwm_gloves_03_IconInv.ipg_hwm_gloves_03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_lck_gloves_01_Desc_C",
+    "LocalizedName": "Lucky Hand Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_lck_gloves_01_desc.BP_ipg_lck_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_lck_gloves_01_IconInv.ipg_lck_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legblk_gloves_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legblk_gloves_01_desc.BP_ipg_legblk_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legblk_gloves_01_IconInv.ipg_legblk_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legblk_gloves_01_rstsku_03_Desc_C",
+    "LocalizedName": "Rusted Skulls Toasty Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legblk_gloves_01_rstsku_03_desc.BP_ipg_legblk_gloves_01_rstsku_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legblk_gloves_01_rstsku_03_IconInv.ipg_legblk_gloves_01_rstsku_03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legblk_gloves_01_v02_Desc_C",
+    "LocalizedName": "Scorched Forsaken Ashes Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legblk_gloves_01_v02_desc.BP_ipg_legblk_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legblk_gloves_01_v02_IconInv.ipg_legblk_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legblk_gloves_01_v03_Desc_C",
+    "LocalizedName": "Seared Forsaken Ashes Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legblk_gloves_01_v03_desc.BP_ipg_legblk_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legblk_gloves_01_v03_IconInv.ipg_legblk_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legcol_gloves_01_Desc_C",
+    "LocalizedName": "Frostbite Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legcol_gloves_01_desc.BP_ipg_legcol_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legcol_gloves_01_IconInv.ipg_legcol_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legcra_gloves_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legcra_gloves_01_desc.BP_ipg_legcra_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legcra_gloves_01_IconInv.ipg_legcra_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legcra_gloves_01_rstsku_04_Desc_C",
+    "LocalizedName": "Rusted Skulls Tough Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legcra_gloves_01_rstsku_04_desc.BP_ipg_legcra_gloves_01_rstsku_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legcra_gloves_01_rstsku_04_IconInv.ipg_legcra_gloves_01_rstsku_04_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legcra_gloves_01_v02_Desc_C",
+    "LocalizedName": "Azure Ocean Crawler Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legcra_gloves_01_v02_desc.BP_ipg_legcra_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legcra_gloves_01_v02_IconInv.ipg_legcra_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legcra_gloves_01_v03_Desc_C",
+    "LocalizedName": "Deep Ocean Crawler Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legcra_gloves_01_v03_desc.BP_ipg_legcra_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legcra_gloves_01_v03_IconInv.ipg_legcra_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legfer_gloves_01_Desc_C",
+    "LocalizedName": "Legendary Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legfer_gloves_01_desc.BP_ipg_legfer_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legfer_gloves_01_IconInv.ipg_legfer_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legfer_gloves_01_legtav_Desc_C",
+    "LocalizedName": "Mysterious Stranger Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legfer_gloves_01_legtav_desc.BP_ipg_legfer_gloves_01_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_gloves_01_legtav_IconInv.ipg_gloves_01_legtav_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_leggho_gloves_01_Desc_C",
+    "LocalizedName": "Ghost Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_leggho_gloves_01_desc.BP_ipg_leggho_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_leggho_gloves_01_IconInv.ipg_leggho_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_leggho_gloves_01_v02_Desc_C",
+    "LocalizedName": "Guardian Ghost Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_leggho_gloves_01_v02_desc.BP_ipg_leggho_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_leggho_gloves_01_v02_IconInv.ipg_leggho_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_leggho_gloves_01_v03_Desc_C",
+    "LocalizedName": "Legendary Spirit Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_leggho_gloves_01_v03_desc.BP_ipg_leggho_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_leggho_gloves_01_v03_IconInv.ipg_leggho_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legice_gloves_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legice_gloves_01_desc.BP_ipg_legice_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legice_gloves_01_IconInv.ipg_legice_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legivo_gloves_01_Desc_C",
+    "LocalizedName": "Cultured Aristocrat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legivo_gloves_01_desc.BP_ipg_legivo_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legivo_gloves_01_IconInv.ipg_legivo_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legivo_gloves_01_pnr_Desc_C",
+    "LocalizedName": "Silver Blade Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legivo_gloves_01_pnr_desc.BP_ipg_legivo_gloves_01_pnr_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legivo_gloves_01_pnr_IconInv.ipg_legivo_gloves_01_pnr_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legivo_gloves_01_pnr_v02_Desc_C",
+    "LocalizedName": "Sapphire Blade Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legivo_gloves_01_pnr_v02_desc.BP_ipg_legivo_gloves_01_pnr_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legivo_gloves_01_pnr_v02_IconInv.ipg_legivo_gloves_01_pnr_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legivo_gloves_01_v02_Desc_C",
+    "LocalizedName": "Aristocrat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legivo_gloves_01_v02_desc.BP_ipg_legivo_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legivo_gloves_01_v02_IconInv.ipg_legivo_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legivo_gloves_01_v03_Desc_C",
+    "LocalizedName": "Aristocrat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legivo_gloves_01_v03_desc.BP_ipg_legivo_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legivo_gloves_01_v03_IconInv.ipg_legivo_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legkra_gloves_01_Desc_C",
+    "LocalizedName": "Kraken Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legkra_gloves_01_desc.BP_ipg_legkra_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legkra_gloves_01_IconInv.ipg_legkra_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legkra_gloves_01_v02_Desc_C",
+    "LocalizedName": "Venomous Kraken Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legkra_gloves_01_v02_desc.BP_ipg_legkra_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legkra_gloves_01_v02_IconInv.ipg_legkra_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legkra_gloves_01_v03_Desc_C",
+    "LocalizedName": "Inky Kraken Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legkra_gloves_01_v03_desc.BP_ipg_legkra_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legkra_gloves_01_v03_IconInv.ipg_legkra_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legpar_gloves_01_Desc_C",
+    "LocalizedName": "Parrot Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legpar_gloves_01_desc.BP_ipg_legpar_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legpar_gloves_01_IconInv.ipg_legpar_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legpar_gloves_01_v02_Desc_C",
+    "LocalizedName": "Sunshine Parrot Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legpar_gloves_01_v02_desc.BP_ipg_legpar_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legpar_gloves_01_v02_IconInv.ipg_legpar_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legpar_gloves_01_v03_Desc_C",
+    "LocalizedName": "Nightshine Parrot Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legpar_gloves_01_v03_desc.BP_ipg_legpar_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legpar_gloves_01_v03_IconInv.ipg_legpar_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legros_gloves_01_Desc_C",
+    "LocalizedName": "Wild Rose Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legros_gloves_01_desc.BP_ipg_legros_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legros_gloves_01_IconInv.ipg_legros_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legros_gloves_01_v02_Desc_C",
+    "LocalizedName": "Thriving Wild Rose Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legros_gloves_01_v02_desc.BP_ipg_legros_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legros_gloves_01_v02_IconInv.ipg_legros_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legske_gloves_01_Desc_C",
+    "LocalizedName": "Bone Crusher Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legske_gloves_01_desc.BP_ipg_legske_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legske_gloves_01_IconInv.ipg_legske_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legske_gloves_01_v02_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legske_gloves_01_v02_desc.BP_ipg_legske_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legske_gloves_01_v02_IconInv.ipg_legske_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legske_gloves_01_v05_Desc_C",
+    "LocalizedName": "Obsidian Bone Crusher Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legske_gloves_01_v05_desc.BP_ipg_legske_gloves_01_v05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_legske_gloves_01_v05_IconInv.ipg_legske_gloves_01_v05_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legund_gloves_01_Desc_C",
+    "LocalizedName": "Gloves of the Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legund_gloves_01_desc.BP_ipg_legund_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legund_gloves_01_IconInv.ipg_legund_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legund_gloves_01_v02_Desc_C",
+    "LocalizedName": "Gloves of the Bristling Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legund_gloves_01_v02_desc.BP_ipg_legund_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legund_gloves_01_v02_IconInv.ipg_legund_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_legund_gloves_01_v03_Desc_C",
+    "LocalizedName": "Gloves of the Silent Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_legund_gloves_01_v03_desc.BP_ipg_legund_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/gloves/ipg_legund_gloves_01_v03_IconInv.ipg_legund_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_mgh_gloves_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_mgh_gloves_01_desc.BP_ipg_mgh_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_mgh_gloves_01_IconInv.ipg_mgh_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_mhs_gloves_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_mhs_gloves_01_desc.BP_ipg_mhs_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_mhs_gloves_01_IconInv.ipg_mhs_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_Ipg_mst_gloves_01_Desc_C",
+    "LocalizedName": "Morningstar Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_mst_gloves_01_desc.BP_Ipg_mst_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_mst_gloves_01_IconInv.ipg_mst_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_mst_gloves_01_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Captain Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_mst_gloves_01_v02_desc.BP_ipg_mst_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_mst_gloves_01_v02_IconInv.ipg_mst_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_mst_gloves_01_v03_Desc_C",
+    "LocalizedName": "[PH] Reigning Morningstar Captain Gloves Name",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_mst_gloves_01_v03_desc.BP_ipg_mst_gloves_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_mst_gloves_01_v03_IconInv.ipg_mst_gloves_01_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_mst_gloves_02_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Crew Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_mst_gloves_02_v02_desc.BP_ipg_mst_gloves_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_mst_gloves_02_v02_IconInv.ipg_mst_gloves_02_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_mst_gloves_02_v03_Desc_C",
+    "LocalizedName": "Reigning Morningstar Crew Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_mst_gloves_02_v03_desc.BP_ipg_mst_gloves_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_mst_gloves_02_v03_IconInv.ipg_mst_gloves_02_v03_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_nav_gloves_01_Desc_C",
+    "LocalizedName": "Constant Navigator Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_nav_gloves_01_desc.BP_ipg_nav_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_nav_gloves_01_IconInv.ipg_nav_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_nhn_gloves_01_Desc_C",
+    "LocalizedName": "Silver Sepulchre Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_nhn_gloves_01_desc.BP_ipg_nhn_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_nhn_gloves_01_IconInv.ipg_nhn_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_nhn_gloves_01_v02_Desc_C",
+    "LocalizedName": "Sunlit Sepulchre Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_nhn_gloves_01_v02_desc.BP_ipg_nhn_gloves_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_nhn_gloves_01_v02_IconInv.ipg_nhn_gloves_01_v02_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_plg_gloves_01_Desc_C",
+    "LocalizedName": "Sawbones Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_plg_gloves_01_desc.BP_ipg_plg_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_plg_gloves_01_IconInv.ipg_plg_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_pty_gloves_01_Desc_C",
+    "LocalizedName": "Party Boat Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_pty_gloves_01_desc.BP_ipg_pty_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_pty_gloves_01_IconInv.ipg_pty_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_roo_gloves_01_Desc_C",
+    "LocalizedName": "Proud Plume Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_roo_gloves_01_desc.BP_ipg_roo_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_roo_gloves_01_IconInv.ipg_roo_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_roy_gloves_01_Desc_C",
+    "LocalizedName": "Regal Fortune Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_roy_gloves_01_desc.BP_ipg_roy_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_roy_gloves_01_IconInv.ipg_roy_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_rpr_gloves_01_Desc_C",
+    "LocalizedName": "Reaper's Bones Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_rpr_gloves_01_desc.BP_ipg_rpr_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_rpr_gloves_01_IconInv.ipg_rpr_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_s19a_gloves_01_Desc_C",
+    "LocalizedName": "Guardian Chief's Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_s19a_gloves_01_desc.BP_ipg_s19a_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_s19a_gloves_01_IconInv.ipg_s19a_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_s4_gloves_01_Desc_C",
+    "LocalizedName": "Locked-Up Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_s4_gloves_01_desc.BP_ipg_s4_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_s4_gloves_01_IconInv.ipg_s4_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_sfl_gloves_01_Desc_C",
+    "LocalizedName": "Scene Stealer Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_sfl_gloves_01_desc.BP_ipg_sfl_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_sfl_gloves_01_IconInv.ipg_sfl_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_shw_gloves_01_Desc_C",
+    "LocalizedName": "Shadow Tide Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_shw_gloves_01_desc.BP_ipg_shw_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_shw_gloves_01_IconInv.ipg_shw_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_slc_gloves_01_Desc_C",
+    "LocalizedName": "Silver Coin Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_slc_gloves_01_desc.BP_ipg_slc_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_slc_gloves_01_IconInv.ipg_slc_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_smg_gloves_01_Desc_C",
+    "LocalizedName": "Smuggler Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_smg_gloves_01_desc.BP_ipg_smg_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_smg_gloves_01_IconInv.ipg_smg_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_spa_gloves_01_Desc_C",
+    "LocalizedName": "Naval Commander Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_spa_gloves_01_desc.BP_ipg_spa_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_spa_gloves_01_IconInv.ipg_spa_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_spd_gloves_01_Desc_C",
+    "LocalizedName": "Spider's Venom Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_spd_gloves_01_desc.BP_ipg_spd_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_spd_gloves_01_IconInv.ipg_spd_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_sth_gloves_01_Desc_C",
+    "LocalizedName": "Midnight Blades Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_sth_gloves_01_desc.BP_ipg_sth_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_sth_gloves_01_IconInv.ipg_sth_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_trd_gloves_01_Desc_C",
+    "LocalizedName": "Well-Travelled Trader Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_trd_gloves_01_desc.BP_ipg_trd_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_trd_gloves_01_IconInv.ipg_trd_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_wih_gloves_01_Desc_C",
+    "LocalizedName": "Coral Coven Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_wih_gloves_01_desc.BP_ipg_wih_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_wih_gloves_01_IconInv.ipg_wih_gloves_01_IconInv"
+  },
+  {
+    "Type": "Gloves",
+    "Name": "BP_ipg_yul_gloves_01_Desc_C",
+    "LocalizedName": "Bell Brigade Gloves",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Gloves/bp_ipg_yul_gloves_01_desc.BP_ipg_yul_gloves_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Gloves/ipg_yul_gloves_01_IconInv.ipg_yul_gloves_01_IconInv"
+  }
+]

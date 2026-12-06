@@ -1,0 +1,1154 @@
+﻿[
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_arnpvp_belt_01_Desc_C",
+    "LocalizedName": "Glorious Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_arnpvp_belt_01_desc.BP_ipg_arnpvp_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_arnqst_belt_01_IconInv.ipg_arnqst_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_arnpvp_belt_01_v01_Desc_C",
+    "LocalizedName": "Triumphant Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_arnpvp_belt_01_v01_desc.BP_ipg_arnpvp_belt_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_arnqst_belt_01_v02_IconInv.ipg_arnqst_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_arnqst_belt_01_v03_Desc_C",
+    "LocalizedName": "Fallen Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_arnqst_belt_01_v03_desc.BP_ipg_arnqst_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_arnqst_belt_01_v03_IconInv.ipg_arnqst_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_atr_belt_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_atr_belt_01_desc.BP_ipg_atr_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_atr_belt_01_IconInv.ipg_atr_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_bdu_belt_01_Desc_C",
+    "LocalizedName": "Belt of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_bdu_belt_01_desc.BP_ipg_bdu_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_bdu_belt_01_IconInv.ipg_bdu_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_02_Desc_C",
+    "LocalizedName": "Double Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_02_desc.BP_ipg_belt_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_02_IconInv.ipg_belt_02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_06_Desc_C",
+    "LocalizedName": "Crimson Corsair Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_06_desc.BP_ipg_belt_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_06_IconInv.ipg_belt_06_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_06_v02_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_06_v02_desc.BP_ipg_belt_06_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_06_v02_IconInv.ipg_belt_06_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_06_v03_Desc_C",
+    "LocalizedName": "Sandy Corsair Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_06_v03_desc.BP_ipg_belt_06_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_06_v03_IconInv.ipg_belt_06_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_07_Desc_C",
+    "LocalizedName": "Hardy Ruffian Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_07_desc.BP_ipg_belt_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_07_IconInv.ipg_belt_07_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_07_v02_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_07_v02_desc.BP_ipg_belt_07_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_07_v02_IconInv.ipg_belt_07_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_07_v03_Desc_C",
+    "LocalizedName": "Plucky Ruffian Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_07_v03_desc.BP_ipg_belt_07_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_07_v03_IconInv.ipg_belt_07_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_08_Desc_C",
+    "LocalizedName": "Distinguished Admiral Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_08_desc.BP_ipg_belt_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_08_IconInv.ipg_belt_08_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_08_v02_Desc_C",
+    "LocalizedName": "Redcoat Grand Admiral Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_08_v02_desc.BP_ipg_belt_08_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_08_v02_IconInv.ipg_belt_08_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_08_v03_Desc_C",
+    "LocalizedName": "Grand Admiral Belt ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_08_v03_desc.BP_ipg_belt_08_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_08_v03_IconInv.ipg_belt_08_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_09_Desc_C",
+    "LocalizedName": "Seafoam Castaway Bilge Rat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_09_desc.BP_ipg_belt_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_09_IconInv.ipg_belt_09_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_09_v02_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_09_v02_desc.BP_ipg_belt_09_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_09_v02_IconInv.ipg_belt_09_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_09_v03_Desc_C",
+    "LocalizedName": "Bedraggled Castaway Bilge Rat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_09_v03_desc.BP_ipg_belt_09_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_09_v03_IconInv.ipg_belt_09_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_10_Desc_C",
+    "LocalizedName": "Wanderer's Sash",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_10_desc.BP_ipg_belt_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_10_IconInv.ipg_belt_10_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_11_Desc_C",
+    "LocalizedName": "Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_11_desc.BP_ipg_belt_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_11_IconInv.ipg_belt_11_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_11_s02_Desc_C",
+    "LocalizedName": "Renegade Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_11_s02_desc.BP_ipg_belt_11_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_11_s02_IconInv.ipg_belt_11_s02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_11_s03_Desc_C",
+    "LocalizedName": "Rogue Sea Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_11_s03_desc.BP_ipg_belt_11_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_11_s03_IconInv.ipg_belt_11_s03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_12_Desc_C",
+    "LocalizedName": "Executive Admiral Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_12_desc.BP_ipg_belt_12_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_12_IconInv.ipg_belt_12_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_12_v02_Desc_C",
+    "LocalizedName": "Belts",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_12_v02_desc.BP_ipg_belt_12_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_12_v02_IconInv.ipg_belt_12_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_12_v03_Desc_C",
+    "LocalizedName": "Blackcoat Executive Admiral Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_12_v03_desc.BP_ipg_belt_12_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_12_v03_IconInv.ipg_belt_12_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_13_Desc_C",
+    "LocalizedName": "Mauve Majestic Sovereign Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_13_desc.BP_ipg_belt_13_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_13_IconInv.ipg_belt_13_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_13_v02_Desc_C",
+    "LocalizedName": "Olive Majestic Sovereign Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_13_v02_desc.BP_ipg_belt_13_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_13_v02_IconInv.ipg_belt_13_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_13_v03_Desc_C",
+    "LocalizedName": "Majestic Sovereign Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_13_v03_desc.BP_ipg_belt_13_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_13_v03_IconInv.ipg_belt_13_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_14_Desc_C",
+    "LocalizedName": "Imperial Sovereign Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_14_desc.BP_ipg_belt_14_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_14_IconInv.ipg_belt_14_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_14_ssd_Desc_C",
+    "LocalizedName": "Painted Peacock Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_14_ssd_desc.BP_ipg_belt_14_ssd_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_14_ssd_IconInv.ipg_belt_14_ssd_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_14_v02_Desc_C",
+    "LocalizedName": "Emerald Imperial Sovereign Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_14_v02_desc.BP_ipg_belt_14_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_14_v02_IconInv.ipg_belt_14_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_14_v03_Desc_C",
+    "LocalizedName": "Stonewall Imperial Sovereign Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_14_v03_desc.BP_ipg_belt_14_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_14_v03_IconInv.ipg_belt_14_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_15_Desc_C",
+    "LocalizedName": "Belts",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_15_desc.BP_ipg_belt_15_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_15_IconInv.ipg_belt_15_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_15_preblack_Desc_C",
+    "LocalizedName": "Black Dog Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_15_preblack_desc.BP_ipg_belt_15_preblack_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_15_preblack_IconInv.ipg_belt_15_preblack_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_15_rstsku_Desc_C",
+    "LocalizedName": "Rusted Skulls Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_15_rstsku_desc.BP_ipg_belt_15_rstsku_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_15_rstsku_IconInv.ipg_belt_15_rstsku_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_15_tvs_Desc_C",
+    "LocalizedName": "Amethyst Mercenary Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_15_tvs_desc.BP_ipg_belt_15_tvs_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_15_tvs_IconInv.ipg_belt_15_tvs_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_15_xli_Desc_C",
+    "LocalizedName": "Mercenary Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_15_xli_desc.BP_ipg_belt_15_xli_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_15_xli_IconInv.ipg_belt_15_xli_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_15_yell_Desc_C",
+    "LocalizedName": "Golden Banana Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_15_yell_desc.BP_ipg_belt_15_yell_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/belts/ipg_belt_15_yell_IconInv.ipg_belt_15_yell_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_belt_controller_Desc_C",
+    "LocalizedName": "Ferryman Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_belt_controller_desc.BP_ipg_belt_controller_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_belt_controller_IconInv.ipg_belt_controller_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_bil_belt_01_Desc_C",
+    "LocalizedName": "Bilge Rat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_bil_belt_01_desc.BP_ipg_bil_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_bil_belt_01_IconInv.ipg_bil_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_bil_belt_01_v02_Desc_C",
+    "LocalizedName": "Grimy Bilge Rat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_bil_belt_01_v02_desc.BP_ipg_bil_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_bil_belt_01_v02_IconInv.ipg_bil_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_bil_belt_01_v03_Desc_C",
+    "LocalizedName": "Scurvy Bilge Rat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_bil_belt_01_v03_desc.BP_ipg_bil_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_bil_belt_01_v03_IconInv.ipg_bil_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_bil_belt_02_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_bil_belt_02_desc.BP_ipg_bil_belt_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_bil_belt_02_IconInv.ipg_bil_belt_02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_bil_belt_02_v02_Desc_C",
+    "LocalizedName": "Dirty Rotten Bilge Rat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_bil_belt_02_v02_desc.BP_ipg_bil_belt_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_bil_belt_02_v02_IconInv.ipg_bil_belt_02_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_bil_belt_02_v03_Desc_C",
+    "LocalizedName": "Foul Rotten Bilge Rat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_bil_belt_02_v03_desc.BP_ipg_bil_belt_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_bil_belt_02_v03_IconInv.ipg_bil_belt_02_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_boar_belt_01_Desc_C",
+    "LocalizedName": "Beguiling Boar Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_boar_belt_01_desc.BP_ipg_boar_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_boar_belt_01_IconInv.ipg_boar_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_bsm_belt_01_Desc_C",
+    "LocalizedName": "Legendary Smith of Bones Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_bsm_belt_01_desc.BP_ipg_bsm_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_bsm_belt_01_IconInv.ipg_bsm_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_bwb_belt_01_Desc_C",
+    "LocalizedName": "Belt of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_bwb_belt_01_desc.BP_ipg_bwb_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_bwb_belt_01_IconInv.ipg_bwb_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_bwy_belt_01_Desc_C",
+    "LocalizedName": "Spirit of Blackwyche Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_bwy_belt_01_desc.BP_ipg_bwy_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_bwy_belt_01_IconInv.ipg_bwy_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_can_belt_01_Desc_C",
+    "LocalizedName": "Blasted Cannoneer Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_can_belt_01_desc.BP_ipg_can_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_can_belt_01_IconInv.ipg_can_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_cgh_belt_01_Desc_C",
+    "LocalizedName": "Gold Hoarders Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_cgh_belt_01_desc.BP_ipg_cgh_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_cgh_belt_01_IconInv.ipg_cgh_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_chi_belt_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_chi_belt_01_desc.BP_ipg_chi_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_chi_belt_01_IconInv.ipg_chi_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_cme_belt_01_Desc_C",
+    "LocalizedName": "Merchant Alliance Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_cme_belt_01_desc.BP_ipg_cme_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_cme_belt_01_IconInv.ipg_cme_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_cng_belt_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_cng_belt_01_dark_desc.BP_ipg_cng_belt_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_cng_belt_01_dark_IconInv.ipg_cng_belt_01_dark_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_con_belt_01_Desc_C",
+    "LocalizedName": "Regal Sovereign Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_con_belt_01_desc.BP_ipg_con_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_con_belt_01_IconInv.ipg_con_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_con_belt_01_s02_Desc_C",
+    "LocalizedName": "Royal Sovereign Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_con_belt_01_s02_desc.BP_ipg_con_belt_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_con_belt_01_s02_IconInv.ipg_con_belt_01_s02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_con_belt_01_s03_Desc_C",
+    "LocalizedName": "Sovereign Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_con_belt_01_s03_desc.BP_ipg_con_belt_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_con_belt_01_s03_IconInv.ipg_con_belt_01_s03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_coo_belt_01_Desc_C",
+    "LocalizedName": "Order of Souls Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_coo_belt_01_desc.BP_ipg_coo_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_coo_belt_01_IconInv.ipg_coo_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_crg_belt_01_Desc_C",
+    "LocalizedName": "Courage of Captaincy Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_crg_belt_01_desc.BP_ipg_crg_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_crg_belt_01_IconInv.ipg_crg_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_ctr_belt_01_Desc_C",
+    "LocalizedName": "Gilded Phoenix Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_ctr_belt_01_desc.BP_ipg_ctr_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_ctr_belt_01_IconInv.ipg_ctr_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_dbl_belt_01_Desc_C",
+    "LocalizedName": "Doubloon Hoarder Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_dbl_belt_01_desc.BP_ipg_dbl_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_dbl_belt_01_IconInv.ipg_dbl_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_dpt_belt_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_dpt_belt_01_desc.BP_ipg_dpt_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_dpt_belt_01_IconInv.ipg_dpt_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_eas_belt_01_ash_Desc_C",
+    "LocalizedName": "Belt of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_eas_belt_01_ash_desc.BP_ipg_eas_belt_01_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_eas_belt_01_ash_IconInv.ipg_eas_belt_01_ash_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_eas_belt_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_eas_belt_01_desc.BP_ipg_eas_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_eas_belt_01_IconInv.ipg_eas_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_eas_belt_01_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_eas_belt_01_v02_desc.BP_ipg_eas_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_eas_belt_01_v02_IconInv.ipg_eas_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_eas_belt_01_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_eas_belt_01_v03_desc.BP_ipg_eas_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_eas_belt_01_v03_IconInv.ipg_eas_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_eas_belt_02_ash_Desc_C",
+    "LocalizedName": "Padded Belt of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_eas_belt_02_ash_desc.BP_ipg_eas_belt_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_eas_belt_02_ash_IconInv.ipg_eas_belt_02_ash_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_eas_belt_02_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Padded Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_eas_belt_02_v02_desc.BP_ipg_eas_belt_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_eas_belt_02_v02_IconInv.ipg_eas_belt_02_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_eas_belt_02_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Padded Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_eas_belt_02_v03_desc.BP_ipg_eas_belt_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_eas_belt_02_v03_IconInv.ipg_eas_belt_02_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_eas_belt_03_ash_Desc_C",
+    "LocalizedName": "Branded Belt of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_eas_belt_03_ash_desc.BP_ipg_eas_belt_03_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_eas_belt_03_ash_IconInv.ipg_eas_belt_03_ash_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_eld_belt_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_eld_belt_01_desc.BP_ipg_eld_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_eld_belt_01_IconInv.ipg_eld_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_exp_belt_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_exp_belt_01_desc.BP_ipg_exp_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_exp_belt_01_IconInv.ipg_exp_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_fear_belt_01_Desc_C",
+    "LocalizedName": "Wicked Web Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_fear_belt_01_desc.BP_ipg_fear_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_fear_belt_01_IconInv.ipg_fear_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_flm_belt_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_flm_belt_01_desc.BP_ipg_flm_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_dkf_belt_01_IconInv.ipg_dkf_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_fms_belt_01_Desc_C",
+    "LocalizedName": "Famous Pirate Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_fms_belt_01_desc.BP_ipg_fms_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_fms_belt_01_IconInv.ipg_fms_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_gdl_belt_01_Desc_C",
+    "LocalizedName": "Gold Leaf Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_gdl_belt_01_desc.BP_ipg_gdl_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_gdl_belt_01_IconInv.ipg_gdl_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_gen_belt_01_blue_Desc_C",
+    "LocalizedName": "Sailor Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_gen_belt_01_blue_desc.BP_ipg_gen_belt_01_blue_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_gen_belt_01_blue_IconInv.ipg_gen_belt_01_blue_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_gen_belt_01_Desc_C",
+    "LocalizedName": "Sailor Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_gen_belt_01_desc.BP_ipg_gen_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_gen_belt_01_IconInv.ipg_gen_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_gen_belt_01_orange_Desc_C",
+    "LocalizedName": "Belts",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_gen_belt_01_orange_desc.BP_ipg_gen_belt_01_orange_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_gen_belt_01_orange_IconInv.ipg_gen_belt_01_orange_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_gpd_belt_01_Desc_C",
+    "LocalizedName": "Warring Seas Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_gpd_belt_01_desc.BP_ipg_gpd_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_gpd_belt_01_IconInv.ipg_gpd_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_grm_belt_01_Desc_C",
+    "LocalizedName": "Inner Sanctum Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_grm_belt_01_desc.BP_ipg_grm_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_grm_belt_01_IconInv.ipg_grm_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_hel_belt_01_Desc_C",
+    "LocalizedName": "Heroic Helm's Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_hel_belt_01_desc.BP_ipg_hel_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_hlm_belt_01_IconInv.ipg_hlm_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_hwm_belt_01_Desc_C",
+    "LocalizedName": "Hunter Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_hwm_belt_01_desc.BP_ipg_hwm_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_hwm_belt_01_IconInv.ipg_hwm_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_hwm_belt_01_v02_Desc_C",
+    "LocalizedName": "Dawn Hunter Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_hwm_belt_01_v02_desc.BP_ipg_hwm_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_hwm_belt_01_v02_IconInv.ipg_hwm_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_hwm_belt_01_v03_Desc_C",
+    "LocalizedName": "Twilight Hunter Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_hwm_belt_01_v03_desc.BP_ipg_hwm_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_hwm_belt_01_v03_IconInv.ipg_hwm_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_hwm_belt_03_Desc_C",
+    "LocalizedName": "Nightfall Hunter Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_hwm_belt_03_desc.BP_ipg_hwm_belt_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_hwm_belt_03_IconInv.ipg_hwm_belt_03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_lck_belt_01_Desc_C",
+    "LocalizedName": "Lucky Hand Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_lck_belt_01_desc.BP_ipg_lck_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_lck_belt_01_IconInv.ipg_lck_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legblk_belt_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legblk_belt_01_desc.BP_ipg_legblk_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legblk_belt_01_IconInv.ipg_legblk_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legblk_belt_01_v02_Desc_C",
+    "LocalizedName": "Scorched Forsaken Ashes Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legblk_belt_01_v02_desc.BP_ipg_legblk_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legblk_belt_01_v02_IconInv.ipg_legblk_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legblk_belt_01_v03_Desc_C",
+    "LocalizedName": "Seared Forsaken Ashes Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legblk_belt_01_v03_desc.BP_ipg_legblk_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legblk_belt_01_v03_IconInv.ipg_legblk_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legcol_belt_01_Desc_C",
+    "LocalizedName": "Frostbite Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legcol_belt_01_desc.BP_ipg_legcol_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legcol_belt_01_IconInv.ipg_legcol_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legcra_belt_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legcra_belt_01_desc.BP_ipg_legcra_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legcra_belt_01_IconInv.ipg_legcra_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legcra_belt_01_v02_Desc_C",
+    "LocalizedName": "Azure Ocean Crawler Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legcra_belt_01_v02_desc.BP_ipg_legcra_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legcra_belt_01_v02_IconInv.ipg_legcra_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legcra_belt_01_v03_Desc_C",
+    "LocalizedName": "Deep Ocean Crawler Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legcra_belt_01_v03_desc.BP_ipg_legcra_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legcra_belt_01_v03_IconInv.ipg_legcra_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legfer_belt_01_Desc_C",
+    "LocalizedName": "Legendary Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legfer_belt_01_desc.BP_ipg_legfer_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legfer_belt_01_IconInv.ipg_legfer_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legfer_belt_01_legtav_Desc_C",
+    "LocalizedName": "Belts",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legfer_belt_01_legtav_desc.BP_ipg_legfer_belt_01_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legfer_belt_01_legtav_IconInv.ipg_legfer_belt_01_legtav_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_leggho_belt_01_Desc_C",
+    "LocalizedName": "Ghost Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_leggho_belt_01_desc.BP_ipg_leggho_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_leggho_belt_01_IconInv.ipg_leggho_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_leggho_belt_01_v02_Desc_C",
+    "LocalizedName": "Guardian Ghost Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_leggho_belt_01_v02_desc.BP_ipg_leggho_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_leggho_belt_01_v02_IconInv.ipg_leggho_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legice_belt_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legice_belt_01_desc.BP_ipg_legice_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legice_belt_01_IconInv.ipg_legice_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legivo_belt_01_Desc_C",
+    "LocalizedName": "Cultured Aristocrat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legivo_belt_01_desc.BP_ipg_legivo_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legivo_belt_01_IconInv.ipg_legivo_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legivo_belt_01_pnr_Desc_C",
+    "LocalizedName": "Silver Blade Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legivo_belt_01_pnr_desc.BP_ipg_legivo_belt_01_pnr_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legivo_belt_01_pnr_IconInv.ipg_legivo_belt_01_pnr_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legivo_belt_01_pnr_v02_Desc_C",
+    "LocalizedName": "Sapphire Blade Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legivo_belt_01_pnr_v02_desc.BP_ipg_legivo_belt_01_pnr_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legivo_belt_01_pnr_v02_IconInv.ipg_legivo_belt_01_pnr_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legivo_belt_01_v02_Desc_C",
+    "LocalizedName": "Aristocrat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legivo_belt_01_v02_desc.BP_ipg_legivo_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legivo_belt_01_v02_IconInv.ipg_legivo_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legivo_belt_01_v03_Desc_C",
+    "LocalizedName": "Aristocrat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legivo_belt_01_v03_desc.BP_ipg_legivo_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legivo_belt_01_v03_IconInv.ipg_legivo_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legkra_belt_01_Desc_C",
+    "LocalizedName": "Kraken Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legkra_belt_01_desc.BP_ipg_legkra_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legkra_belt_01_IconInv.ipg_legkra_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legkra_belt_01_v02_Desc_C",
+    "LocalizedName": "Venomous Kraken Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legkra_belt_01_v02_desc.BP_ipg_legkra_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legkra_belt_01_v02_IconInv.ipg_legkra_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legkra_belt_01_v03_Desc_C",
+    "LocalizedName": "Inky Kraken Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legkra_belt_01_v03_desc.BP_ipg_legkra_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legkra_belt_01_v03_IconInv.ipg_legkra_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legpar_belt_01_Desc_C",
+    "LocalizedName": "Parrot Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legpar_belt_01_desc.BP_ipg_legpar_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legpar_belt_01_IconInv.ipg_legpar_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legpar_belt_01_v02_Desc_C",
+    "LocalizedName": "Sunshine Parrot Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legpar_belt_01_v02_desc.BP_ipg_legpar_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legpar_belt_01_v02_IconInv.ipg_legpar_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legpar_belt_01_v03_Desc_C",
+    "LocalizedName": "Nightshine Parrot Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legpar_belt_01_v03_desc.BP_ipg_legpar_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legpar_belt_01_v03_IconInv.ipg_legpar_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legros_belt_01_Desc_C",
+    "LocalizedName": "Wild Rose Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legros_belt_01_desc.BP_ipg_legros_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legros_belt_01_IconInv.ipg_legros_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legros_belt_01_v02_Desc_C",
+    "LocalizedName": "Thriving Wild Rose Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legros_belt_01_v02_desc.BP_ipg_legros_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legros_belt_01_v02_IconInv.ipg_legros_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legske_belt_01_Desc_C",
+    "LocalizedName": "Bone Crusher Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legske_belt_01_desc.BP_ipg_legske_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legske_belt_01_IconInv.ipg_legske_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legske_belt_01_v02_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legske_belt_01_v02_desc.BP_ipg_legske_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legske_belt_01_v02_IconInv.ipg_legske_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legske_belt_01_v05_Desc_C",
+    "LocalizedName": "Obsidian Bone Crusher Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legske_belt_01_v05_desc.BP_ipg_legske_belt_01_v05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legske_belt_01_v05_IconInv.ipg_legske_belt_01_v05_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legund_belt_01_Desc_C",
+    "LocalizedName": "Belt of the Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legund_belt_01_desc.BP_ipg_legund_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legund_belt_01_IconInv.ipg_legund_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legund_belt_01_v02_Desc_C",
+    "LocalizedName": "Belt of the Bristling Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legund_belt_01_v02_desc.BP_ipg_legund_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legund_belt_01_v02_IconInv.ipg_legund_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_legund_belt_01_v03_Desc_C",
+    "LocalizedName": "Belt of the Silent Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_legund_belt_01_v03_desc.BP_ipg_legund_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_legund_belt_01_v03_IconInv.ipg_legund_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_mgh_belt_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_mgh_belt_01_desc.BP_ipg_mgh_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_mgh_belt_01_IconInv.ipg_mgh_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_mhs_belt_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_mhs_belt_01_desc.BP_ipg_mhs_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_mhs_belt_01_IconInv.ipg_mhs_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_Ipg_mst_belt_01_Desc_C",
+    "LocalizedName": "Morningstar Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_mst_belt_01_desc.BP_Ipg_mst_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_mst_belt_01_IconInv.ipg_mst_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_mst_belt_01_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_mst_belt_01_v02_desc.BP_ipg_mst_belt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_mst_belt_01_v02_IconInv.ipg_mst_belt_01_v02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_mst_belt_01_v03_Desc_C",
+    "LocalizedName": "Reigning Morningstar Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_mst_belt_01_v03_desc.BP_ipg_mst_belt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_mst_belt_01_v03_IconInv.ipg_mst_belt_01_v03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_mut_belt_01_Desc_C",
+    "LocalizedName": "Admiral Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_mut_belt_01_desc.BP_ipg_mut_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_mut_belt_01_IconInv.ipg_mut_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_mut_belt_01_legtav_Desc_C",
+    "LocalizedName": "Mysterious Stranger Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_mut_belt_01_legtav_desc.BP_ipg_mut_belt_01_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_mut_belt_01_legtav_IconInv.ipg_mut_belt_01_legtav_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_mut_belt_01_s02_Desc_C",
+    "LocalizedName": "Ceremonial Admiral Belt ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_mut_belt_01_s02_desc.BP_ipg_mut_belt_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_mut_belt_01_s02_IconInv.ipg_mut_belt_01_s02_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_mut_belt_01_s03_Desc_C",
+    "LocalizedName": "Stygian Admiral Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_mut_belt_01_s03_desc.BP_ipg_mut_belt_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_mut_belt_01_s03_IconInv.ipg_mut_belt_01_s03_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_nav_belt_01_Desc_C",
+    "LocalizedName": "Constant Navigator Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_nav_belt_01_desc.BP_ipg_nav_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_nav_belt_01_IconInv.ipg_nav_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_obp_belt_01_Desc_C",
+    "LocalizedName": "Oyster's Prize Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_obp_belt_01_desc.BP_ipg_obp_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_obp_belt_01_IconInv.ipg_obp_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_plg_belt_01_Desc_C",
+    "LocalizedName": "Sawbones Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_plg_belt_01_desc.BP_ipg_plg_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_plg_belt_01_IconInv.ipg_plg_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_pty_belt_01_Desc_C",
+    "LocalizedName": "Party Boat Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_pty_belt_01_desc.BP_ipg_pty_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_pty_belt_01_IconInv.ipg_pty_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_roo_belt_01_Desc_C",
+    "LocalizedName": "Proud Plume Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_roo_belt_01_desc.BP_ipg_roo_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_roo_belt_01_IconInv.ipg_roo_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_roy_belt_01_Desc_C",
+    "LocalizedName": "Regal Fortune Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_roy_belt_01_desc.BP_ipg_roy_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_roy_belt_01_IconInv.ipg_roy_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_rpr_belt_01_Desc_C",
+    "LocalizedName": "Reaper's Bones Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_rpr_belt_01_desc.BP_ipg_rpr_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_rpr_belt_01_IconInv.ipg_rpr_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_s17_belt_01_Desc_C",
+    "LocalizedName": "Belt of Faraway Shores",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_s17_belt_01_desc.BP_ipg_s17_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_s17_belt_01_IconInv.ipg_s17_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_shw_belt_01_Desc_C",
+    "LocalizedName": "Shadow Tide Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_shw_belt_01_desc.BP_ipg_shw_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_shw_belt_01_IconInv.ipg_shw_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_slc_belt_01_Desc_C",
+    "LocalizedName": "Silver Coin Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_slc_belt_01_desc.BP_ipg_slc_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_slc_belt_01_IconInv.ipg_slc_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_smg_belt_01_Desc_C",
+    "LocalizedName": "Smuggler Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_smg_belt_01_desc.BP_ipg_smg_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_smg_belt_01_IconInv.ipg_smg_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_spa_belt_01_Desc_C",
+    "LocalizedName": "Naval Commander Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_spa_belt_01_desc.BP_ipg_spa_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_spa_belt_01_IconInv.ipg_spa_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_spd_belt_01_Desc_C",
+    "LocalizedName": "Spider's Venom Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_spd_belt_01_desc.BP_ipg_spd_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_spd_belt_01_IconInv.ipg_spd_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_sth_belt_01_Desc_C",
+    "LocalizedName": "Midnight Blades Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_sth_belt_01_desc.BP_ipg_sth_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_sth_belt_01_IconInv.ipg_sth_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_tor_belt_01_Desc_C",
+    "LocalizedName": "Dynasty of the Deep Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_tor_belt_01_desc.BP_ipg_tor_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_tor_belt_01_IconInv.ipg_tor_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_wih_belt_01_Desc_C",
+    "LocalizedName": "Coral Coven Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_wih_belt_01_desc.BP_ipg_wih_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_wih_belt_01_IconInv.ipg_wih_belt_01_IconInv"
+  },
+  {
+    "Type": "Belt",
+    "Name": "BP_ipg_yul_belt_01_Desc_C",
+    "LocalizedName": "Bell Brigade Belt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Belts/bp_ipg_yul_belt_01_desc.BP_ipg_yul_belt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Belts/ipg_yul_belt_01_IconInv.ipg_yul_belt_01_IconInv"
+  }
+]

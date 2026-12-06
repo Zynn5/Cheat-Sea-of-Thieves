@@ -1,0 +1,474 @@
+[
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_arn_luc_01_a",
+    "LocalizedName": "Lucky Hand Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_arn_luc_01_a.wpn_throwing_knife_arn_luc_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_arn_luc_01_a.wpn_throwing_knife_arn_luc_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_arn_luc_01_a_IconInv.wpn_throwing_knife_arn_luc_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_bcr_01_a",
+    "LocalizedName": "Bonechiller Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_bcr_01_a.wpn_throwing_knife_bcr_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_bcr_01_a.wpn_throwing_knife_bcr_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_bcr_01_a_IconInv.wpn_throwing_knife_bcr_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_bdg_01_a",
+    "LocalizedName": "Obsidian Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_bdg_01_a.wpn_throwing_knife_bdg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_bdg_01_a.wpn_throwing_knife_bdg_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_bdg_01_a_IconInv.wpn_throwing_knife_bdg_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_bic_01_a",
+    "LocalizedName": "Tundra Wanderer Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_bic_01_a.wpn_throwing_knife_bic_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_bic_01_a.wpn_throwing_knife_bic_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_bic_01_a_IconInv.wpn_throwing_knife_bic_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_blb_01_a",
+    "LocalizedName": "Dark Warsmith Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_blb_01_a.wpn_throwing_knife_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_blb_01_a.wpn_throwing_knife_blb_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_blb_01_a_IconInv.wpn_throwing_knife_blb_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_blb_01_a_v02",
+    "LocalizedName": "Dire Dark Warsmith Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_blb_01_b.wpn_throwing_knife_blb_01_b",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_throwing_knife_blb_01_a_v02.wpn_throwing_knife_blb_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_blb_01_a_v02_IconInv.wpn_throwing_knife_blb_01_a_v02_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_blb_01_a_v03",
+    "LocalizedName": "Damned Dark Warsmith Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_blb_01_c.wpn_throwing_knife_blb_01_c",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_throwing_knife_blb_01_a_v03.wpn_throwing_knife_blb_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_blb_01_a_v03_IconInv.wpn_throwing_knife_blb_01_a_v03_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_ble_01_a",
+    "LocalizedName": "Alter Ego Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_ble_01_a.wpn_throwing_knife_ble_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_ble_01_a.wpn_throwing_knife_ble_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_ble_01_a_IconInv.wpn_throwing_knife_ble_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_blk_01_a",
+    "LocalizedName": "Forsaken Ashes Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_blk_01_a.wpn_throwing_knife_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_blk_01_a.wpn_throwing_knife_blk_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_blk_01_a_IconInv.wpn_throwing_knife_blk_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_bwy_01_a",
+    "LocalizedName": "Spirit of Blackwyche Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_bwy_01_a.wpn_throwing_knife_bwy_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_bwy_01_a.wpn_throwing_knife_bwy_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_bwy_01_a_IconInv.wpn_throwing_knife_bwy_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_cel_01_a",
+    "LocalizedName": "Lodestar Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_cel_01_a.wpn_throwing_knife_cel_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_cel_01_a.wpn_throwing_knife_cel_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_cel_01_a_IconInv.wpn_throwing_knife_cel_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_cel_01_b",
+    "LocalizedName": "Cardinal Lodestar Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_cel_01_b.wpn_throwing_knife_cel_01_b",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_throwing_knife_cel_01_a_v01.wpn_throwing_knife_cel_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_cel_01_b_IconInv.wpn_throwing_knife_cel_01_b_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_chf_01_a",
+    "LocalizedName": "[PH] Chef's Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_chf_01_a.wpn_throwing_knife_chf_01_a",
+    "MaterialPath": "/Game/Materials/Props/Gameplay/gmp_cleaver_emote_01_a.gmp_cleaver_emote_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_chf_01_a_IconInv.wpn_throwing_knife_chf_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_chf_02_a",
+    "LocalizedName": "Jagged Jaws Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_chf_02_a.wpn_throwing_knife_chf_02_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_chf_02_a.wpn_throwing_knife_chf_02_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_chf_02_a_IconInv.wpn_throwing_knife_chf_02_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_cor_01_a",
+    "LocalizedName": "Dashing Duellist Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_cor_01_a.wpn_throwing_knife_cor_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_cor_01_a.wpn_throwing_knife_cor_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_cor_01_a_IconInv.wpn_throwing_knife_cor_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_cre_01_a",
+    "LocalizedName": "Gilded Phoenix Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_cre_01_a.wpn_throwing_knife_cre_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_cre_01_a.wpn_throwing_knife_cre_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_cre_01_a_IconInv.wpn_throwing_knife_cre_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_dco_01_a",
+    "LocalizedName": "Dark Skies Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_dco_01_a.wpn_throwing_knife_dco_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_dco_01_a.wpn_throwing_knife_dco_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_dco_01_a_IconInv.wpn_throwing_knife_dco_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_ddf_01_a",
+    "LocalizedName": "Pirate Pugilist Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_ddf_01_a.wpn_throwing_knife_ddf_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_ddf_01_a.wpn_throwing_knife_ddf_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_ddf_01_a_IconInv.wpn_throwing_knife_ddf_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_elb_01_a",
+    "LocalizedName": "Royal Sovereign Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_elb_01_a.wpn_throwing_knife_elb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_elb_01_a.wpn_throwing_knife_elb_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_elb_01_a_IconInv.wpn_throwing_knife_elb_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_gkg_01_a",
+    "LocalizedName": "King's Ransom Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_gkg_01_a.wpn_throwing_knife_gkg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_gkg_01_a.wpn_throwing_knife_gkg_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_gkg_01_a_IconInv.wpn_throwing_knife_gkg_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_gkg_01_a_v01",
+    "LocalizedName": "False King's Ransom Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_gkg_01_a_v01.wpn_throwing_knife_gkg_01_a_v01",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_throwing_knife_gkg_01_a_v01.wpn_throwing_knife_gkg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_gkg_01_a_v01_IconInv.wpn_throwing_knife_gkg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_grd_01_a",
+    "LocalizedName": "Bosun Brewmaster Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_grd_01_a.wpn_throwing_knife_grd_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_grd_01_a.wpn_throwing_knife_grd_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_grd_01_a_IconInv.wpn_throwing_knife_grd_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_irt_01_a",
+    "LocalizedName": "Iron Turtle Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_irt_01_a.wpn_throwing_knife_irt_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_irt_01_a.wpn_throwing_knife_irt_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_irt_01_a_IconInv.wpn_throwing_knife_irt_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_jms_01_a",
+    "LocalizedName": "Deadlock Jailer Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_jms_01_a.wpn_throwing_knife_jms_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_jms_01_a.wpn_throwing_knife_jms_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_jms_01_a_IconInv.wpn_throwing_knife_jms_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_jst_01_a",
+    "LocalizedName": "[PH] Dark Jester Throwing Knife",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_jst_01_a.wpn_throwing_knife_jst_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_jst_01_a.wpn_throwing_knife_jst_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_jst_01_a_IconInv.wpn_throwing_knife_jst_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_klw_01_a",
+    "LocalizedName": "Killer Whale Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_klw_01_a.wpn_throwing_knife_klw_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_klw_01_a.wpn_throwing_knife_klw_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_klw_01_a_IconInv.wpn_throwing_knife_klw_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_kri_01_a",
+    "LocalizedName": "Skin Scriber Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_kri_01_a.wpn_throwing_knife_kri_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_kri_01_a.wpn_throwing_knife_kri_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_kri_01_a_IconInv.wpn_throwing_knife_kri_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_leg_01_a",
+    "LocalizedName": "Guardians of Fortune Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_leg_01_a.wpn_throwing_knife_leg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Gameplay/Contracts/con_dagger_voting_leg_01_a.con_dagger_voting_leg_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_leg_01_a_IconInv.wpn_throwing_knife_leg_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_leg_01_b",
+    "LocalizedName": "Legendary Fortune Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_leg_02_b.wpn_throwing_knife_leg_02_b",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_leg_01_b_v01.wpn_throwing_knife_leg_01_b_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_leg_01_b_IconInv.wpn_throwing_knife_leg_01_b_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_leg_01_b_v01",
+    "LocalizedName": "Legendary Fortune Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_leg_01_b.wpn_throwing_knife_leg_01_b",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_leg_01_b_v01.wpn_throwing_knife_leg_01_b_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_leg_01_b_v01_IconInv.wpn_throwing_knife_leg_01_b_v01_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_lmp_01_a",
+    "LocalizedName": "Lamplighter Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_lmp_01_a.wpn_throwing_knife_lmp_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_lmp_01_a.wpn_throwing_knife_lmp_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_lmp_01_a_IconInv.wpn_throwing_knife_lmp_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_nhn_01_a",
+    "LocalizedName": "Silver Sepulchre Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_nhn_01_a.wpn_throwing_knife_nhn_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_nhn_01_a.wpn_throwing_knife_nhn_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_nhn_01_a_IconInv.wpn_throwing_knife_nhn_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_nhn_01_a_v01",
+    "LocalizedName": "Sunlit Sepulchre Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_nhn_01_a_v01.wpn_throwing_knife_nhn_01_a_v01",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_throwing_knife_nhn_01_a_v01.wpn_throwing_knife_nhn_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_nhn_01_a_v01_IconInv.wpn_throwing_knife_nhn_01_a_v01_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_pol_01_a",
+    "LocalizedName": "Admiral Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_pol_01_a.wpn_throwing_knife_pol_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_pol_01_a.wpn_throwing_knife_pol_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_pol_01_a_IconInv.wpn_throwing_knife_pol_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_pty_01_a",
+    "LocalizedName": "Party Boat Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_pty_01_a.wpn_throwing_knife_pty_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_pty_01_a.wpn_throwing_knife_pty_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_pty_01_a_IconInv.wpn_throwing_knife_pty_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_roc_01_a",
+    "LocalizedName": "Rococo Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_bcr_01_a.wpn_throwing_knife_bcr_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_roc_01_a.wpn_throwing_knife_roc_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_roc_01_a_IconInv.wpn_throwing_knife_roc_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_roy_01_a",
+    "LocalizedName": "Regal Fortune Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_roy_01_a.wpn_throwing_knife_roy_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_roy_01_a.wpn_throwing_knife_roy_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_roy_01_a_IconInv.wpn_throwing_knife_roy_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_rpr_01_a",
+    "LocalizedName": "Servants of the Flame Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_rpr_01_a.wpn_throwing_knife_rpr_01_a",
+    "MaterialPath": "/Game/Materials/Props/Gameplay/Contracts/con_dagger_voting_rpr_01_a.con_dagger_voting_rpr_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_rpr_01_a_IconInv.wpn_throwing_knife_rpr_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_rpr_02_a",
+    "LocalizedName": "Reaper's Bones Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_rpr_02_a.wpn_throwing_knife_rpr_02_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_rpr_02_a.wpn_throwing_knife_rpr_02_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_rpr_02_a_IconInv.wpn_throwing_knife_rpr_02_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_rre_01_a",
+    "LocalizedName": "Riptide Rodeo Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_rre_01_a.wpn_throwing_knife_rre_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_rre_01_a.wpn_throwing_knife_rre_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_rre_01_a_IconInv.wpn_throwing_knife_rre_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_s15_01_a",
+    "LocalizedName": "Crystal Danger Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_s15_01_a.wpn_throwing_knife_s15_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_s15_01_a.wpn_throwing_knife_s15_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_s15_01_a_IconInv.wpn_throwing_knife_s15_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_s17_01_a",
+    "LocalizedName": "Throwing Knives of Faraway Shores",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_s17_01_a.wpn_throwing_knife_s17_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_s17_01_a.wpn_throwing_knife_s17_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_s17_01_a_IconInv.wpn_throwing_knife_s17_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_s18_01_a",
+    "LocalizedName": "Creepy Crawlers Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_s18_01_a.wpn_throwing_knife_s18_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_s18_01_a.wpn_throwing_knife_s18_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_s18_01_a_IconInv.wpn_throwing_knife_s18_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_s18_02_a",
+    "LocalizedName": "Warsmith Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_s18_02_a.wpn_throwing_knife_s18_02_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_s18_02_a.wpn_throwing_knife_s18_02_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_s18_02_a_IconInv.wpn_throwing_knife_s18_02_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_sab_01_a",
+    "LocalizedName": "Night Wulf Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_sab_01_a.wpn_throwing_knife_sab_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_sab_01_a.wpn_throwing_knife_sab_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_sab_01_a_IconInv.wpn_throwing_knife_sab_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_sab_01_a_v01",
+    "LocalizedName": "Lone Night Wulf Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_sab_01_a_v01.wpn_throwing_knife_sab_01_a_v01",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_throwing_knife_sab_01_a_v01.wpn_throwing_knife_sab_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_sab_01_a_v01_IconInv.wpn_throwing_knife_sab_01_a_v01_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_sai_01_a",
+    "LocalizedName": "Sai Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_sai_01_a.wpn_throwing_knife_sai_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_sai_01_a.wpn_throwing_knife_sai_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_sai_01_a_IconInv.wpn_throwing_knife_sai_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_skl_01_a",
+    "LocalizedName": "Obsidian Bone Crusher Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_skl_01_b.wpn_throwing_knife_skl_01_b",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_skl_01_b.wpn_throwing_knife_skl_01_b",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_skl_01_b_IconInv.wpn_throwing_knife_skl_01_b_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_skl_01_b",
+    "LocalizedName": "[PH] Bonecrusher Throwing Knife",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_skl_01_a.wpn_throwing_knife_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_skl_01_a.wpn_throwing_knife_skl_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_skl_01_a_IconInv.wpn_throwing_knife_skl_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_slc_01_a",
+    "LocalizedName": "Silver Coin Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_slc_01_a.wpn_throwing_knife_slc_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_slc_01_a.wpn_throwing_knife_slc_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_slc_01_a_IconInv.wpn_throwing_knife_slc_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_smp_01_a",
+    "LocalizedName": "Sailor Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_knife_smp_01_a.wpn_knife_smp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_knife_smp_01_a_IconInv.wpn_knife_smp_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_snd_01_a",
+    "LocalizedName": "Dreamers' Dust Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_snd_01_a.wpn_throwing_knife_snd_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_snd_hourglass_01_a.wpn_throwing_knife_snd_hourglass_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_snd_01_a_IconInv.wpn_throwing_knife_snd_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_stl_01_a",
+    "LocalizedName": "Shadow Tide Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_stl_01_a.wpn_throwing_knife_stl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_stl_01_a.wpn_throwing_knife_stl_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_stl_01_a_IconInv.wpn_throwing_knife_stl_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_tor_01_a",
+    "LocalizedName": "Dynasty of the Deep Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_tor_01_a.wpn_throwing_knife_tor_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_tor_01_a.wpn_throwing_knife_tor_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_tor_01_a_IconInv.wpn_throwing_knife_tor_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_val_01_a",
+    "LocalizedName": "Reaper's Heart Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_val_01_a.wpn_throwing_knife_val_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_val_01_a.wpn_throwing_knife_val_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_val_01_a_IconInv.wpn_throwing_knife_val_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_vmp_01_a",
+    "LocalizedName": "Crimson Crypt Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_vmp_01_a.wpn_throwing_knife_vmp_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_vmp_01_a.wpn_throwing_knife_vmp_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_vmp_01_a_IconInv.wpn_throwing_knife_vmp_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_vot_01_a",
+    "LocalizedName": "Cartographer Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_vot_01_a.wpn_throwing_knife_vot_01_a",
+    "MaterialPath": "/Game/Materials/Props/Gameplay/Contracts/con_dagger_voting_01_a.con_dagger_voting_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_vot_01_a_IconInv.wpn_throwing_knife_vot_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_wih_01_a",
+    "LocalizedName": "Coral Coven Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_wih_01_a.wpn_throwing_knife_wih_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_wih_01_a.wpn_throwing_knife_wih_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_wih_01_a_IconInv.wpn_throwing_knife_wih_01_a_IconInv"
+  },
+  {
+    "Type": "ThrowingKnives",
+    "Name": "wpn_throwing_knife_wth_01_a",
+    "LocalizedName": "Sea Dog Throwing Knives",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_throwing_knife_wth_01_a.wpn_throwing_knife_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_throwing_knife_wth_01_a.wpn_throwing_knife_wth_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/ThrowingKnives/wpn_throwing_knife_wth_01_a_IconInv.wpn_throwing_knife_wth_01_a_IconInv"
+  }
+]

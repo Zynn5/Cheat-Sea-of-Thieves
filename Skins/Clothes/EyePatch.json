@@ -1,0 +1,1170 @@
+﻿[
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_arnpvp_eyepatch_01_Desc_C",
+    "LocalizedName": "Glorious Sea Dog Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_arnpvp_eyepatch_01_desc.BP_ipg_arnpvp_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_arnpvp_eyepatch_01_IconInv.ipg_arnpvp_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_arnpvp_eyepatch_01_v01_Desc_C",
+    "LocalizedName": "Triumphant Sea Dog Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_arnpvp_eyepatch_01_v01_desc.BP_ipg_arnpvp_eyepatch_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_arnpvp_eyepatch_01_v02_IconInv.ipg_arnpvp_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_arnpvp_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Fallen Sea Dog Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_arnpvp_eyepatch_01_v03_desc.BP_ipg_arnpvp_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_arnpvp_eyepatch_01_v03_IconInv.ipg_arnpvp_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_atr_eyepatch_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_atr_eyepatch_01_desc.BP_ipg_atr_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_atr_eyepatch_01_IconInv.ipg_atr_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_bdu_eyepatch_01_Desc_C",
+    "LocalizedName": "Eyepatch of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_bdu_eyepatch_01_desc.BP_ipg_bdu_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_bdu_eyepatch_01_IconInv.ipg_bdu_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_bil_eyepatch_01_Desc_C",
+    "LocalizedName": "Seafoam Castaway Bilge Rat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_bil_eyepatch_01_desc.BP_ipg_bil_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_bil_eyepatch_01_IconInv.ipg_bil_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_bil_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Bedraggled Castaway Bilge Rat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_bil_eyepatch_01_v02_desc.BP_ipg_bil_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_bil_eyepatch_01_v02_IconInv.ipg_bil_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_bil_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_bil_eyepatch_01_v03_desc.BP_ipg_bil_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_bil_eyepatch_01_v03_IconInv.ipg_bil_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_bry_eyepatch_01_Desc_C",
+    "LocalizedName": "Captain Briggsy's Mask",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_bry_eyepatch_01_desc.BP_ipg_bry_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Masks/ipg_bry_eyepatch_01_IconInv.ipg_bry_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_bsm_eyepatch_01_Desc_C",
+    "LocalizedName": "Forge of the Bonesmith Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_bsm_eyepatch_01_desc.BP_ipg_bsm_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_bsm_eyepatch_01_IconInv.ipg_bsm_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_bwb_eyepatch_01_Desc_C",
+    "LocalizedName": "Eyepatch of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_bwb_eyepatch_01_desc.BP_ipg_bwb_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_bwb_eyepatch_01_IconInv.ipg_bwb_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_bwy_eyepatch_01_Desc_C",
+    "LocalizedName": "Spirit of Blackwyche Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_bwy_eyepatch_01_desc.BP_ipg_bwy_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_bwy_eyepatch_01_IconInv.ipg_bwy_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_cgh_eyepatch_01_Desc_C",
+    "LocalizedName": "Gold Hoarders Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_cgh_eyepatch_01_desc.BP_ipg_cgh_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_cgh_eyepatch_01_IconInv.ipg_cgh_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_cgh_eyepatch_01_ssd_Desc_C",
+    "LocalizedName": "Painted Peacock Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_cgh_eyepatch_01_ssd_desc.BP_ipg_cgh_eyepatch_01_ssd_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_cgh_eyepatch_01_ssd_IconInv.ipg_cgh_eyepatch_01_ssd_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_chi_eyepatch_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_chi_eyepatch_01_desc.BP_ipg_chi_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_chi_eyepatch_01_IconInv.ipg_chi_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_cme_eyepatch_01_Desc_C",
+    "LocalizedName": "Merchant Alliance Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_cme_eyepatch_01_desc.BP_ipg_cme_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_cme_eyepatch_01_IconInv.ipg_cme_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_cng_eyepatch_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_cng_eyepatch_01_dark_desc.BP_ipg_cng_eyepatch_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_cng_eyepatch_01_dark_IconInv.ipg_cng_eyepatch_01_dark_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_con_eyepatch_01_Desc_C",
+    "LocalizedName": "Mauve Majestic Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_con_eyepatch_01_desc.BP_ipg_con_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_con_eyepatch_01_IconInv.ipg_con_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_con_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Olive Majestic Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_con_eyepatch_01_v02_desc.BP_ipg_con_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_con_eyepatch_01_v02_IconInv.ipg_con_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_con_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Majestic Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_con_eyepatch_01_v03_desc.BP_ipg_con_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_con_eyepatch_01_v03_IconInv.ipg_con_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_coo_eyepatch_01_Desc_C",
+    "LocalizedName": "Order of Souls Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_coo_eyepatch_01_desc.BP_ipg_coo_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_coo_eyepatch_01_IconInv.ipg_coo_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_crg_eyepatch_01_Desc_C",
+    "LocalizedName": "Courage of Captaincy Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_crg_eyepatch_01_desc.BP_ipg_crg_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_crg_eyepatch_01_IconInv.ipg_crg_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_ctr_eyepatch_01_Desc_C",
+    "LocalizedName": "Gilded Phoenix Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_ctr_eyepatch_01_desc.BP_ipg_ctr_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_ctr_eyepatch_01_IconInv.ipg_ctr_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_dbl_eyepatch_01_Desc_C",
+    "LocalizedName": "Doubloon Hoarder Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_dbl_eyepatch_01_desc.BP_ipg_dbl_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_dbl_eyepatch_01_IconInv.ipg_dbl_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_dpt_eyepatch_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_dpt_eyepatch_01_desc.BP_ipg_dpt_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_dpt_eyepatch_01_IconInv.ipg_dpt_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eas_eyepatch_01_ash_Desc_C",
+    "LocalizedName": "Eyepatch of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eas_eyepatch_01_ash_desc.BP_ipg_eas_eyepatch_01_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eas_eyepatch_01_ash_IconInv.ipg_eas_eyepatch_01_ash_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eas_eyepatch_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eas_eyepatch_01_desc.BP_ipg_eas_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eas_eyepatch_01_IconInv.ipg_eas_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eas_eyepatch_02_ash_Desc_C",
+    "LocalizedName": "Glowing Eyepatch of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eas_eyepatch_02_ash_desc.BP_ipg_eas_eyepatch_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eas_eyepatch_02_ash_IconInv.ipg_eas_eyepatch_02_ash_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eas_eyepatch_03_ash_Desc_C",
+    "LocalizedName": "Burning Eyepatch of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eas_eyepatch_03_ash_desc.BP_ipg_eas_eyepatch_03_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eas_eyepatch_03_ash_IconInv.ipg_eas_eyepatch_03_ash_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eld_eyepatch_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eld_eyepatch_01_desc.BP_ipg_eld_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eld_eyepatch_01_IconInv.ipg_eld_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_exp_eyepatch_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_exp_eyepatch_01_desc.BP_ipg_exp_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_exp_eyepatch_01_IconInv.ipg_exp_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_01_Desc_C",
+    "LocalizedName": "Bilge Rat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_01_desc.BP_ipg_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_01_IconInv.ipg_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_01_meg_Desc_C",
+    "LocalizedName": "ipg_eyepatch_01_meg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_01_meg_desc.BP_ipg_eyepatch_01_meg_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_01_rstsku_03_Desc_C",
+    "LocalizedName": "Rusted Skulls Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_01_rstsku_03_desc.BP_ipg_eyepatch_01_rstsku_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_01_rstsku_03_IconInv.ipg_eyepatch_01_rstsku_03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Grimy Bilge Rat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_01_v02_desc.BP_ipg_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_01_v02_IconInv.ipg_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Scurvy Bilge Rat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_01_v03_desc.BP_ipg_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_01_v03_IconInv.ipg_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_01_weapondealer_Desc_C",
+    "LocalizedName": "Eyepatches",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_01_weapondealer_desc.BP_ipg_eyepatch_01_weapondealer_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_01_weapondealer_IconInv.ipg_eyepatch_01_weapondealer_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_02_Desc_C",
+    "LocalizedName": "Admiral Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_02_desc.BP_ipg_eyepatch_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_02_IconInv.ipg_eyepatch_02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_02_s02_Desc_C",
+    "LocalizedName": "Ceremonial Admiral Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_02_s02_desc.BP_ipg_eyepatch_02_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_02_s02_IconInv.ipg_eyepatch_02_s02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_02_s03_Desc_C",
+    "LocalizedName": "Stygian Admiral Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_02_s03_desc.BP_ipg_eyepatch_02_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_02_s03_IconInv.ipg_eyepatch_02_s03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_03_Desc_C",
+    "LocalizedName": "Eyepatches",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_03_desc.BP_ipg_eyepatch_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_03_IconInv.ipg_eyepatch_03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_03_m_gold_Desc_C",
+    "LocalizedName": "1000 Days Golden Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_03_m_gold_desc.BP_ipg_eyepatch_03_m_gold_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_03_m_gold_IconInv.ipg_eyepatch_03_m_gold_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_03_m_red_Desc_C",
+    "LocalizedName": "1000 Days Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_03_m_red_desc.BP_ipg_eyepatch_03_m_red_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_03_m_red_IconInv.ipg_eyepatch_03_m_red_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_03_one_Desc_C",
+    "LocalizedName": "Day One Patch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_03_one_desc.BP_ipg_eyepatch_03_one_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_03_one_IconInv.ipg_eyepatch_03_one_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_03_preblack_Desc_C",
+    "LocalizedName": "Black Dog Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_03_preblack_desc.BP_ipg_eyepatch_03_preblack_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_03_preblack_IconInv.ipg_eyepatch_03_preblack_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_03_tvs_Desc_C",
+    "LocalizedName": "Amethyst Mercenary Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_03_tvs_desc.BP_ipg_eyepatch_03_tvs_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_03_tvs_IconInv.ipg_eyepatch_03_tvs_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_03_v_Desc_C",
+    "LocalizedName": "Fabulous Five Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_03_v_desc.BP_ipg_eyepatch_03_v_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_03_v_IconInv.ipg_eyepatch_03_v_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_03_xli_Desc_C",
+    "LocalizedName": "Mercenary Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_03_xli_desc.BP_ipg_eyepatch_03_xli_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_03_xli_IconInv.ipg_eyepatch_03_xli_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_03_xl_Desc_C",
+    "LocalizedName": "Rare Ruby Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_03_xl_desc.BP_ipg_eyepatch_03_xl_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_03_xl_IconInv.ipg_eyepatch_03_xl_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_03_yell_Desc_C",
+    "LocalizedName": "Golden Banana Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_03_yell_desc.BP_ipg_eyepatch_03_yell_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_03_yell_IconInv.ipg_eyepatch_03_yell_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_04_Desc_C",
+    "LocalizedName": "Executive Admiral Eyepatch ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_04_desc.BP_ipg_eyepatch_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_04_IconInv.ipg_eyepatch_04_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_04_v02_Desc_C",
+    "LocalizedName": "Eyepatches",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_04_v02_desc.BP_ipg_eyepatch_04_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_04_v02_IconInv.ipg_eyepatch_04_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_04_v03_Desc_C",
+    "LocalizedName": "Blackcoat Executive Admiral Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_04_v03_desc.BP_ipg_eyepatch_04_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_04_v03_IconInv.ipg_eyepatch_04_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_05_Desc_C",
+    "LocalizedName": "Sea Dog Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_05_desc.BP_ipg_eyepatch_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_05_IconInv.ipg_eyepatch_05_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_05_s02_Desc_C",
+    "LocalizedName": "Renegade Sea Dog Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_05_s02_desc.BP_ipg_eyepatch_05_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_05_s02_IconInv.ipg_eyepatch_05_s02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_05_s03_Desc_C",
+    "LocalizedName": "Rogue Sea Dog Eyepatch ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_05_s03_desc.BP_ipg_eyepatch_05_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_05_s03_IconInv.ipg_eyepatch_05_s03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_06_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_06_desc.BP_ipg_eyepatch_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_06_IconInv.ipg_eyepatch_06_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_06_v02_Desc_C",
+    "LocalizedName": "Dirty Rotten Bilge Rat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_06_v02_desc.BP_ipg_eyepatch_06_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_06_v02_IconInv.ipg_eyepatch_06_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_06_v03_Desc_C",
+    "LocalizedName": "Foul Rotten Bilge Rat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_06_v03_desc.BP_ipg_eyepatch_06_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_06_v03_IconInv.ipg_eyepatch_06_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_08_Desc_C",
+    "LocalizedName": "Crimson Corsair Sea Dog Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_08_desc.BP_ipg_eyepatch_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_08_IconInv.ipg_eyepatch_08_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_08_v02_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Eyepatch ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_08_v02_desc.BP_ipg_eyepatch_08_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_08_v02_IconInv.ipg_eyepatch_08_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_08_v03_Desc_C",
+    "LocalizedName": "Sandy Corsair Sea Dog Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_08_v03_desc.BP_ipg_eyepatch_08_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_08_v03_IconInv.ipg_eyepatch_08_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_09_Desc_C",
+    "LocalizedName": "Hardy Ruffian Sea Dog Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_09_desc.BP_ipg_eyepatch_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_09_IconInv.ipg_eyepatch_09_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_09_v02_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Eyepatch ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_09_v02_desc.BP_ipg_eyepatch_09_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_09_v02_IconInv.ipg_eyepatch_09_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_09_v03_Desc_C",
+    "LocalizedName": "Plucky Ruffian Sea Dog Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_09_v03_desc.BP_ipg_eyepatch_09_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_09_v03_IconInv.ipg_eyepatch_09_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_10_Desc_C",
+    "LocalizedName": "Regal Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_10_desc.BP_ipg_eyepatch_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_10_IconInv.ipg_eyepatch_10_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_10_v02_Desc_C",
+    "LocalizedName": "Royal Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_10_v02_desc.BP_ipg_eyepatch_10_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_10_v02_IconInv.ipg_eyepatch_10_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_10_v03_Desc_C",
+    "LocalizedName": "Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_10_v03_desc.BP_ipg_eyepatch_10_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_10_v03_IconInv.ipg_eyepatch_10_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_11_Desc_C",
+    "LocalizedName": "Sailor Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_11_desc.BP_ipg_eyepatch_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_11_IconInv.ipg_eyepatch_11_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_12_Desc_C",
+    "LocalizedName": "Imperial Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_12_desc.BP_ipg_eyepatch_12_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_12_IconInv.ipg_eyepatch_12_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_12_emerald_Desc_C",
+    "LocalizedName": "Emerald Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_12_emerald_desc.BP_ipg_eyepatch_12_emerald_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_12_emerald_IconInv.ipg_eyepatch_12_emerald_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_12_goldhoarder_bsp_01_Desc_C",
+    "LocalizedName": "Eyepatches",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_12_goldhoarder_bsp_01_desc.BP_ipg_eyepatch_12_goldhoarder_bsp_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_12_goldhoarder_bsp_01_IconInv.ipg_eyepatch_12_goldhoarder_bsp_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_12_goldhoarder_Desc_C",
+    "LocalizedName": "Eyepatches",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_12_goldhoarder_desc.BP_ipg_eyepatch_12_goldhoarder_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_12_goldhoarder_IconInv.ipg_eyepatch_12_goldhoarder_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_12_goldhoarder_wld_01_Desc_C",
+    "LocalizedName": "Eyepatches",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_12_goldhoarder_wld_01_desc.BP_ipg_eyepatch_12_goldhoarder_wld_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_12_goldhoarder_wld_01_IconInv.ipg_eyepatch_12_goldhoarder_wld_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_12_goldhoarder_wsp_01_Desc_C",
+    "LocalizedName": "Eyepatches",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_12_goldhoarder_wsp_01_desc.BP_ipg_eyepatch_12_goldhoarder_wsp_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_12_goldhoarder_wsp_01_IconInv.ipg_eyepatch_12_goldhoarder_wsp_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_12_ruby_Desc_C",
+    "LocalizedName": "Ruby Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_12_ruby_desc.BP_ipg_eyepatch_12_ruby_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_12_ruby_IconInv.ipg_eyepatch_12_ruby_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_12_s02_Desc_C",
+    "LocalizedName": "Emerald Imperial Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_12_s02_desc.BP_ipg_eyepatch_12_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_12_s02_IconInv.ipg_eyepatch_12_s02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_12_s03_Desc_C",
+    "LocalizedName": "Stonewall Imperial Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_12_s03_desc.BP_ipg_eyepatch_12_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_eyepatch_12_s03_IconInv.ipg_eyepatch_12_s03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_12_sapphire_Desc_C",
+    "LocalizedName": "Sapphire Sovereign Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_12_sapphire_desc.BP_ipg_eyepatch_12_sapphire_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_12_sapphire_IconInv.ipg_eyepatch_12_sapphire_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_eyepatch_npc_orderofsouls_Desc_C",
+    "LocalizedName": "Eyepatches",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_eyepatch_npc_orderofsouls_desc.BP_ipg_eyepatch_npc_orderofsouls_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_eyepatch_npc_orderofsouls_IconInv.ipg_eyepatch_npc_orderofsouls_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_fear_eyepatch_01_Desc_C",
+    "LocalizedName": "Wicked Web Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_fear_eyepatch_01_desc.BP_ipg_fear_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_fear_eyepatch_01_IconInv.ipg_fear_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_flm_eyepatch_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_flm_eyepatch_01_desc.BP_ipg_flm_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_dkf_eyepatch_01_IconInv.ipg_dkf_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_fms_eyepatch_01_Desc_C",
+    "LocalizedName": "Famous Pirate Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_fms_eyepatch_01_desc.BP_ipg_fms_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_fms_eyepatch_01_IconInv.ipg_fms_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_gdl_eyepatch_01_Desc_C",
+    "LocalizedName": "Gold Leaf Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_gdl_eyepatch_01_desc.BP_ipg_gdl_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_gdl_eyepatch_01_IconInv.ipg_gdl_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_gpd_eyepatch_01_Desc_C",
+    "LocalizedName": "Warring Seas Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_gpd_eyepatch_01_desc.BP_ipg_gpd_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_gpd_eyepatch_01_IconInv.ipg_gpd_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_hal_eyepatch_01_Desc_C",
+    "LocalizedName": "Eyepatch of the Damned",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_hal_eyepatch_01_desc.BP_ipg_hal_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_hal_eyepatch_01_IconInv.ipg_hal_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_hwm_eyepatch_01_Desc_C",
+    "LocalizedName": "Hunter Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_hwm_eyepatch_01_desc.BP_ipg_hwm_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_hwm_eyepatch_01_IconInv.ipg_hwm_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_hwm_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Dawn Hunter Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_hwm_eyepatch_01_v02_desc.BP_ipg_hwm_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_hwm_eyepatch_01_v02_IconInv.ipg_hwm_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_hwm_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Twilight Hunter Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_hwm_eyepatch_01_v03_desc.BP_ipg_hwm_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_hwm_eyepatch_01_v03_IconInv.ipg_hwm_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_hwm_eyepatch_03_Desc_C",
+    "LocalizedName": "Nightfall Hunter Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_hwm_eyepatch_03_desc.BP_ipg_hwm_eyepatch_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_hwm_eyepatch_03_IconInv.ipg_hwm_eyepatch_03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_lck_eyepatch_01_Desc_C",
+    "LocalizedName": "Lucky Hand Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_lck_eyepatch_01_desc.BP_ipg_lck_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_lck_eyepatch_01_IconInv.ipg_lck_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legblk_eyepatch_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legblk_eyepatch_01_desc.BP_ipg_legblk_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legblk_eyepatch_01_IconInv.ipg_legblk_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legblk_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Scorched Forsaken Ashes Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legblk_eyepatch_01_v02_desc.BP_ipg_legblk_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legblk_eyepatch_01_v02_IconInv.ipg_legblk_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legblk_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Seared Forsaken Ashes Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legblk_eyepatch_01_v03_desc.BP_ipg_legblk_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legblk_eyepatch_01_v03_IconInv.ipg_legblk_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legcol_eyepatch_01_Desc_C",
+    "LocalizedName": "Frostbite Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legcol_eyepatch_01_desc.BP_ipg_legcol_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legcol_eyepatch_01_IconInv.ipg_legcol_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legcra_eyepatch_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legcra_eyepatch_01_desc.BP_ipg_legcra_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legcra_eyepatch_01_IconInv.ipg_legcra_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legcra_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Azure Ocean Crawler Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legcra_eyepatch_01_v02_desc.BP_ipg_legcra_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legcra_eyepatch_01_v02_IconInv.ipg_legcra_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legcra_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Deep Ocean Crawler Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legcra_eyepatch_01_v03_desc.BP_ipg_legcra_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legcra_eyepatch_01_v03_IconInv.ipg_legcra_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legfer_eyepatch_01_controller_Desc_C",
+    "LocalizedName": "Ferryman Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legfer_eyepatch_01_controller_desc.BP_ipg_legfer_eyepatch_01_controller_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legfer_eyepatch_01_controller_IconInv.ipg_legfer_eyepatch_01_controller_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legfer_eyepatch_01_Desc_C",
+    "LocalizedName": "Legendary Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legfer_eyepatch_01_desc.BP_ipg_legfer_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legfer_eyepatch_01_IconInv.ipg_legfer_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_leggho_eyepatch_01_Desc_C",
+    "LocalizedName": "Ghost Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_leggho_eyepatch_01_desc.BP_ipg_leggho_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_leggho_eyepatch_01_IconInv.ipg_leggho_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_leggho_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Guardian Ghost Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_leggho_eyepatch_01_v02_desc.BP_ipg_leggho_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_leggho_eyepatch_01_v02_IconInv.ipg_leggho_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_leggho_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "ipg_leggho_eyepatch_01_v03",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_leggho_eyepatch_01_v03_desc.BP_ipg_leggho_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_leggho_eyepatch_01_v03_IconInv.ipg_leggho_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legice_eyepatch_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legice_eyepatch_01_desc.BP_ipg_legice_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legice_eyepatch_01_IconInv.ipg_legice_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legivo_eyepatch_01_Desc_C",
+    "LocalizedName": "Cultured Aristocrat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legivo_eyepatch_01_desc.BP_ipg_legivo_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legivo_eyepatch_01_IconInv.ipg_legivo_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legivo_eyepatch_01_pnr_Desc_C",
+    "LocalizedName": "Silver Blade Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legivo_eyepatch_01_pnr_desc.BP_ipg_legivo_eyepatch_01_pnr_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legivo_eyepatch_01_pnr_IconInv.ipg_legivo_eyepatch_01_pnr_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legivo_eyepatch_01_pnr_v02_Desc_C",
+    "LocalizedName": "Sapphire Blade Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legivo_eyepatch_01_pnr_v02_desc.BP_ipg_legivo_eyepatch_01_pnr_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legivo_eyepatch_01_pnr_v02_IconInv.ipg_legivo_eyepatch_01_pnr_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legivo_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Aristocrat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legivo_eyepatch_01_v02_desc.BP_ipg_legivo_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legivo_eyepatch_01_v02_IconInv.ipg_legivo_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legivo_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Aristocrat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legivo_eyepatch_01_v03_desc.BP_ipg_legivo_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legivo_eyepatch_01_v03_IconInv.ipg_legivo_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legkra_eyepatch_01_Desc_C",
+    "LocalizedName": "Kraken Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legkra_eyepatch_01_desc.BP_ipg_legkra_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legkra_eyepatch_01_IconInv.ipg_legkra_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legkra_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Venomous Kraken Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legkra_eyepatch_01_v02_desc.BP_ipg_legkra_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legkra_eyepatch_01_v02_IconInv.ipg_legkra_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legkra_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Inky Kraken Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legkra_eyepatch_01_v03_desc.BP_ipg_legkra_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legkra_eyepatch_01_v03_IconInv.ipg_legkra_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legpar_eyepatch_01_Desc_C",
+    "LocalizedName": "Parrot Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legpar_eyepatch_01_desc.BP_ipg_legpar_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legpar_eyepatch_01_IconInv.ipg_legpar_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legpar_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Sunshine Parrot Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legpar_eyepatch_01_v02_desc.BP_ipg_legpar_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legpar_eyepatch_01_v02_IconInv.ipg_legpar_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legpar_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Nightshine Parrot Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legpar_eyepatch_01_v03_desc.BP_ipg_legpar_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legpar_eyepatch_01_v03_IconInv.ipg_legpar_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legpar_eyepatch_02_Desc_C",
+    "LocalizedName": "Parrot Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legpar_eyepatch_02_desc.BP_ipg_legpar_eyepatch_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legpar_eyepatch_02_IconInv.ipg_legpar_eyepatch_02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legpar_eyepatch_02_v02_Desc_C",
+    "LocalizedName": "Eyepatches",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legpar_eyepatch_02_v02_desc.BP_ipg_legpar_eyepatch_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legpar_eyepatch_02_v02_IconInv.ipg_legpar_eyepatch_02_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legpar_eyepatch_02_v03_Desc_C",
+    "LocalizedName": "Eyepatches",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legpar_eyepatch_02_v03_desc.BP_ipg_legpar_eyepatch_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legpar_eyepatch_02_v03_IconInv.ipg_legpar_eyepatch_02_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legros_eyepatch_01_Desc_C",
+    "LocalizedName": "Wild Rose Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legros_eyepatch_01_desc.BP_ipg_legros_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legros_eyepatch_01_IconInv.ipg_legros_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legros_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Thriving Wild Rose Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legros_eyepatch_01_v02_desc.BP_ipg_legros_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legros_eyepatch_01_v02_IconInv.ipg_legros_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legske_eyepatch_01_Desc_C",
+    "LocalizedName": "Bone Crusher Eye Patch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legske_eyepatch_01_desc.BP_ipg_legske_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legske_eyepatch_01_IconInv.ipg_legske_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legske_eyepatch_01_V02_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Eye Patch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legske_eyepatch_01_v02_desc.BP_ipg_legske_eyepatch_01_V02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legske_eyepatch_01_v02_IconInv.ipg_legske_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legske_eyepatch_01_V05_Desc_C",
+    "LocalizedName": "[PH] Recoloured bonecrusher eyepatch.",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legske_eyepatch_01_v05_desc.BP_ipg_legske_eyepatch_01_V05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_legske_eyepatch_01_v05_IconInv.ipg_legske_eyepatch_01_v05_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legtav_eyepatch_01_Desc_C",
+    "LocalizedName": "Legendary Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legtav_eyepatch_01_desc.BP_ipg_legtav_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legtav_eyepatch_01_IconInv.ipg_legtav_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legtav_eyepatch_01_legtav_Desc_C",
+    "LocalizedName": "Silvered Legendary Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legtav_eyepatch_01_legtav_desc.BP_ipg_legtav_eyepatch_01_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legtav_eyepatch_01_legtav_IconInv.ipg_legtav_eyepatch_01_legtav_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legund_eyepatch_01_Desc_C",
+    "LocalizedName": "Eyepatch of the Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legund_eyepatch_01_desc.BP_ipg_legund_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legund_eyepatch_01_IconInv.ipg_legund_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legund_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Eyepatch of the Bristling Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legund_eyepatch_01_v02_desc.BP_ipg_legund_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legund_eyepatch_01_v02_IconInv.ipg_legund_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_legund_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Eyepatch of the Silent Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_legund_eyepatch_01_v03_desc.BP_ipg_legund_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_legund_eyepatch_01_v03_IconInv.ipg_legund_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_mgh_eyepatch_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_mgh_eyepatch_01_desc.BP_ipg_mgh_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_mgh_eyepatch_01_IconInv.ipg_mgh_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_mhs_eyepatch_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_mhs_eyepatch_01_desc.BP_ipg_mhs_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_mhs_eyepatch_01_IconInv.ipg_mhs_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_Ipg_mst_eyepatch_01_Desc_C",
+    "LocalizedName": "Morningstar Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_mst_eyepatch_01_desc.BP_Ipg_mst_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_mst_eyepatch_01_IconInv.ipg_mst_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_mst_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_mst_eyepatch_01_v02_desc.BP_ipg_mst_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_mst_eyepatch_01_v02_IconInv.ipg_mst_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_mut_eyepatch_01_Desc_C",
+    "LocalizedName": "Distinguished Admiral Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_mut_eyepatch_01_desc.BP_ipg_mut_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/eyepatches/ipg_mut_eyepatch_01_IconInv.ipg_mut_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_mut_eyepatch_01_v02_Desc_C",
+    "LocalizedName": "Redcoat Grand Admiral Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_mut_eyepatch_01_v02_desc.BP_ipg_mut_eyepatch_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_mut_eyepatch_01_v02_IconInv.ipg_mut_eyepatch_01_v02_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_mut_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "Grand Admiral Eyepatch ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_mut_eyepatch_01_v03_desc.BP_ipg_mut_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_mut_eyepatch_01_v03_IconInv.ipg_mut_eyepatch_01_v03_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_obp_eyepatch_01_Desc_C",
+    "LocalizedName": "Oyster's Prize Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_obp_eyepatch_01_desc.BP_ipg_obp_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_obp_eyepatch_01_IconInv.ipg_obp_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_pty_eyepatch_01_Desc_C",
+    "LocalizedName": "Party Boat Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_pty_eyepatch_01_desc.BP_ipg_pty_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_pty_eyepatch_01_IconInv.ipg_pty_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_roy_eyepatch_01_Desc_C",
+    "LocalizedName": "Regal Fortune Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_roy_eyepatch_01_desc.BP_ipg_roy_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_roy_eyepatch_01_IconInv.ipg_roy_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_s7_eyepatch_01_Desc_C",
+    "LocalizedName": "Seashell Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_s7_eyepatch_01_desc.BP_ipg_s7_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_s7_eyepatch_01_IconInv.ipg_s7_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_sng_eyepatch_01_Desc_C",
+    "LocalizedName": "Mask of Faraway Shores",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_sng_eyepatch_01_desc.BP_ipg_sng_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_sng_eyepatch_01_IconInv.ipg_sng_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_spa_eyepatch_01_Desc_C",
+    "LocalizedName": "Naval Commander Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_spa_eyepatch_01_desc.BP_ipg_spa_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_spa_eyepatch_01_IconInv.ipg_spa_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_spd_eyepatch_01_Desc_C",
+    "LocalizedName": "Spider's Venom Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_spd_eyepatch_01_desc.BP_ipg_spd_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_spd_eyepatch_01_IconInv.ipg_spd_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_sth_eyepatch_01_Desc_C",
+    "LocalizedName": "Midnight Blades Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_sth_eyepatch_01_desc.BP_ipg_sth_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_sth_eyepatch_01_IconInv.ipg_sth_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "BP_ipg_yul_eyepatch_01_Desc_C",
+    "LocalizedName": "Bell Brigade Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/bp_ipg_yul_eyepatch_01_desc.BP_ipg_yul_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_yul_eyepatch_01_IconInv.ipg_yul_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "ipg_hwm_eyepatch_01_Desc_C",
+    "LocalizedName": "Hunter Eyepatch",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/ipg_hwm_eyepatch_01_desc.ipg_hwm_eyepatch_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Eyepatches/ipg_hwm_eyepatch_01_IconInv.ipg_hwm_eyepatch_01_IconInv"
+  },
+  {
+    "Type": "EyePatch",
+    "Name": "ipg_hwm_eyepatch_01_v03_Desc_C",
+    "LocalizedName": "DO NOT USE",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Eyepatches/ipg_hwm_eyepatch_01_v03_desc.ipg_hwm_eyepatch_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  }
+]

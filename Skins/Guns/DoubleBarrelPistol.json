@@ -1,0 +1,418 @@
+[
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_arn_01_a",
+    "LocalizedName": "Fallen Sea Dog Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_arn_01_a.wpn_dbl_barrel_pistol_arn_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_dbl_barrel_pistol_arn_01_a_v02.wpn_dbl_barrel_pistol_arn_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_arn_01_a_v02_IconInv.wpn_dbl_barrel_pistol_arn_01_a_v02_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_arn_luc_01_a",
+    "LocalizedName": "Lucky Hand Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_arn_luc_01_a.wpn_dbl_barrel_pistol_arn_luc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_arn_luc_01_a_IconInv.wpn_dbl_barrel_pistol_arn_luc_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_bcr_01_a",
+    "LocalizedName": "Bonechiller Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_bcr_01_a.wpn_dbl_barrel_pistol_bcr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_bcr_01_a_IconInv.wpn_dbl_barrel_pistol_bcr_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_bdg_01_a",
+    "LocalizedName": "Ebon Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_bdg_01_a.wpn_dbl_barrel_pistol_bdg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_bdg_01_a_IconInv.wpn_dbl_barrel_pistol_bdg_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_bic_01_a",
+    "LocalizedName": "Tundra Wanderer Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_bic_01_a.wpn_dbl_barrel_pistol_bic_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_bic_01_a_IconInv.wpn_dbl_barrel_pistol_bic_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_blb_01_a",
+    "LocalizedName": "Dark Warsmith Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_blb_01_a.wpn_dbl_barrel_pistol_blb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_blb_01_a_IconInv.wpn_dbl_barrel_pistol_blb_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_blb_01_a_v02",
+    "LocalizedName": "Dire Dark Warsmith Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_blb_01_a.wpn_dbl_barrel_pistol_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_dbl_barrel_pistol_blb_01_a_v02.wpn_dbl_barrel_pistol_blb_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_blb_01_a_v02_IconInv.wpn_dbl_barrel_pistol_blb_01_a_v02_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_blb_01_a_v03",
+    "LocalizedName": "Damned Dark Warsmith Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_blb_01_a.wpn_dbl_barrel_pistol_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_dbl_barrel_pistol_blb_01_a_v03.wpn_dbl_barrel_pistol_blb_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_blb_01_a_v03_IconInv.wpn_dbl_barrel_pistol_blb_01_a_v03_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_ble_01_a",
+    "LocalizedName": "Alter Ego Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_ble_01_a.wpn_dbl_barrel_pistol_ble_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_ble_01_a_IconInv.wpn_dbl_barrel_pistol_ble_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_blk_01_a",
+    "LocalizedName": "Forsaken Ashes Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_blk_01_a.wpn_dbl_barrel_pistol_blk_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_blk_01_a_IconInv.wpn_dbl_barrel_pistol_blk_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_blk_01_a_v01",
+    "LocalizedName": "Placeholder Name",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_blk_01_a.wpn_dbl_barrel_pistol_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_dbl_barrel_pistol_blk_01_a_v01.wpn_dbl_barrel_pistol_blk_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_blk_01_a_v01_IconInv.wpn_dbl_barrel_pistol_blk_01_a_v01_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_blk_01_a_v02",
+    "LocalizedName": "Placeholder Name",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_blk_01_a.wpn_dbl_barrel_pistol_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_dbl_barrel_pistol_blk_01_a_v02.wpn_dbl_barrel_pistol_blk_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_blk_01_a_v02_IconInv.wpn_dbl_barrel_pistol_blk_01_a_v02_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_bwy_01_a",
+    "LocalizedName": "Spirit of Blackwyche Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_bwy_01_a.wpn_dbl_barrel_pistol_bwy_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_bwy_01_a_IconInv.wpn_dbl_barrel_pistol_bwy_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_cel_01_a",
+    "LocalizedName": "Lodestar Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_cel_01_a.wpn_dbl_barrel_pistol_cel_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_cel_01_a_IconInv.wpn_dbl_barrel_pistol_cel_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_cel_01_b",
+    "LocalizedName": "Cardinal Lodestar Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_cel_01_b.wpn_dbl_barrel_pistol_cel_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_cel_01_b_IconInv.wpn_dbl_barrel_pistol_cel_01_b_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_cor_01_a",
+    "LocalizedName": "Dashing Duellist Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_cor_01_a.wpn_dbl_barrel_pistol_cor_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_cor_01_a_IconInv.wpn_dbl_barrel_pistol_cor_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_cre_01_a",
+    "LocalizedName": "Gilded Phoenix Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_cre_01_a.wpn_dbl_barrel_pistol_cre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_cre_01_a_IconInv.wpn_dbl_barrel_pistol_cre_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_dco_01_a",
+    "LocalizedName": "Dark Skies Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_dco_01_a.wpn_dbl_barrel_pistol_dco_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_dco_01_a_IconInv.wpn_dbl_barrel_pistol_dco_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_ddf_01_a",
+    "LocalizedName": "Pirate Pugilist Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_ddf_01_a.wpn_dbl_barrel_pistol_ddf_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_ddf_01_a_IconInv.wpn_dbl_barrel_pistol_ddf_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_elb_01_a",
+    "LocalizedName": "Royal Sovereign Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_elb_01_a.wpn_dbl_barrel_pistol_elb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_dbl_barrel_pistol_elb_01_a.wpn_dbl_barrel_pistol_elb_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_elb_01_a_IconInv.wpn_dbl_barrel_pistol_elb_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_grd_01_a",
+    "LocalizedName": "Bosun Brewmaster Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_grd_01_a.wpn_dbl_barrel_pistol_grd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_grd_01_a_IconInv.wpn_dbl_barrel_pistol_grd_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_hwm_02_a",
+    "LocalizedName": "Meridian Hunter Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_hwm_02_a.wpn_dbl_barrel_pistol_hwm_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_hwm_02_a_IconInv.wpn_dbl_barrel_pistol_hwm_02_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_irt_01_a",
+    "LocalizedName": "Iron Turtle Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_irt_01_a.wpn_dbl_barrel_pistol_irt_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_irt_01_a_IconInv.wpn_dbl_barrel_pistol_irt_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_jms_01_a",
+    "LocalizedName": "Deadlock Jailer Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_jms_01_a.wpn_dbl_barrel_pistol_jms_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_jms_01_a_IconInv.wpn_dbl_barrel_pistol_jms_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_jst_01_a",
+    "LocalizedName": "[PH] Dark Jester Double Barrel Flintlock",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_jst_01_a.wpn_dbl_barrel_pistol_jst_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_jst_01_a_IconInv.wpn_dbl_barrel_pistol_jst_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_kri_01_a",
+    "LocalizedName": "Skin Scriber Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_kri_01_a.wpn_dbl_barrel_pistol_kri_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_kri_01_a_IconInv.wpn_dbl_barrel_pistol_kri_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_leg_01_a",
+    "LocalizedName": "[PH] Legendary Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_leg_01_a.wpn_dbl_barrel_pistol_leg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_leg_01_a_IconInv.wpn_dbl_barrel_pistol_leg_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_leg_01_a_v01",
+    "LocalizedName": "Legendary Fortune Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_leg_01_a.wpn_dbl_barrel_pistol_leg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_dbl_barrel_pistol_leg_01_a_v01.wpn_dbl_barrel_pistol_leg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_leg_01_a_v01_IconInv.wpn_dbl_barrel_pistol_leg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_lmp_01_a",
+    "LocalizedName": "Lamplighter Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_lmp_01_a.wpn_dbl_barrel_pistol_lmp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_lmp_01_a_IconInv.wpn_dbl_barrel_pistol_lmp_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_nhn_01_a",
+    "LocalizedName": "Silver Sepulchre Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_nhn_01_a.wpn_dbl_barrel_pistol_nhn_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_nhn_01_a_IconInv.wpn_dbl_barrel_pistol_nhn_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_nhn_01_a_v01",
+    "LocalizedName": "Sunlit Sepulchre Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_nhn_01_a.wpn_dbl_barrel_pistol_nhn_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_dbl_barrel_pistol_nhn_01_a_v01.wpn_dbl_barrel_pistol_nhn_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_nhn_01_a_v01_IconInv.wpn_dbl_barrel_pistol_nhn_01_a_v01_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_pol_01_a",
+    "LocalizedName": "Admiral Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_pol_01_a.wpn_dbl_barrel_pistol_pol_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_dbl_barrel_pistol_pol_01_a.wpn_dbl_barrel_pistol_pol_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_pol_01_a_IconInv.wpn_dbl_barrel_pistol_pol_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_pty_01_a",
+    "LocalizedName": "Party Boat Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_pty_01_a.wpn_dbl_barrel_pistol_pty_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_pty_01_a_IconInv.wpn_dbl_barrel_pistol_pty_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_roc_01_a",
+    "LocalizedName": "Rococo Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_roc_01_a.wpn_dbl_barrel_pistol_roc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_roc_01_a_IconInv.wpn_dbl_barrel_pistol_roc_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_roy_01_a",
+    "LocalizedName": "Regal Fortune Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_roy_01_a.wpn_dbl_barrel_pistol_roy_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_roy_01_a_IconInv.wpn_dbl_barrel_pistol_roy_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_rpr_02_a",
+    "LocalizedName": "Reaper's Bones Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_rpr_02_a.wpn_dbl_barrel_pistol_rpr_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_rpr_02_a_IconInv.wpn_dbl_barrel_pistol_rpr_02_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_rre_01_a",
+    "LocalizedName": "Riptide Rodeo Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_rre_01_a.wpn_dbl_barrel_pistol_rre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_rre_01_a_IconInv.wpn_dbl_barrel_pistol_rre_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_sab_01_a",
+    "LocalizedName": "Night Wulf Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_sab_01_a.wpn_dbl_barrel_pistol_sab_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_sab_01_a_IconInv.wpn_dbl_barrel_pistol_sab_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_sab_01_a_v01",
+    "LocalizedName": "Lone Night Wulf Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_sab_01_a.wpn_dbl_barrel_pistol_sab_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_dbl_barrel_pistol_sab_01_a_v01.wpn_dbl_barrel_pistol_sab_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_sab_01_a_v01_IconInv.wpn_dbl_barrel_pistol_sab_01_a_v01_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_skl_01_a",
+    "LocalizedName": "[PH] Bonecrusher Double Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_skl_01_a.wpn_dbl_barrel_pistol_skl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_skl_01_a_IconInv.wpn_dbl_barrel_pistol_skl_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_skl_01_b",
+    "LocalizedName": "Obsidian Bone Crusher Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_skl_01_b.wpn_dbl_barrel_pistol_skl_01_b",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_dbl_barrel_pistol_skl_01_b.wpn_dbl_barrel_pistol_skl_01_b",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_skl_01_b_IconInv.wpn_dbl_barrel_pistol_skl_01_b_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_slc_01_a",
+    "LocalizedName": "Silver Coin Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_slc_01_a.wpn_dbl_barrel_pistol_slc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_slc_01_a_IconInv.wpn_dbl_barrel_pistol_slc_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_smp_01_a",
+    "LocalizedName": "Sailor Double Barrel Pistol",
+    "ModelPath": "",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_smp_01_a_IconInv.wpn_dbl_barrel_pistol_smp_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_snd_01_a",
+    "LocalizedName": "Dreamers' Dust Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_snd_01_a.wpn_dbl_barrel_pistol_snd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_snd_01_a_IconInv.wpn_dbl_barrel_pistol_snd_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_tor_01_a",
+    "LocalizedName": "Dynasty of the Deep Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_tor_01_a.wpn_dbl_barrel_pistol_tor_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_tor_01_a_IconInv.wpn_dbl_barrel_pistol_tor_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_val_01_a",
+    "LocalizedName": "Reaper's Heart Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_val_01_a.wpn_dbl_barrel_pistol_val_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_val_01_a_IconInv.wpn_dbl_barrel_pistol_val_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_vmp_01_a",
+    "LocalizedName": "Crimson Crypt Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_vmp_01_a.wpn_dbl_barrel_pistol_vmp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_vmp_01_a_IconInv.wpn_dbl_barrel_pistol_vmp_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_wih_01_a",
+    "LocalizedName": "Coral Coven Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_wih_01_a.wpn_dbl_barrel_pistol_wih_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_wih_01_a_IconInv.wpn_dbl_barrel_pistol_wih_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_dbl_barrel_pistol_wth_01_a",
+    "LocalizedName": "Sea Dog Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_dbl_barrel_pistol_wth_01_a.wpn_dbl_barrel_pistol_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_dbl_barrel_pistol_wth_01_a.wpn_dbl_barrel_pistol_wth_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_dbl_barrel_pistol_wth_01_a_IconInv.wpn_dbl_barrel_pistol_wth_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_double_barrel_pistol_gkg_01_a",
+    "LocalizedName": "King's Ransom Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_double_barrel_pistol_gkg_01_a.wpn_double_barrel_pistol_gkg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_double_barrel_pistol_gkg_01_a_IconInv.wpn_double_barrel_pistol_gkg_01_a_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_double_barrel_pistol_gkg_01_a_v01",
+    "LocalizedName": "False King's Ransom Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_double_barrel_pistol_gkg_01_a.wpn_double_barrel_pistol_gkg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_double_barrel_pistol_gkg_01_a_v01.wpn_double_barrel_pistol_gkg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_double_barrel_pistol_gkg_01_a_v01_IconInv.wpn_double_barrel_pistol_gkg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "DoubleBarrelPistol",
+    "Name": "wpn_double_barrel_pistol_klw_01_a",
+    "LocalizedName": "Killer Whale Double Barrel Pistol",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_double_barrel_pistol_klw_01_a.wpn_double_barrel_pistol_klw_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/FlintlockDoubleBarrel/wpn_double_barrel_pistol_klw_01_a_IconInv.wpn_double_barrel_pistol_klw_01_a_IconInv"
+  }
+]

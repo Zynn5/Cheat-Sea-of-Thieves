@@ -1,0 +1,1034 @@
+﻿[
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_atr_shirt_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_atr_shirt_01_desc.BP_ipg_atr_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_atr_shirt_01_IconInv.ipg_atr_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bdu_shirt_01_Desc_C",
+    "LocalizedName": "Shirt of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bdu_shirt_01_desc.BP_ipg_bdu_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bdu_shirt_01_IconInv.ipg_bdu_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bil_shirt_01_Desc_C",
+    "LocalizedName": "Bilge Rat Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bil_shirt_01_desc.BP_ipg_bil_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bil_shirt_01_IconInv.ipg_bil_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bil_shirt_01_v02_Desc_C",
+    "LocalizedName": "Grimy Bilge Rat Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bil_shirt_01_v02_desc.BP_ipg_bil_shirt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bil_shirt_01_v02_IconInv.ipg_bil_shirt_01_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bil_shirt_01_v03_Desc_C",
+    "LocalizedName": "Scurvy Bilge Rat Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bil_shirt_01_v03_desc.BP_ipg_bil_shirt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bil_shirt_01_v03_IconInv.ipg_bil_shirt_01_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bil_shirt_02_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bil_shirt_02_desc.BP_ipg_bil_shirt_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/shirts/ipg_bil_shirt_02_IconInv.ipg_bil_shirt_02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bil_shirt_02_v02_Desc_C",
+    "LocalizedName": "Dirty Rotten Bilge Rat Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bil_shirt_02_v02_desc.BP_ipg_bil_shirt_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bil_shirt_02_v02_IconInv.ipg_bil_shirt_02_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bil_shirt_02_v03_Desc_C",
+    "LocalizedName": "Foul Rotten Bilge Rat Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bil_shirt_02_v03_desc.BP_ipg_bil_shirt_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bil_shirt_02_v03_IconInv.ipg_bil_shirt_02_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bil_shirt_03_Desc_C",
+    "LocalizedName": "Seafoam Castaway Bilge Rat Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bil_shirt_03_desc.BP_ipg_bil_shirt_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bil_shirt_03_IconInv.ipg_bil_shirt_03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bil_shirt_03_v02_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bil_shirt_03_v02_desc.BP_ipg_bil_shirt_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bil_shirt_03_v02_IconInv.ipg_bil_shirt_03_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bil_shirt_03_v03_Desc_C",
+    "LocalizedName": "Bedraggled Castaway Bilge Rat Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bil_shirt_03_v03_desc.BP_ipg_bil_shirt_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bil_shirt_03_v03_IconInv.ipg_bil_shirt_03_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bil_shirt_04_Desc_C",
+    "LocalizedName": "Shirts",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bil_shirt_04_desc.BP_ipg_bil_shirt_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bil_shirt_04_IconInv.ipg_bil_shirt_04_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_brd_shirt_01_Desc_C",
+    "LocalizedName": "Maestro Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_brd_shirt_01_desc.BP_ipg_brd_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_brd_shirt_01_IconInv.ipg_brd_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bwb_shirt_01_Desc_C",
+    "LocalizedName": "Shirt of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bwb_shirt_01_desc.BP_ipg_bwb_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bwb_shirt_01_IconInv.ipg_bwb_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_bwy_shirt_01_Desc_C",
+    "LocalizedName": "Spirit of Blackwyche Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_bwy_shirt_01_desc.BP_ipg_bwy_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_bwy_shirt_01_IconInv.ipg_bwy_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_can_shirt_01_Desc_C",
+    "LocalizedName": "Blasted Cannoneer Shirt ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_can_shirt_01_desc.BP_ipg_can_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_can_shirt_01_IconInv.ipg_can_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_chi_shirt_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_chi_shirt_01_desc.BP_ipg_chi_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_chi_shirt_01_IconInv.ipg_chi_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_cme_shirt_01_Desc_C",
+    "LocalizedName": "Merchant Alliance Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_cme_shirt_01_desc.BP_ipg_cme_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_cme_shirt_01_IconInv.ipg_cme_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_cng_shirt_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_cng_shirt_01_dark_desc.BP_ipg_cng_shirt_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_cng_shirt_01_dark_IconInv.ipg_cng_shirt_01_dark_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_con_shirt_01_Desc_C",
+    "LocalizedName": "Regal Sovereign Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_con_shirt_01_desc.BP_ipg_con_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_con_shirt_01_IconInv.ipg_con_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_con_shirt_01_e17_Desc_C",
+    "LocalizedName": "ipg_con_shirt_01_e17",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_con_shirt_01_e17_desc.BP_ipg_con_shirt_01_e17_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_con_shirt_01_s02_Desc_C",
+    "LocalizedName": "Royal Sovereign Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_con_shirt_01_s02_desc.BP_ipg_con_shirt_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_con_shirt_01_s02_IconInv.ipg_con_shirt_01_s02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_con_shirt_01_s03_Desc_C",
+    "LocalizedName": "Sovereign Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_con_shirt_01_s03_desc.BP_ipg_con_shirt_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_con_shirt_01_s03_IconInv.ipg_con_shirt_01_s03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_con_shirt_02_Desc_C",
+    "LocalizedName": "Imperial Sovereign Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_con_shirt_02_desc.BP_ipg_con_shirt_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/shirts/ipg_con_shirt_02_IconInv.ipg_con_shirt_02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_con_shirt_02_e17_Desc_C",
+    "LocalizedName": "ipg_con_shirt_02_e17",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_con_shirt_02_e17_desc.BP_ipg_con_shirt_02_e17_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_con_shirt_02_e17_IconInv.ipg_con_shirt_02_e17_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_con_shirt_02_v02_Desc_C",
+    "LocalizedName": "Emerald Imperial Sovereign Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_con_shirt_02_v02_desc.BP_ipg_con_shirt_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_con_shirt_02_v02_IconInv.ipg_con_shirt_02_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_con_shirt_02_v03_Desc_C",
+    "LocalizedName": "Stonewall Imperial Sovereign Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_con_shirt_02_v03_desc.BP_ipg_con_shirt_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_con_shirt_02_v03_IconInv.ipg_con_shirt_02_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_coo_shirt_01_Desc_C",
+    "LocalizedName": "Order of Souls Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_coo_shirt_01_desc.BP_ipg_coo_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_coo_shirt_01_IconInv.ipg_coo_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_crg_shirt_01_Desc_C",
+    "LocalizedName": "Courage of Captaincy Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_crg_shirt_01_desc.BP_ipg_crg_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_crg_shirt_01_IconInv.ipg_crg_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_dpt_shirt_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_dpt_shirt_01_desc.BP_ipg_dpt_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_dpt_shirt_01_IconInv.ipg_dpt_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_eas_shirt_01_ash_Desc_C",
+    "LocalizedName": "Shirt of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_eas_shirt_01_ash_desc.BP_ipg_eas_shirt_01_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_eas_shirt_01_ash_IconInv.ipg_eas_shirt_01_ash_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_eas_shirt_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_eas_shirt_01_desc.BP_ipg_eas_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_eas_shirt_01_IconInv.ipg_eas_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_eas_shirt_01_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_eas_shirt_01_v02_desc.BP_ipg_eas_shirt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_eas_shirt_01_v02_IconInv.ipg_eas_shirt_01_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_eas_shirt_01_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_eas_shirt_01_v03_desc.BP_ipg_eas_shirt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_eas_shirt_01_v03_IconInv.ipg_eas_shirt_01_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_eas_shirt_02_ash_Desc_C",
+    "LocalizedName": "Layered Shirt of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_eas_shirt_02_ash_desc.BP_ipg_eas_shirt_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_eas_shirt_02_ash_IconInv.ipg_eas_shirt_02_ash_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_eas_shirt_03_ash_Desc_C",
+    "LocalizedName": "Wrap Shirt of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_eas_shirt_03_ash_desc.BP_ipg_eas_shirt_03_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_eas_shirt_03_ash_IconInv.ipg_eas_shirt_03_ash_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_eld_shirt_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_eld_shirt_01_desc.BP_ipg_eld_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_eld_shirt_01_IconInv.ipg_eld_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_exp_shirt_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_exp_shirt_01_desc.BP_ipg_exp_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_exp_shirt_01_IconInv.ipg_exp_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_fear_shirt_01_Desc_C",
+    "LocalizedName": "Wicked Web Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_fear_shirt_01_desc.BP_ipg_fear_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_fear_shirt_01_IconInv.ipg_fear_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_flm_shirt_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_flm_shirt_01_desc.BP_ipg_flm_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_dkf_shirt_01_IconInv.ipg_dkf_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_fms_shirt_01_Desc_C",
+    "LocalizedName": "Famous Pirate Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_fms_shirt_01_desc.BP_ipg_fms_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_fms_shirt_01_IconInv.ipg_fms_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_gen_shirt_01_Desc_C",
+    "LocalizedName": "Sailor Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_gen_shirt_01_desc.BP_ipg_gen_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_gen_shirt_01_IconInv.ipg_gen_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_gen_shirt_02_Desc_C",
+    "LocalizedName": "Scrapper's Vest",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_gen_shirt_02_desc.BP_ipg_gen_shirt_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_gen_shirt_02_IconInv.ipg_gen_shirt_02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_gpd_shirt_01_Desc_C",
+    "LocalizedName": "Warring Seas Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_gpd_shirt_01_desc.BP_ipg_gpd_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_gpd_shirt_01_IconInv.ipg_gpd_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_hwm_shirt_01_Desc_C",
+    "LocalizedName": "Dawn Hunter Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_hwm_shirt_01_desc.BP_ipg_hwm_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_hwm_shirt_01_IconInv.ipg_hwm_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_hwm_shirt_01_v03_Desc_C",
+    "LocalizedName": "Twilight Hunter Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_hwm_shirt_01_v03_desc.BP_ipg_hwm_shirt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_hwm_shirt_01_v03_IconInv.ipg_hwm_shirt_01_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_hwm_shirt_03_Desc_C",
+    "LocalizedName": "Nightfall Hunter Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_hwm_shirt_03_desc.BP_ipg_hwm_shirt_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_hwm_shirt_03_IconInv.ipg_hwm_shirt_03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_lck_shirt_01_Desc_C",
+    "LocalizedName": "Lucky Hand Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_lck_shirt_01_desc.BP_ipg_lck_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_lck_shirt_01_IconInv.ipg_lck_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mgh_shirt_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mgh_shirt_01_desc.BP_ipg_mgh_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_mgh_shirt_01_IconInv.ipg_mgh_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mhs_shirt_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mhs_shirt_01_desc.BP_ipg_mhs_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_mhs_shirt_01_IconInv.ipg_mhs_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mut_shirt_01_Desc_C",
+    "LocalizedName": "Executive Admiral Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mut_shirt_01_desc.BP_ipg_mut_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/shirts/ipg_mut_shirt_01_IconInv.ipg_mut_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mut_shirt_01_legtav_Desc_C",
+    "LocalizedName": "Mysterious Stranger Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mut_shirt_01_legtav_desc.BP_ipg_mut_shirt_01_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/shirts/ipg_mut_shirt_01_legtav_IconInv.ipg_mut_shirt_01_legtav_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mut_shirt_01_v02_Desc_C",
+    "LocalizedName": "Shirts",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mut_shirt_01_v02_desc.BP_ipg_mut_shirt_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_mut_shirt_01_v02_IconInv.ipg_mut_shirt_01_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mut_shirt_01_v03_Desc_C",
+    "LocalizedName": "Blackcoat Executive Admiral Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mut_shirt_01_v03_desc.BP_ipg_mut_shirt_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_mut_shirt_01_v03_IconInv.ipg_mut_shirt_01_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mut_shirt_02_Desc_C",
+    "LocalizedName": "Distinguished Admiral Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mut_shirt_02_desc.BP_ipg_mut_shirt_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_mut_shirt_02_IconInv.ipg_mut_shirt_02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mut_shirt_02_v02_Desc_C",
+    "LocalizedName": "Redcoat Grand Admiral Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mut_shirt_02_v02_desc.BP_ipg_mut_shirt_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_mut_shirt_02_v02_IconInv.ipg_mut_shirt_02_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mut_shirt_02_v03_Desc_C",
+    "LocalizedName": "Grand Admiral Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mut_shirt_02_v03_desc.BP_ipg_mut_shirt_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/shirts/ipg_mut_shirt_02_v03_IconInv.ipg_mut_shirt_02_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mut_shirt_03_Desc_C",
+    "LocalizedName": "Admiral Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mut_shirt_03_desc.BP_ipg_mut_shirt_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_mut_shirt_03_IconInv.ipg_mut_shirt_03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mut_shirt_03_s02_Desc_C",
+    "LocalizedName": "Ceremonial Admiral Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mut_shirt_03_s02_desc.BP_ipg_mut_shirt_03_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_mut_shirt_03_s02_IconInv.ipg_mut_shirt_03_s02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_mut_shirt_03_s03_Desc_C",
+    "LocalizedName": "Stygian Admiral Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_mut_shirt_03_s03_desc.BP_ipg_mut_shirt_03_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_mut_shirt_03_s03_IconInv.ipg_mut_shirt_03_s03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_nav_shirt_01_Desc_C",
+    "LocalizedName": "Constant Navigator Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_nav_shirt_01_desc.BP_ipg_nav_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_nav_shirt_01_IconInv.ipg_nav_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_pty_shirt_01_Desc_C",
+    "LocalizedName": "Party Boat Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_pty_shirt_01_desc.BP_ipg_pty_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_pty_shirt_01_IconInv.ipg_pty_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_roo_shirt_01_Desc_C",
+    "LocalizedName": "Proud Plume Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_roo_shirt_01_desc.BP_ipg_roo_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_roo_shirt_01_IconInv.ipg_roo_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_rpr_shirt_01_Desc_C",
+    "LocalizedName": "Reaper's Bones Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_rpr_shirt_01_desc.BP_ipg_rpr_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_rpr_shirt_01_IconInv.ipg_rpr_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_02_Desc_C",
+    "LocalizedName": "Loose Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_02_desc.BP_ipg_shirt_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_02_IconInv.ipg_shirt_02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_03_Desc_C",
+    "LocalizedName": "Shirts",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_03_desc.BP_ipg_shirt_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_03_IconInv.ipg_shirt_03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_03_v02_Desc_C",
+    "LocalizedName": "Red Stitched Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_03_v02_desc.BP_ipg_shirt_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_03_v02_IconInv.ipg_shirt_03_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_06_Desc_C",
+    "LocalizedName": "Hunter Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_06_desc.BP_ipg_shirt_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_06_IconInv.ipg_shirt_06_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_06_v03_Desc_C",
+    "LocalizedName": "Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_06_v03_desc.BP_ipg_shirt_06_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_06_v03_IconInv.ipg_shirt_06_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_07_Desc_C",
+    "LocalizedName": "Ruffled Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_07_desc.BP_ipg_shirt_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_07_IconInv.ipg_shirt_07_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_07_legtav_Desc_C",
+    "LocalizedName": "Shirts",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_07_legtav_desc.BP_ipg_shirt_07_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_07_legtav_IconInv.ipg_shirt_07_legtav_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_08_Desc_C",
+    "LocalizedName": "Sea Dog Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_08_desc.BP_ipg_shirt_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_08_IconInv.ipg_shirt_08_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_08_s02_Desc_C",
+    "LocalizedName": "Renegade Sea Dog Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_08_s02_desc.BP_ipg_shirt_08_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_08_s02_IconInv.ipg_shirt_08_s02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_08_s03_Desc_C",
+    "LocalizedName": "Rogue Sea Dog Shirt ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_08_s03_desc.BP_ipg_shirt_08_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_08_s03_IconInv.ipg_shirt_08_s03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_09_Desc_C",
+    "LocalizedName": "Shirts",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_09_desc.BP_ipg_shirt_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_09_IconInv.ipg_shirt_09_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_11_Desc_C",
+    "LocalizedName": "Crimson Corsair Sea Dog Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_11_desc.BP_ipg_shirt_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_11_IconInv.ipg_shirt_11_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_11_v02_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Shirt ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_11_v02_desc.BP_ipg_shirt_11_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/shirts/ipg_shirt_11_v02_IconInv.ipg_shirt_11_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_11_v03_Desc_C",
+    "LocalizedName": "Sandy Corsair Sea Dog Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_11_v03_desc.BP_ipg_shirt_11_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_11_v03_IconInv.ipg_shirt_11_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_12_Desc_C",
+    "LocalizedName": "Shirts",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_12_desc.BP_ipg_shirt_12_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_12_IconInv.ipg_shirt_12_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_13_Desc_C",
+    "LocalizedName": "Hardy Ruffian Sea Dog Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_13_desc.BP_ipg_shirt_13_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_13_IconInv.ipg_shirt_13_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_13_v02_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Shirt ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_13_v02_desc.BP_ipg_shirt_13_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_13_v02_IconInv.ipg_shirt_13_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_13_v03_Desc_C",
+    "LocalizedName": "Plucky Ruffian Sea Dog Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_13_v03_desc.BP_ipg_shirt_13_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_13_v03_IconInv.ipg_shirt_13_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_14_Desc_C",
+    "LocalizedName": "Castaway's Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_14_desc.BP_ipg_shirt_14_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_14_IconInv.ipg_shirt_14_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_15_Desc_C",
+    "LocalizedName": "Mauve Majestic Sovereign Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_15_desc.BP_ipg_shirt_15_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_15_IconInv.ipg_shirt_15_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_15_v02_Desc_C",
+    "LocalizedName": "Olive Majestic Sovereign Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_15_v02_desc.BP_ipg_shirt_15_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_15_v02_IconInv.ipg_shirt_15_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_15_v03_Desc_C",
+    "LocalizedName": "Majestic Sovereign Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_15_v03_desc.BP_ipg_shirt_15_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_15_v03_IconInv.ipg_shirt_15_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_16_Desc_C",
+    "LocalizedName": "Urchin's Vest",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_16_desc.BP_ipg_shirt_16_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_16_IconInv.ipg_shirt_16_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_16_ssd_Desc_C",
+    "LocalizedName": "Painted Peacock Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_16_ssd_desc.BP_ipg_shirt_16_ssd_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_16_ssd_IconInv.ipg_shirt_16_ssd_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_19_Desc_C",
+    "LocalizedName": "Rogue's Vest and Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_19_desc.BP_ipg_shirt_19_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_19_IconInv.ipg_shirt_19_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_19_v02_Desc_C",
+    "LocalizedName": "Fighter's Vest and Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_19_v02_desc.BP_ipg_shirt_19_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_19_v02_IconInv.ipg_shirt_19_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_19_v03_Desc_C",
+    "LocalizedName": "Diver's Vest and Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_19_v03_desc.BP_ipg_shirt_19_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_19_v03_IconInv.ipg_shirt_19_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_20_blue_Desc_C",
+    "LocalizedName": "Blue Cropped Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_20_blue_desc.BP_ipg_shirt_20_blue_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_20_blue_IconInv.ipg_shirt_20_blue_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_20_Desc_C",
+    "LocalizedName": "Dauntless Cropped Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_20_desc.BP_ipg_shirt_20_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_20_IconInv.ipg_shirt_20_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_20_green_Desc_C",
+    "LocalizedName": "Green Cropped Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_20_green_desc.BP_ipg_shirt_20_green_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_20_green_IconInv.ipg_shirt_20_green_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_20_grey_Desc_C",
+    "LocalizedName": "Grey Cropped Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_20_grey_desc.BP_ipg_shirt_20_grey_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_20_grey_IconInv.ipg_shirt_20_grey_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_20_orange_Desc_C",
+    "LocalizedName": "Orange Cropped Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_20_orange_desc.BP_ipg_shirt_20_orange_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_20_orange_IconInv.ipg_shirt_20_orange_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_20_purple_Desc_C",
+    "LocalizedName": "Purple Cropped Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_20_purple_desc.BP_ipg_shirt_20_purple_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_20_purple_IconInv.ipg_shirt_20_purple_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_20_red_Desc_C",
+    "LocalizedName": "Red Cropped Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_20_red_desc.BP_ipg_shirt_20_red_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_20_red_IconInv.ipg_shirt_20_red_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_20_yellow_Desc_C",
+    "LocalizedName": "Yellow Cropped Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_20_yellow_desc.BP_ipg_shirt_20_yellow_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_20_yellow_IconInv.ipg_shirt_20_yellow_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_21_Desc_C",
+    "LocalizedName": "Scrapper's Tube Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_21_desc.BP_ipg_shirt_21_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_21_IconInv.ipg_shirt_21_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_21_v02_Desc_C",
+    "LocalizedName": "Crimson Tube Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_21_v02_desc.BP_ipg_shirt_21_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_21_v02_IconInv.ipg_shirt_21_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_21_v03_Desc_C",
+    "LocalizedName": "Slate Tube Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_21_v03_desc.BP_ipg_shirt_21_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_21_v03_IconInv.ipg_shirt_21_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_22_Desc_C",
+    "LocalizedName": "Red Halter Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_22_desc.BP_ipg_shirt_22_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_22_IconInv.ipg_shirt_22_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_22_v02_Desc_C",
+    "LocalizedName": "Purple Halter Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_22_v02_desc.BP_ipg_shirt_22_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_22_v02_IconInv.ipg_shirt_22_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_22_v03_Desc_C",
+    "LocalizedName": "Grey Halter Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_22_v03_desc.BP_ipg_shirt_22_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_22_v03_IconInv.ipg_shirt_22_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_22_v04_Desc_C",
+    "LocalizedName": "Blue Halter Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_22_v04_desc.BP_ipg_shirt_22_v04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_22_v04_IconInv.ipg_shirt_22_v04_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_22_v05_Desc_C",
+    "LocalizedName": "[PH] Reigning Morningstar Halter Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_22_v05_desc.BP_ipg_shirt_22_v05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_22_v05_IconInv.ipg_shirt_22_v05_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_23_Desc_C",
+    "LocalizedName": "White Corset Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_23_desc.BP_ipg_shirt_23_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_23_IconInv.ipg_shirt_23_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_23_v02_Desc_C",
+    "LocalizedName": "Black Corset Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_23_v02_desc.BP_ipg_shirt_23_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_23_v02_IconInv.ipg_shirt_23_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_23_v03_Desc_C",
+    "LocalizedName": "Green Corset Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_23_v03_desc.BP_ipg_shirt_23_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_23_v03_IconInv.ipg_shirt_23_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_23_v04_Desc_C",
+    "LocalizedName": "Pink Corset Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_23_v04_desc.BP_ipg_shirt_23_v04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_23_v04_IconInv.ipg_shirt_23_v04_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_24_Desc_C",
+    "LocalizedName": "Undyed Wrap Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_24_desc.BP_ipg_shirt_24_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_24_IconInv.ipg_shirt_24_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_24_v02_Desc_C",
+    "LocalizedName": "Maroon Wrap Shirt ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_24_v02_desc.BP_ipg_shirt_24_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_24_v02_IconInv.ipg_shirt_24_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_24_v03_Desc_C",
+    "LocalizedName": "Sandy Wrap Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_24_v03_desc.BP_ipg_shirt_24_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_24_v03_IconInv.ipg_shirt_24_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_24_v04_Desc_C",
+    "LocalizedName": "Blue Wrap Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_24_v04_desc.BP_ipg_shirt_24_v04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_24_v04_IconInv.ipg_shirt_24_v04_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_25_Desc_C",
+    "LocalizedName": "Pink Stately Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_25_desc.BP_ipg_shirt_25_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_25_IconInv.ipg_shirt_25_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_25_v02_Desc_C",
+    "LocalizedName": "Green Stately Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_25_v02_desc.BP_ipg_shirt_25_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_25_v02_IconInv.ipg_shirt_25_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_25_v03_Desc_C",
+    "LocalizedName": "Purple Stately Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_25_v03_desc.BP_ipg_shirt_25_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_25_v03_IconInv.ipg_shirt_25_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_25_v04_Desc_C",
+    "LocalizedName": "Blue Stately Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_25_v04_desc.BP_ipg_shirt_25_v04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_25_v04_IconInv.ipg_shirt_25_v04_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_26_Desc_C",
+    "LocalizedName": "White Cinched Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_26_desc.BP_ipg_shirt_26_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_26_IconInv.ipg_shirt_26_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_26_v02_Desc_C",
+    "LocalizedName": "Slate Cinched Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_26_v02_desc.BP_ipg_shirt_26_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_26_v02_IconInv.ipg_shirt_26_v02_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_26_v03_Desc_C",
+    "LocalizedName": "Cream Cinched Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_26_v03_desc.BP_ipg_shirt_26_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_26_v03_IconInv.ipg_shirt_26_v03_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shirt_26_v04_Desc_C",
+    "LocalizedName": "Blue Cinched Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shirt_26_v04_desc.BP_ipg_shirt_26_v04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shirt_26_v04_IconInv.ipg_shirt_26_v04_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_shw_shirt_01_Desc_C",
+    "LocalizedName": "Shadow Tide Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_shw_shirt_01_desc.BP_ipg_shw_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_shw_shirt_01_IconInv.ipg_shw_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_slc_shirt_01_Desc_C",
+    "LocalizedName": "Silver Coin Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_slc_shirt_01_desc.BP_ipg_slc_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_slc_shirt_01_IconInv.ipg_slc_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_spa_shirt_01_Desc_C",
+    "LocalizedName": "Naval Commander Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_spa_shirt_01_desc.BP_ipg_spa_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_spa_shirt_01_IconInv.ipg_spa_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_spd_shirt_01_Desc_C",
+    "LocalizedName": "Spider's Venom Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_spd_shirt_01_desc.BP_ipg_spd_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_spd_shirt_01_IconInv.ipg_spd_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_sth_shirt_01_Desc_C",
+    "LocalizedName": "Midnight Blades Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_sth_shirt_01_desc.BP_ipg_sth_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_sth_shirt_01_IconInv.ipg_sth_shirt_01_IconInv"
+  },
+  {
+    "Type": "Shirt",
+    "Name": "BP_ipg_yul_shirt_01_Desc_C",
+    "LocalizedName": "Bell Brigade Shirt",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Shirts/bp_ipg_yul_shirt_01_desc.BP_ipg_yul_shirt_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Shirts/ipg_yul_shirt_01_IconInv.ipg_yul_shirt_01_IconInv"
+  }
+]

@@ -1,0 +1,162 @@
+﻿[
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_chi_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Scar",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_chi_01_desc.BP_scar_chi_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/Fates_of_Fortune_Golden_Chimera.Fates_of_Fortune_Golden_Chimera"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_flm_01_Desc_C",
+    "LocalizedName": "Flameheart's Revenge Scar",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_flm_01_desc.BP_scar_flm_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_S13_IconInv.scar_que_S13_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_lot_01_Desc_C",
+    "LocalizedName": "Flags of Friendship Scar",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_lot_01_desc.BP_scar_lot_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_body_pirate_set_lot_IconInv.scar_body_pirate_set_lot_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_que_ani_Desc_C",
+    "LocalizedName": "Merciless Marauder Scars",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_que_ani_desc.BP_scar_que_ani_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_ani_IconInv.scar_que_ani_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_que_cursail_Desc_C",
+    "LocalizedName": "Bone Crusher Scars",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_que_cursail_desc.BP_scar_que_cursail_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_skeleton_IconInv.scar_skeleton_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_que_forsaken_Desc_C",
+    "LocalizedName": "Forsaken Ashes Scars",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_que_forsaken_desc.BP_scar_que_forsaken_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_FS_iconInv.scar_FS_iconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_que_hzn_Desc_C",
+    "LocalizedName": "Scar of the Blue Horizon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_que_hzn_desc.BP_scar_que_hzn_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/Hzn_scar_IconInv.Hzn_scar_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_que_mer_Desc_C",
+    "LocalizedName": "Scars of the Ocean Deep",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_que_mer_desc.BP_scar_que_mer_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_mer_ma_IconInv.scar_que_mer_ma_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_que_shark_Desc_C",
+    "LocalizedName": "Shark Bitemark Scars",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_que_shark_desc.BP_scar_que_shark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_1_IconInv.scar_1_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_que_thanksg_01_Desc_C",
+    "LocalizedName": "Feast of Bounty Scar",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_que_thanksg_01_desc.BP_scar_que_thanksg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_bounty_IconInv.scar_que_bounty_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_s12_01_Desc_C",
+    "LocalizedName": "Famed Buccaneer Scar",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_s12_01_desc.BP_scar_s12_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_March_2024.scar_que_March_2024"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_s14_01_Desc_C",
+    "LocalizedName": "Shadow Tide Scar",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_s14_01_desc.BP_scar_s14_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_s14.scar_que_s14"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_s15_01_Desc_C",
+    "LocalizedName": "Call of the Seas Scar",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_s15_01_desc.BP_scar_s15_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_s15_IconInv.scar_que_s15_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_s4_01_Desc_C",
+    "LocalizedName": "Scar of the Siren's Wrath",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_s4_01_desc.BP_scar_s4_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_s4_IconInv.scar_que_s4_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_s5_01_Desc_C",
+    "LocalizedName": "Scar of Ancient Gold",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_s5_01_desc.BP_scar_s5_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_s5_IconInv.scar_que_s5_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_s6_01_Desc_C",
+    "LocalizedName": "Scar of Dark Relics",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_s6_01_desc.BP_scar_s6_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_s6_IconInv.scar_que_s6_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_s9_01_Desc_C",
+    "LocalizedName": "Scar of the Gilded Age",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_s9_01_desc.BP_scar_s9_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_s9_IconInv.scar_que_s9_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_set_cold_Desc_C",
+    "LocalizedName": "Shroudbreaker Scar",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_set_cold_desc.BP_scar_set_cold_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_set_SeasonOne_IconInv.scar_set_SeasonOne_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_sunkenkingdom_01_Desc_C",
+    "LocalizedName": "Scar of Sunken Sorrow",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_sunkenkingdom_01_desc.BP_scar_sunkenkingdom_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_coral_IconInv.scar_que_coral_IconInv"
+  },
+  {
+    "Type": "Scars",
+    "Name": "BP_scar_und_01_Desc_C",
+    "LocalizedName": "Jewels of the Deep Scar",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/liv_scars/bp_scar_und_01_desc.BP_scar_und_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Scars/scar_que_jewel_IconInv.scar_que_jewel_IconInv"
+  }
+]

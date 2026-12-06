@@ -1,0 +1,578 @@
+﻿[
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_atr_beard_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Stately Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_atr_beard_01_desc.BP_ipg_atr_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_atr_beard_01_IconInv.ipg_atr_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_bdu_beard_01_Desc_C",
+    "LocalizedName": "Beard of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_bdu_beard_01_desc.BP_ipg_bdu_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_bdu_beard_01_IconInv.ipg_bdu_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_01_Desc_C",
+    "LocalizedName": "Executive Admiral Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_01_desc.BP_ipg_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_01_IconInv.ipg_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_02_bottom_Desc_C",
+    "LocalizedName": "Well Groomed Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_02_bottom_desc.BP_ipg_beard_02_bottom_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_02_bottom_IconInv.ipg_beard_02_bottom_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_02_Desc_C",
+    "LocalizedName": "Imperial Sovereign Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_02_desc.BP_ipg_beard_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_02_IconInv.ipg_beard_02_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_02_top_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_02_top_desc.BP_ipg_beard_02_top_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_02_top_IconInv.ipg_beard_02_top_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_06_Desc_C",
+    "LocalizedName": "Grand Admiral Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_06_desc.BP_ipg_beard_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_06_IconInv.ipg_beard_06_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_07_bottom_Desc_C",
+    "LocalizedName": "Twin Tails Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_07_bottom_desc.BP_ipg_beard_07_bottom_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_07_bottom_IconInv.ipg_beard_07_bottom_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_07_Desc_C",
+    "LocalizedName": "Majestic Sovereign Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_07_desc.BP_ipg_beard_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_07_IconInv.ipg_beard_07_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_07_top_Desc_C",
+    "LocalizedName": "Silver Beaded Moustache",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_07_top_desc.BP_ipg_beard_07_top_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_07_top_IconInv.ipg_beard_07_top_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_08_bottom_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_08_bottom_desc.BP_ipg_beard_08_bottom_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_08_bottom_IconInv.ipg_beard_08_bottom_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_08_Desc_C",
+    "LocalizedName": "Sea Dog Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_08_desc.BP_ipg_beard_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_08_IconInv.ipg_beard_08_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_08_top_Desc_C",
+    "LocalizedName": "Dapper Moustache",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_08_top_desc.BP_ipg_beard_08_top_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_08_top_IconInv.ipg_beard_08_top_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_09_bottom_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_09_bottom_desc.BP_ipg_beard_09_bottom_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_09_bottom_IconInv.ipg_beard_09_bottom_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_09_Desc_C",
+    "LocalizedName": "Bilge Rat Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_09_desc.BP_ipg_beard_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_09_IconInv.ipg_beard_09_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_09_top_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_09_top_desc.BP_ipg_beard_09_top_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_09_top_IconInv.ipg_beard_09_top_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_10_bottom_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_10_bottom_desc.BP_ipg_beard_10_bottom_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_10_bottom_IconInv.ipg_beard_10_bottom_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_10_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_10_desc.BP_ipg_beard_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_10_IconInv.ipg_beard_10_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_10_top_Desc_C",
+    "LocalizedName": "Solemn Moustache",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_10_top_desc.BP_ipg_beard_10_top_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_10_top_IconInv.ipg_beard_10_top_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_11_bottom_Desc_C",
+    "LocalizedName": "Chin Tuft",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_11_bottom_desc.BP_ipg_beard_11_bottom_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_11_bottom_IconInv.ipg_beard_11_bottom_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_11_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_11_desc.BP_ipg_beard_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_11_IconInv.ipg_beard_11_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_11_top_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_11_top_desc.BP_ipg_beard_11_top_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_11_top_IconInv.ipg_beard_11_top_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_12_bottom_Desc_C",
+    "LocalizedName": "Huge Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_12_bottom_desc.BP_ipg_beard_12_bottom_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_12_bottom_IconInv.ipg_beard_12_bottom_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_12_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_12_desc.BP_ipg_beard_12_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_12_IconInv.ipg_beard_12_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_12_top_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_12_top_desc.BP_ipg_beard_12_top_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_12_top_IconInv.ipg_beard_12_top_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_13_Desc_C",
+    "LocalizedName": "Craggy Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_13_desc.BP_ipg_beard_13_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_13_IconInv.ipg_beard_13_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_14_bottom_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_14_bottom_desc.BP_ipg_beard_14_bottom_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_14_bottom_IconInv.ipg_beard_14_bottom_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_14_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_14_desc.BP_ipg_beard_14_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_14_IconInv.ipg_beard_14_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_14_top_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_14_top_desc.BP_ipg_beard_14_top_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_14_top_IconInv.ipg_beard_14_top_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_beard_brdgdn_01_Desc_C",
+    "LocalizedName": "Legacy Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_beard_brdgdn_01_desc.BP_ipg_beard_brdgdn_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_beard_brdgdn_01_IconInv.ipg_beard_brdgdn_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_cgh_beard_01_Desc_C",
+    "LocalizedName": "Gold Hoarders Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_cgh_beard_01_desc.BP_ipg_cgh_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_cgh_beard_01_IconInv.ipg_cgh_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_cme_beard_01_Desc_C",
+    "LocalizedName": "Merchant Alliance Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_cme_beard_01_desc.BP_ipg_cme_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_cme_beard_01_IconInv.ipg_cme_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_cng_beard_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_cng_beard_01_dark_desc.BP_ipg_cng_beard_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_cng_beard_01_dark_IconInv.ipg_cng_beard_01_dark_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_con_beard_01_bottom_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_con_beard_01_bottom_desc.BP_ipg_con_beard_01_bottom_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_con_beard_01_bottom_IconInv.ipg_con_beard_01_bottom_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_con_beard_01_Desc_C",
+    "LocalizedName": "Sovereign Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_con_beard_01_desc.BP_ipg_con_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_con_beard_01_IconInv.ipg_con_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_con_beard_01_top_Desc_C",
+    "LocalizedName": "Beards",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_con_beard_01_top_desc.BP_ipg_con_beard_01_top_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_con_beard_01_top_IconInv.ipg_con_beard_01_top_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_con_beard_02_Desc_C",
+    "LocalizedName": "Stash Seeker's Moustache",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_con_beard_02_desc.BP_ipg_con_beard_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_con_beard_02_IconInv.ipg_con_beard_02_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_crg_beard_01_Desc_C",
+    "LocalizedName": "Courage of Captaincy Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_crg_beard_01_desc.BP_ipg_crg_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_crg_beard_01_IconInv.ipg_crg_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_dpt_beard_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_dpt_beard_01_desc.BP_ipg_dpt_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_dpt_beard_01_IconInv.ipg_dpt_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_eld_beard_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_eld_beard_01_desc.BP_ipg_eld_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_eld_beard_01_IconInv.ipg_eld_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_exp_beard_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_exp_beard_01_desc.BP_ipg_exp_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_exp_beard_01_IconInv.ipg_exp_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_fear_beard_01_Desc_C",
+    "LocalizedName": "Wicked Web Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_fear_beard_01_desc.BP_ipg_fear_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_fear_beard_01_IconInv.ipg_fear_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_flm_beard_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_flm_beard_01_desc.BP_ipg_flm_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_dkf_beard_01_IconInv.ipg_dkf_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_fms_beard_01_Desc_C",
+    "LocalizedName": "Famous Pirate Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_fms_beard_01_desc.BP_ipg_fms_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_fms_beard_01_IconInv.ipg_fms_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_glt_beard_Desc_C",
+    "LocalizedName": "Glitterbeard's Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_glt_beard_desc.BP_ipg_glt_beard_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_glt_beard_01_IconInv.ipg_glt_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_gmr_beard_01_Desc_C",
+    "LocalizedName": "Ghastly Graymarrow Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_gmr_beard_01_desc.BP_ipg_gmr_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_gmr_beard_01_IconInv.ipg_gmr_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_gpd_beard_01_Desc_C",
+    "LocalizedName": "Warring Seas Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_gpd_beard_01_desc.BP_ipg_gpd_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_gpd_beard_01_IconInv.ipg_gpd_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_hal_beard_01_Desc_C",
+    "LocalizedName": "Beard of the Damned",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_hal_beard_01_desc.BP_ipg_hal_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_hal_beard_01_IconInv.ipg_hal_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_lck_beard_01_Desc_C",
+    "LocalizedName": "Lucky Hand Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_lck_beard_01_desc.BP_ipg_lck_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/beards/ipg_lck_beard_01_IconInv.ipg_lck_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legblk_beard_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legblk_beard_01_desc.BP_ipg_legblk_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legblk_beard_01_IconInv.ipg_legblk_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legcol_beard_01_Desc_C",
+    "LocalizedName": "Frostbite Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legcol_beard_01_desc.BP_ipg_legcol_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legcol_beard_01_IconInv.ipg_legcol_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legcra_beard_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legcra_beard_01_desc.BP_ipg_legcra_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legcra_beard_01_IconInv.ipg_legcra_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legfer_beard_01_Desc_C",
+    "LocalizedName": "Legendary Bound Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legfer_beard_01_desc.BP_ipg_legfer_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legfer_beard_01_IconInv.ipg_legfer_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legice_beard_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legice_beard_01_desc.BP_ipg_legice_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legice_beard_01_IconInv.ipg_legice_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legivo_beard_01_Desc_C",
+    "LocalizedName": "Aristocrat Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legivo_beard_01_desc.BP_ipg_legivo_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legivo_beard_01_IconInv.ipg_legivo_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legkra_beard_01_Desc_C",
+    "LocalizedName": "Kraken Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legkra_beard_01_desc.BP_ipg_legkra_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legkra_beard_01_IconInv.ipg_legkra_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legpar_beard_01_Desc_C",
+    "LocalizedName": "Parrot Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legpar_beard_01_desc.BP_ipg_legpar_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legpar_beard_01_IconInv.ipg_legpar_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legros_beard_01_Desc_C",
+    "LocalizedName": "Wild Rose Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legros_beard_01_desc.BP_ipg_legros_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legros_beard_01_IconInv.ipg_legros_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legske_beard_01_Desc_C",
+    "LocalizedName": "Bone Crusher Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legske_beard_01_desc.BP_ipg_legske_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legske_beard_01_IconInv.ipg_legske_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_legund_beard_01_Desc_C",
+    "LocalizedName": "Beard of the Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_legund_beard_01_desc.BP_ipg_legund_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_legund_beard_01_IconInv.ipg_legund_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_mgh_beard_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_mgh_beard_01_desc.BP_ipg_mgh_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_mgh_beard_01_IconInv.ipg_mgh_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_mhs_beard_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_mhs_beard_01_desc.BP_ipg_mhs_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_mhs_beard_01_IconInv.ipg_mhs_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_Ipg_mst_beard_01_Desc_C",
+    "LocalizedName": "Morningstar Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_mst_beard_01_desc.BP_Ipg_mst_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_mst_beard_01_IconInv.ipg_mst_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_mut_beard_01_Desc_C",
+    "LocalizedName": "Admiral Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_mut_beard_01_desc.BP_ipg_mut_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_mut_beard_01_IconInv.ipg_mut_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_shw_beard_01_Desc_C",
+    "LocalizedName": "Shadow Tide Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_shw_beard_01_desc.BP_ipg_shw_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_shw_beard_01_IconInv.ipg_shw_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_slc_beard_01_Desc_C",
+    "LocalizedName": "Silver Coin Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_slc_beard_01_desc.BP_ipg_slc_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_slc_beard_01_IconInv.ipg_slc_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_spa_beard_01_Desc_C",
+    "LocalizedName": "Naval Commander Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_spa_beard_01_desc.BP_ipg_spa_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_spa_beard_01_IconInv.ipg_spa_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_spd_beard_01_Desc_C",
+    "LocalizedName": "Spider's Venom Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_spd_beard_01_desc.BP_ipg_spd_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_spd_beard_01_IconInv.ipg_spd_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_sth_beard_01_Desc_C",
+    "LocalizedName": "Midnight Blades Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_sth_beard_01_desc.BP_ipg_sth_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_sth_beard_01_IconInv.ipg_sth_beard_01_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_sth_beard_02_Desc_C",
+    "LocalizedName": "Midnight Blades Mask",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_sth_beard_02_desc.BP_ipg_sth_beard_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_sth_beard_02_IconInv.ipg_sth_beard_02_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_sth_beard_02_v02_Desc_C",
+    "LocalizedName": "Riptide Rodeo Mask",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_sth_beard_02_v02_desc.BP_ipg_sth_beard_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_sth_beard_02_v02_IconInv.ipg_sth_beard_02_v02_IconInv"
+  },
+  {
+    "Type": "Beard",
+    "Name": "BP_ipg_yul_beard_01_Desc_C",
+    "LocalizedName": "Bell Brigade Beard",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Beards/bp_ipg_yul_beard_01_desc.BP_ipg_yul_beard_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Beards/ipg_yul_beard_01_IconInv.ipg_yul_beard_01_IconInv"
+  }
+]

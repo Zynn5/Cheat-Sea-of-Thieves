@@ -1,0 +1,946 @@
+﻿[
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_arnpvp_peg_01_Desc_C",
+    "LocalizedName": "Glorious Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_arnpvp_peg_01_desc.BP_ipg_arnpvp_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_arnpvp_peg_01_IconInv.ipg_arnpvp_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_arnpvp_peg_01_v01_Desc_C",
+    "LocalizedName": "Triumphant Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_arnpvp_peg_01_v01_desc.BP_ipg_arnpvp_peg_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_arnpvp_peg_01_v02_IconInv.ipg_arnpvp_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_arnpvp_peg_01_v03_Desc_C",
+    "LocalizedName": "Fallen Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_arnpvp_peg_01_v03_desc.BP_ipg_arnpvp_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_arnpvp_peg_01_v03_IconInv.ipg_arnpvp_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_atr_peg_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_atr_peg_01_desc.BP_ipg_atr_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_atr_peg_01_IconInv.ipg_atr_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bdu_peg_01_Desc_C",
+    "LocalizedName": "Pegleg of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bdu_peg_01_desc.BP_ipg_bdu_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_bdu_peg_01_IconInv.ipg_bdu_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bil_peg_01_Desc_C",
+    "LocalizedName": "Bilge Rat Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bil_peg_01_desc.BP_ipg_bil_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_bil_peg_01_IconInv.ipg_bil_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bil_peg_01_v02_Desc_C",
+    "LocalizedName": "Grimy Bilge Rat Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bil_peg_01_v02_desc.BP_ipg_bil_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_bil_peg_01_v02_IconInv.ipg_bil_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bil_peg_01_v03_Desc_C",
+    "LocalizedName": "Scurvy Bilge Rat Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bil_peg_01_v03_desc.BP_ipg_bil_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_bil_peg_01_v03_IconInv.ipg_bil_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bil_peg_02_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bil_peg_02_desc.BP_ipg_bil_peg_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_bil_peg_02_IconInv.ipg_bil_peg_02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bil_peg_02_v02_Desc_C",
+    "LocalizedName": "Dirty Rotten Bilge Rat Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bil_peg_02_v02_desc.BP_ipg_bil_peg_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_bil_peg_02_v02_IconInv.ipg_bil_peg_02_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bil_peg_02_v03_Desc_C",
+    "LocalizedName": "Foul Rotten Bilge Rat Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bil_peg_02_v03_desc.BP_ipg_bil_peg_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_bil_peg_02_v03_IconInv.ipg_bil_peg_02_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bil_peg_03_Desc_C",
+    "LocalizedName": "Seafoam Castaway Bilge Rat Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bil_peg_03_desc.BP_ipg_bil_peg_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_bil_peg_03_IconInv.ipg_bil_peg_03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bil_peg_03_v02_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bil_peg_03_v02_desc.BP_ipg_bil_peg_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_bil_peg_03_v02_IconInv.ipg_bil_peg_03_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bil_peg_03_v03_Desc_C",
+    "LocalizedName": "Bedraggled Castaway Bilge Rat Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bil_peg_03_v03_desc.BP_ipg_bil_peg_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_bil_peg_03_v03_IconInv.ipg_bil_peg_03_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bwb_peg_01_Desc_C",
+    "LocalizedName": "Pegleg of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bwb_peg_01_desc.BP_ipg_bwb_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_bwb_peg_01_IconInv.ipg_bwb_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_bwy_peg_01_Desc_C",
+    "LocalizedName": "Spirit of Blackwyche Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_bwy_peg_01_desc.BP_ipg_bwy_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_bwy_peg_01_IconInv.ipg_bwy_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_cgh_peg_01_Desc_C",
+    "LocalizedName": "Gold Hoarders Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_cgh_peg_01_desc.BP_ipg_cgh_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_cgh_peg_01_IconInv.ipg_cgh_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_chi_peg_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_chi_peg_01_desc.BP_ipg_chi_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_chi_peg_01_IconInv.ipg_chi_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_cme_peg_01_Desc_C",
+    "LocalizedName": "Merchant Alliance Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_cme_peg_01_desc.BP_ipg_cme_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_cme_peg_01_IconInv.ipg_cme_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_cmr_peg_01_Desc_C",
+    "LocalizedName": "Checkmate Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_cmr_peg_01_desc.BP_ipg_cmr_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_cmr_peg_01_IconInv.ipg_cmr_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_cng_peg_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_cng_peg_01_dark_desc.BP_ipg_cng_peg_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_cng_peg_01_dark_IconInv.ipg_cng_peg_01_dark_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_con_peg_01_Desc_C",
+    "LocalizedName": "Regal Sovereign Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_con_peg_01_desc.BP_ipg_con_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_con_peg_01_IconInv.ipg_con_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_con_peg_01_s02_Desc_C",
+    "LocalizedName": "Royal Sovereign Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_con_peg_01_s02_desc.BP_ipg_con_peg_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_con_peg_01_s02_IconInv.ipg_con_peg_01_s02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_con_peg_01_s03_Desc_C",
+    "LocalizedName": "Sovereign Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_con_peg_01_s03_desc.BP_ipg_con_peg_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_con_peg_01_s03_IconInv.ipg_con_peg_01_s03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_coo_peg_01_Desc_C",
+    "LocalizedName": "Order of Souls Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_coo_peg_01_desc.BP_ipg_coo_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_coo_peg_01_IconInv.ipg_coo_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_crg_peg_01_Desc_C",
+    "LocalizedName": "Courage of Captaincy Peg Leg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_crg_peg_01_desc.BP_ipg_crg_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_crg_peg_01_IconInv.ipg_crg_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_dpt_peg_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_dpt_peg_01_desc.BP_ipg_dpt_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_dpt_peg_01_IconInv.ipg_dpt_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_eas_peg_01_ash_Desc_C",
+    "LocalizedName": "Pegleg of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_eas_peg_01_ash_desc.BP_ipg_eas_peg_01_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_eas_peg_01_ash_IconInv.ipg_eas_peg_01_ash_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_eas_peg_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_eas_peg_01_desc.BP_ipg_eas_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_eas_peg_01_IconInv.ipg_eas_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_eas_peg_01_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_eas_peg_01_v02_desc.BP_ipg_eas_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_eas_peg_01_v02_IconInv.ipg_eas_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_eas_peg_01_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_eas_peg_01_v03_desc.BP_ipg_eas_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_eas_peg_01_v03_IconInv.ipg_eas_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_eas_peg_02_ash_Desc_C",
+    "LocalizedName": "Blazing Pegleg of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_eas_peg_02_ash_desc.BP_ipg_eas_peg_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_eas_peg_02_ash_IconInv.ipg_eas_peg_02_ash_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_eas_peg_03_ash_Desc_C",
+    "LocalizedName": "Studded Pegleg of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_eas_peg_03_ash_desc.BP_ipg_eas_peg_03_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_eas_peg_03_ash_IconInv.ipg_eas_peg_03_ash_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_eld_peg_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_eld_peg_01_desc.BP_ipg_eld_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_eld_peg_01_IconInv.ipg_eld_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_exp_peg_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_exp_peg_01_desc.BP_ipg_exp_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_exp_peg_01_IconInv.ipg_exp_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_fear_peg_01_Desc_C",
+    "LocalizedName": "Wicked Web Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_fear_peg_01_desc.BP_ipg_fear_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_fear_peg_01_IconInv.ipg_fear_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_flm_peg_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_flm_peg_01_desc.BP_ipg_flm_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_dkf_peg_01_IconInv.ipg_dkf_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_fms_peg_01_Desc_C",
+    "LocalizedName": "Famous Pirate Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_fms_peg_01_desc.BP_ipg_fms_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_fms_peg_01_IconInv.ipg_fms_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_gdl_peg_01_Desc_C",
+    "LocalizedName": "Gold Leaf Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_gdl_peg_01_desc.BP_ipg_gdl_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_gdl_peg_01_IconInv.ipg_gdl_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_gen_peg_01_Desc_C",
+    "LocalizedName": "Sailor Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_gen_peg_01_desc.BP_ipg_gen_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_gen_peg_01_IconInv.ipg_gen_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_gpd_peg_01_Desc_C",
+    "LocalizedName": "Warring Seas Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_gpd_peg_01_desc.BP_ipg_gpd_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_gpd_peg_01_IconInv.ipg_gpd_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_hwm_peg_01_Desc_C",
+    "LocalizedName": "Hunter Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_hwm_peg_01_desc.BP_ipg_hwm_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_hwm_peg_01_IconInv.ipg_hwm_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_hwm_peg_01_v02_Desc_C",
+    "LocalizedName": "Dawn Hunter Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_hwm_peg_01_v02_desc.BP_ipg_hwm_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_hwm_peg_01_v02_IconInv.ipg_hwm_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_hwm_peg_01_v03_Desc_C",
+    "LocalizedName": "Twilight Hunter Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_hwm_peg_01_v03_desc.BP_ipg_hwm_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_hwm_peg_01_v03_IconInv.ipg_hwm_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_hwm_peg_02_ssd_Desc_C",
+    "LocalizedName": "Painted Peacock Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_hwm_peg_02_ssd_desc.BP_ipg_hwm_peg_02_ssd_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_hwm_peg_02_ssd_IconInv.ipg_hwm_peg_02_ssd_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_hwm_peg_03_Desc_C",
+    "LocalizedName": "Nightfall Hunter Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_hwm_peg_03_desc.BP_ipg_hwm_peg_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_hwm_peg_03_IconInv.ipg_hwm_peg_03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_lck_peg_01_Desc_C",
+    "LocalizedName": "Lucky Hand Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_lck_peg_01_desc.BP_ipg_lck_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_lck_peg_01_IconInv.ipg_lck_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legblk_peg_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legblk_peg_01_desc.BP_ipg_legblk_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_legblk_peg_01_IconInv.ipg_legblk_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legblk_peg_01_v02_Desc_C",
+    "LocalizedName": "Scorched Forsaken Ashes Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legblk_peg_01_v02_desc.BP_ipg_legblk_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_legblk_peg_01_v02_IconInv.ipg_legblk_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legblk_peg_01_v03_Desc_C",
+    "LocalizedName": "Seared Forsaken Ashes Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legblk_peg_01_v03_desc.BP_ipg_legblk_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_legblk_peg_01_v03_IconInv.ipg_legblk_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legcol_peg_01_Desc_C",
+    "LocalizedName": "Frostbite Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legcol_peg_01_desc.BP_ipg_legcol_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_legcol_peg_01_IconInv.ipg_legcol_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legcra_peg_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legcra_peg_01_desc.BP_ipg_legcra_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legcra_peg_01_IconInv.ipg_legcra_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legcra_peg_01_v02_Desc_C",
+    "LocalizedName": "Azure Ocean Crawler Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legcra_peg_01_v02_desc.BP_ipg_legcra_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legcra_peg_01_v02_IconInv.ipg_legcra_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legcra_peg_01_v03_Desc_C",
+    "LocalizedName": "Deep Ocean Crawler Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legcra_peg_01_v03_desc.BP_ipg_legcra_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legcra_peg_01_v03_IconInv.ipg_legcra_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legfer_peg_01_Desc_C",
+    "LocalizedName": "Legendary Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legfer_peg_01_desc.BP_ipg_legfer_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legfer_peg_01_IconInv.ipg_legfer_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legfer_peg_01_legtav_Desc_C",
+    "LocalizedName": "Mysterious Stranger Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legfer_peg_01_legtav_desc.BP_ipg_legfer_peg_01_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legfer_peg_01_legtav_IconInv.ipg_legfer_peg_01_legtav_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_leggho_peg_01_Desc_C",
+    "LocalizedName": "Ghost Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_leggho_peg_01_desc.BP_ipg_leggho_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_leggho_peg_01_IconInv.ipg_leggho_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_leggho_peg_01_v02_Desc_C",
+    "LocalizedName": "Guardian Ghost Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_leggho_peg_01_v02_desc.BP_ipg_leggho_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_leggho_peg_01_v02_IconInv.ipg_leggho_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_leggho_peg_01_v03_Desc_C",
+    "LocalizedName": "ipg_leggho_peg_01_v03",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_leggho_peg_01_v03_desc.BP_ipg_leggho_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_leggho_peg_01_v03_IconInv.ipg_leggho_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legice_peg_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legice_peg_01_desc.BP_ipg_legice_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_legice_peg_01_IconInv.ipg_legice_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legpar_peg_01_Desc_C",
+    "LocalizedName": "Parrot Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legpar_peg_01_desc.BP_ipg_legpar_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legpar_peg_01_IconInv.ipg_legpar_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legpar_peg_01_v02_Desc_C",
+    "LocalizedName": "Sunshine Parrot Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legpar_peg_01_v02_desc.BP_ipg_legpar_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legpar_peg_01_v02_IconInv.ipg_legpar_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legpar_peg_01_v03_Desc_C",
+    "LocalizedName": "Nightshine Parrot Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legpar_peg_01_v03_desc.BP_ipg_legpar_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legpar_peg_01_v03_IconInv.ipg_legpar_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legske_peg_01_Desc_C",
+    "LocalizedName": "Bone Crusher Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legske_peg_01_desc.BP_ipg_legske_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_legske_peg_01_IconInv.ipg_legske_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legske_peg_01_v02_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legske_peg_01_v02_desc.BP_ipg_legske_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_legske_peg_01_v02_IconInv.ipg_legske_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legske_peg_01_v05_Desc_C",
+    "LocalizedName": "[PH] Recoloured bonecrusher pegleg.",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legske_peg_01_v05_desc.BP_ipg_legske_peg_01_v05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_legske_peg_01_v05_IconInv.ipg_legske_peg_01_v05_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legund_peg_01_Desc_C",
+    "LocalizedName": "Pegleg of the Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legund_peg_01_desc.BP_ipg_legund_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legund_peg_01_IconInv.ipg_legund_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legund_peg_01_v02_Desc_C",
+    "LocalizedName": "Pegleg of the Bristling Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legund_peg_01_v02_desc.BP_ipg_legund_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legund_peg_01_v02_IconInv.ipg_legund_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_legund_peg_01_v03_Desc_C",
+    "LocalizedName": "Pegleg of the Silent Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_legund_peg_01_v03_desc.BP_ipg_legund_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_legund_peg_01_v03_IconInv.ipg_legund_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_mgh_peg_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_mgh_peg_01_desc.BP_ipg_mgh_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_mgh_peg_01_IconInv.ipg_mgh_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_mhs_peg_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_mhs_peg_01_desc.BP_ipg_mhs_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_mhs_peg_01_IconInv.ipg_mhs_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_mst_peg_01_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_mst_peg_01_v02_desc.BP_ipg_mst_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_mst_peg_01_v02_IconInv.ipg_mst_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_mut_peg_01_Desc_C",
+    "LocalizedName": "Distinguished Admiral Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_mut_peg_01_desc.BP_ipg_mut_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_mut_peg_01_IconInv.ipg_mut_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_mut_peg_01_v02_Desc_C",
+    "LocalizedName": "Redcoat Grand Admiral Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_mut_peg_01_v02_desc.BP_ipg_mut_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_mut_peg_01_v02_IconInv.ipg_mut_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_mut_peg_01_v03_Desc_C",
+    "LocalizedName": "Grand Admiral Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_mut_peg_01_v03_desc.BP_ipg_mut_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_mut_peg_01_v03_IconInv.ipg_mut_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_01_Desc_C",
+    "LocalizedName": "Crimson Corsair Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_01_desc.BP_ipg_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_01_IconInv.ipg_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_01_v02_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_01_v02_desc.BP_ipg_peg_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_01_v02_IconInv.ipg_peg_01_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_01_v03_Desc_C",
+    "LocalizedName": "Sandy Corsair Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_01_v03_desc.BP_ipg_peg_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_01_v03_IconInv.ipg_peg_01_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_02_Desc_C",
+    "LocalizedName": "Mauve Majestic Sovereign Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_02_desc.BP_ipg_peg_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_02_IconInv.ipg_peg_02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_02_tvs_Desc_C",
+    "LocalizedName": "Amethyst Mercenary Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_02_tvs_desc.BP_ipg_peg_02_tvs_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_peg_02_tvs_IconInv.ipg_peg_02_tvs_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_02_v02_Desc_C",
+    "LocalizedName": "Olive Majestic Sovereign Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_02_v02_desc.BP_ipg_peg_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_02_v02_IconInv.ipg_peg_02_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_02_v03_Desc_C",
+    "LocalizedName": "Majestic Sovereign Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_02_v03_desc.BP_ipg_peg_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_02_v03_IconInv.ipg_peg_02_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_03_Desc_C",
+    "LocalizedName": "Hardy Ruffian Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_03_desc.BP_ipg_peg_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_03_IconInv.ipg_peg_03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_03_rstsku_01_Desc_C",
+    "LocalizedName": "Rusted Skulls Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_03_rstsku_01_desc.BP_ipg_peg_03_rstsku_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_peg_03_rstsku_01_IconInv.ipg_peg_03_rstsku_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_03_v02_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_03_v02_desc.BP_ipg_peg_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_03_v02_IconInv.ipg_peg_03_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_03_v03_Desc_C",
+    "LocalizedName": "Plucky Ruffian Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_03_v03_desc.BP_ipg_peg_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_03_v03_IconInv.ipg_peg_03_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_04_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Pegleg 04",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_04_desc.BP_ipg_peg_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_04_IconInv.ipg_peg_04_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_05_Desc_C",
+    "LocalizedName": "Admiral Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_05_desc.BP_ipg_peg_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_05_IconInv.ipg_peg_05_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_05_s02_Desc_C",
+    "LocalizedName": "Ceremonial Admiral Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_05_s02_desc.BP_ipg_peg_05_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_05_s02_IconInv.ipg_peg_05_s02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_05_s03_Desc_C",
+    "LocalizedName": "Stygian Admiral Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_05_s03_desc.BP_ipg_peg_05_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_05_s03_IconInv.ipg_peg_05_s03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_06_Desc_C",
+    "LocalizedName": "Kraken Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_06_desc.BP_ipg_peg_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_06_IconInv.ipg_peg_06_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_06_v02_Desc_C",
+    "LocalizedName": "Venomous Kraken Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_06_v02_desc.BP_ipg_peg_06_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_06_v02_IconInv.ipg_peg_06_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_06_v03_Desc_C",
+    "LocalizedName": "Inky Kraken Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_06_v03_desc.BP_ipg_peg_06_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_06_v03_IconInv.ipg_peg_06_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_07_Desc_C",
+    "LocalizedName": "Cartographer Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_07_desc.BP_ipg_peg_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_07_IconInv.ipg_peg_07_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_08_Desc_C",
+    "LocalizedName": "Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_08_desc.BP_ipg_peg_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_08_IconInv.ipg_peg_08_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_08_s02_Desc_C",
+    "LocalizedName": "Renegade Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_08_s02_desc.BP_ipg_peg_08_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_08_s02_IconInv.ipg_peg_08_s02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_08_s03_Desc_C",
+    "LocalizedName": "Rogue Sea Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_08_s03_desc.BP_ipg_peg_08_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_08_s03_IconInv.ipg_peg_08_s03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_09_Desc_C",
+    "LocalizedName": "Executive Admiral Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_09_desc.BP_ipg_peg_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_09_IconInv.ipg_peg_09_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_09_v02_Desc_C",
+    "LocalizedName": "Pegs",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_09_v02_desc.BP_ipg_peg_09_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_09_v02_IconInv.ipg_peg_09_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_09_v03_Desc_C",
+    "LocalizedName": "Blackcoat Executive Admiral Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_09_v03_desc.BP_ipg_peg_09_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_09_v03_IconInv.ipg_peg_09_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_10_Desc_C",
+    "LocalizedName": "Imperial Sovereign Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_10_desc.BP_ipg_peg_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_10_IconInv.ipg_peg_10_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_10_v02_Desc_C",
+    "LocalizedName": "Emerald Imperial Sovereign Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_10_v02_desc.BP_ipg_peg_10_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_10_v02_IconInv.ipg_peg_10_v02_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_peg_10_v03_Desc_C",
+    "LocalizedName": "Stonewall Imperial Sovereign Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_peg_10_v03_desc.BP_ipg_peg_10_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_peg_10_v03_IconInv.ipg_peg_10_v03_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_piratelord_peg_01_Desc_C",
+    "LocalizedName": "Pirate Lord Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_piratelord_peg_01_desc.BP_ipg_piratelord_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_piratelord_peg_01_IconInv.ipg_piratelord_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_preblack_peg_01_Desc_C",
+    "LocalizedName": "Black Dog Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_preblack_peg_01_desc.BP_ipg_preblack_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_preblack_peg_01_IconInv.ipg_preblack_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_preblack_peg_01_xli_Desc_C",
+    "LocalizedName": "Mercenary Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_preblack_peg_01_xli_desc.BP_ipg_preblack_peg_01_xli_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/pegs/ipg_preblack_peg_01_xli_IconInv.ipg_preblack_peg_01_xli_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_preblack_peg_01_yell_Desc_C",
+    "LocalizedName": "Golden Banana Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_preblack_peg_01_yell_desc.BP_ipg_preblack_peg_01_yell_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_preblack_peg_01_yell_IconInv.ipg_preblack_peg_01_yell_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_pty_peg_01_Desc_C",
+    "LocalizedName": "Party Boat Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_pty_peg_01_desc.BP_ipg_pty_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_pty_peg_01_IconInv.ipg_pty_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_roo_peg_01_Desc_C",
+    "LocalizedName": "Proud Plume Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_roo_peg_01_desc.BP_ipg_roo_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_roo_peg_01_IconInv.ipg_roo_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_roy_peg_01_Desc_C",
+    "LocalizedName": "Regal Fortune Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_roy_peg_01_desc.BP_ipg_roy_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_roy_peg_01_IconInv.ipg_roy_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_rpr_peg_01_Desc_C",
+    "LocalizedName": "Reaper Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_rpr_peg_01_desc.BP_ipg_rpr_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_rpr_peg_01_IconInv.ipg_rpr_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_s9_peg_01_Desc_C",
+    "LocalizedName": "Chef's Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_s9_peg_01_desc.BP_ipg_s9_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_s9_peg_01_IconInv.ipg_s9_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_shw_peg_01_Desc_C",
+    "LocalizedName": "Shadow Tide Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_shw_peg_01_desc.BP_ipg_shw_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_shw_peg_01_IconInv.ipg_shw_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_slc_peg_01_Desc_C",
+    "LocalizedName": "Silver Coin Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_slc_peg_01_desc.BP_ipg_slc_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_slc_peg_01_IconInv.ipg_slc_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_spa_peg_01_Desc_C",
+    "LocalizedName": "Naval Commander Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_spa_peg_01_desc.BP_ipg_spa_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_spa_peg_01_IconInv.ipg_spa_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_spd_peg_01_Desc_C",
+    "LocalizedName": "Spider's Venom Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_spd_peg_01_desc.BP_ipg_spd_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_spd_peg_01_IconInv.ipg_spd_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_sth_peg_01_Desc_C",
+    "LocalizedName": "Midnight Blades Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_sth_peg_01_desc.BP_ipg_sth_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_sth_peg_01_IconInv.ipg_sth_peg_01_IconInv"
+  },
+  {
+    "Type": "Peg",
+    "Name": "BP_ipg_yul_peg_01_Desc_C",
+    "LocalizedName": "Bell Brigade Pegleg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Pegs/bp_ipg_yul_peg_01_desc.BP_ipg_yul_peg_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Pegs/ipg_yul_peg_01_IconInv.ipg_yul_peg_01_IconInv"
+  }
+]

@@ -1,0 +1,242 @@
+﻿[
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_ath_01_r_Desc_C",
+    "LocalizedName": "Athena's Fortune Rings of Distinction I",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_ath_01_r_desc.BP_ipg_gloves_rings_ath_01_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_ath_01_r_IconInv.ipg_gloves_rings_ath_01_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_ath_02_r_Desc_C",
+    "LocalizedName": "Athena's Fortune Rings of Distinction II",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_ath_02_r_desc.BP_ipg_gloves_rings_ath_02_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_ath_02_r_IconInv.ipg_gloves_rings_ath_02_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_ath_03_r_Desc_C",
+    "LocalizedName": "Athena's Fortune Rings of Distinction III",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_ath_03_r_desc.BP_ipg_gloves_rings_ath_03_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_ath_03_r_IconInv.ipg_gloves_rings_ath_03_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_ath_04_r_Desc_C",
+    "LocalizedName": "Athena's Fortune Rings of Distinction IV",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_ath_04_r_desc.BP_ipg_gloves_rings_ath_04_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_ath_04_r_IconInv.ipg_gloves_rings_ath_04_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_ath_05_r_Desc_C",
+    "LocalizedName": "Athena's Fortune Rings of Distinction V",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_ath_05_r_desc.BP_ipg_gloves_rings_ath_05_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_ath_05_r_IconInv.ipg_gloves_rings_ath_05_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_cgh_01_r_Desc_C",
+    "LocalizedName": "Gold Hoarders Rings of Distinction I",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_cgh_01_r_desc.BP_ipg_gloves_rings_cgh_01_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_cgh_01_r_IconInv.ipg_gloves_rings_cgh_01_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_cgh_02_r_Desc_C",
+    "LocalizedName": "Gold Hoarders Rings of Distinction II",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_cgh_02_r_desc.BP_ipg_gloves_rings_cgh_02_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_cgh_02_r_IconInv.ipg_gloves_rings_cgh_02_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_cgh_03_r_Desc_C",
+    "LocalizedName": "Gold Hoarders Rings of Distinction III",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_cgh_03_r_desc.BP_ipg_gloves_rings_cgh_03_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_cgh_03_r_IconInv.ipg_gloves_rings_cgh_03_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_cgh_04_r_Desc_C",
+    "LocalizedName": "Gold Hoarders Rings of Distinction IV",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_cgh_04_r_desc.BP_ipg_gloves_rings_cgh_04_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_cgh_04_r_IconInv.ipg_gloves_rings_cgh_04_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_cgh_05_r_Desc_C",
+    "LocalizedName": "Gold Hoarders Rings of Distinction V",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_cgh_05_r_desc.BP_ipg_gloves_rings_cgh_05_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_cgh_05_r_IconInv.ipg_gloves_rings_cgh_05_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_cme_01_r_Desc_C",
+    "LocalizedName": "Merchant Alliance Rings of Distinction I",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_cme_01_r_desc.BP_ipg_gloves_rings_cme_01_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_cme_01_r_IconInv.ipg_gloves_rings_cme_01_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_cme_02_r_Desc_C",
+    "LocalizedName": "Merchant Alliance Rings of Distinction II",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_cme_02_r_desc.BP_ipg_gloves_rings_cme_02_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_cme_02_r_IconInv.ipg_gloves_rings_cme_02_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_cme_03_r_Desc_C",
+    "LocalizedName": "Merchant Alliance Rings of Distinction III",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_cme_03_r_desc.BP_ipg_gloves_rings_cme_03_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_cme_03_r_IconInv.ipg_gloves_rings_cme_03_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_cme_04_r_Desc_C",
+    "LocalizedName": "Merchant Alliance Rings of Distinction IV",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_cme_04_r_desc.BP_ipg_gloves_rings_cme_04_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_cme_04_r_IconInv.ipg_gloves_rings_cme_04_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_cme_05_r_Desc_C",
+    "LocalizedName": "Merchant Alliance Rings of Distinction V",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_cme_05_r_desc.BP_ipg_gloves_rings_cme_05_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_cme_05_r_IconInv.ipg_gloves_rings_cme_05_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_hnt_01_r_Desc_C",
+    "LocalizedName": "Hunter's Call Rings of Distinction I",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_hnt_01_r_desc.BP_ipg_gloves_rings_hnt_01_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_hnt_01_r_IconInv.ipg_gloves_rings_hnt_01_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_hnt_02_r_Desc_C",
+    "LocalizedName": "Hunter's Call Rings of Distinction II",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_hnt_02_r_desc.BP_ipg_gloves_rings_hnt_02_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_hnt_02_r_IconInv.ipg_gloves_rings_hnt_02_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_hnt_03_r_Desc_C",
+    "LocalizedName": "Hunter's Call Rings of Distinction III",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_hnt_03_r_desc.BP_ipg_gloves_rings_hnt_03_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_hnt_03_r_IconInv.ipg_gloves_rings_hnt_03_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_hnt_04_r_Desc_C",
+    "LocalizedName": "Hunter's Call Rings of Distinction IV",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_hnt_04_r_desc.BP_ipg_gloves_rings_hnt_04_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_hnt_04_r_IconInv.ipg_gloves_rings_hnt_04_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_hnt_05_r_Desc_C",
+    "LocalizedName": "Hunter's Call Rings of Distinction V",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_hnt_05_r_desc.BP_ipg_gloves_rings_hnt_05_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_hnt_05_r_IconInv.ipg_gloves_rings_hnt_05_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_oos_01_r_Desc_C",
+    "LocalizedName": "Order of Souls Rings of Distinction I",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_oos_01_r_desc.BP_ipg_gloves_rings_oos_01_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_oos_01_r_IconInv.ipg_gloves_rings_oos_01_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_oos_02_r_Desc_C",
+    "LocalizedName": "Order of Souls Rings of Distinction II",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_oos_02_r_desc.BP_ipg_gloves_rings_oos_02_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_oos_02_r_IconInv.ipg_gloves_rings_oos_02_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_oos_03_r_Desc_C",
+    "LocalizedName": "Order of Souls Rings of Distinction III",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_oos_03_r_desc.BP_ipg_gloves_rings_oos_03_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_oos_03_r_IconInv.ipg_gloves_rings_oos_03_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_oos_04_r_Desc_C",
+    "LocalizedName": "Order of Souls Rings of Distinction IV",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_oos_04_r_desc.BP_ipg_gloves_rings_oos_04_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_oos_04_r_IconInv.ipg_gloves_rings_oos_04_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_oos_05_r_Desc_C",
+    "LocalizedName": "Order of Souls Rings of Distinction V",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_oos_05_r_desc.BP_ipg_gloves_rings_oos_05_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_oos_05_r_IconInv.ipg_gloves_rings_oos_05_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_rpr_01_r_Desc_C",
+    "LocalizedName": "Reaper's Bones Rings of Distinction I",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_rpr_01_r_desc.BP_ipg_gloves_rings_rpr_01_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_rpr_01_r_IconInv.ipg_gloves_rings_rpr_01_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_rpr_02_r_Desc_C",
+    "LocalizedName": "Reaper's Bones Rings of Distinction II",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_rpr_02_r_desc.BP_ipg_gloves_rings_rpr_02_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_rpr_02_r_IconInv.ipg_gloves_rings_rpr_02_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_rpr_03_r_Desc_C",
+    "LocalizedName": "Reaper's Bones Rings of Distinction III",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_rpr_03_r_desc.BP_ipg_gloves_rings_rpr_03_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_rpr_03_r_IconInv.ipg_gloves_rings_rpr_03_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_rpr_04_r_Desc_C",
+    "LocalizedName": "Reaper's Bones Rings of Distinction IV",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_rpr_04_r_desc.BP_ipg_gloves_rings_rpr_04_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_rpr_04_r_IconInv.ipg_gloves_rings_rpr_04_r_IconInv"
+  },
+  {
+    "Type": "HandRight",
+    "Name": "BP_ipg_gloves_rings_rpr_05_r_Desc_C",
+    "LocalizedName": "Reaper's Bones Rings of Distinction V",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/HandRight/bp_ipg_gloves_rings_rpr_05_r_desc.BP_ipg_gloves_rings_rpr_05_r_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/HandRight/ipg_gloves_rings_rpr_05_r_IconInv.ipg_gloves_rings_rpr_05_r_IconInv"
+  }
+]

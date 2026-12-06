@@ -1,0 +1,114 @@
+﻿[
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_ashen_Desc_C",
+    "LocalizedName": "The Ashen Curse",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_ashen_desc.BP_ipg_curse_ashen_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_ashen_IconInv.ipg_curse_ashen_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_ecp_01_Desc_C",
+    "LocalizedName": "Curse of Ill Omen",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_ecp_01_desc.BP_ipg_curse_ecp_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_ecp_01_IconInv.ipg_curse_ecp_01_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_ghost_Desc_C",
+    "LocalizedName": "Blessing of Athena's Fortune",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_ghost_desc.BP_ipg_curse_ghost_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_ghost_IconInv.ipg_curse_ghost_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_ghost_gold_Desc_C",
+    "LocalizedName": "Legendary Blessing of Athena's Fortune",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_ghost_gold_desc.BP_ipg_curse_ghost_gold_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_ghost_gold_IconInv.ipg_curse_ghost_gold_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_gold_Desc_C",
+    "LocalizedName": "Shores of Gold Curse",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_gold_desc.BP_ipg_curse_gold_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_gold_IconInv.ipg_curse_gold_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_legfer_Desc_C",
+    "LocalizedName": "Legendary Curse",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_legfer_desc.BP_ipg_curse_legfer_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_legfer_IconInv.ipg_curse_legfer_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_medusa_01_Desc_C",
+    "LocalizedName": "Creeping Stone Curse",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_medusa_01_desc.BP_ipg_curse_medusa_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_mdu_01_IconInv.ipg_curse_mdu_01_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_medusa_02_Desc_C",
+    "LocalizedName": "Solid Stone Curse",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_medusa_02_desc.BP_ipg_curse_medusa_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_mdu_02_IconInv.ipg_curse_mdu_02_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_mgh_01_Desc_C",
+    "LocalizedName": "Wild Seas Curse",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_mgh_01_desc.BP_ipg_curse_mgh_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_mgh_01_IconInv.ipg_curse_mgh_01_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_oos_Desc_C",
+    "LocalizedName": "Curse of the Order",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_oos_desc.BP_ipg_curse_oos_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_oos_IconInv.ipg_curse_oos_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_s18_Desc_C",
+    "LocalizedName": "Gift of the Widow Curse",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_s18_desc.BP_ipg_curse_s18_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_s18_IconInv.ipg_curse_s18_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_skeleton_Desc_C",
+    "LocalizedName": "Skeleton Curse",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_skeleton_desc.BP_ipg_curse_skeleton_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_skelly_IconInv.ipg_curse_skelly_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_smc_01_Desc_C",
+    "LocalizedName": "Storm Strike Curse",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_smc_01_desc.BP_ipg_curse_smc_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_smc_01_IconInv.ipg_curse_smc_01_IconInv"
+  },
+  {
+    "Type": "Curse",
+    "Name": "BP_ipg_curse_sunkenkingdom_01_Desc_C",
+    "LocalizedName": "Curse of Sunken Sorrow",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Curses/bp_ipg_curse_sunkenkingdom_01_desc.BP_ipg_curse_sunkenkingdom_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Curses/ipg_curse_coral_IconInv.ipg_curse_coral_IconInv"
+  }
+]

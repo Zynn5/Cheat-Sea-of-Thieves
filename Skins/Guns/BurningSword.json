@@ -1,0 +1,10 @@
+[
+  {
+    "Type": "BurningSword",
+    "Name": "burningsword",
+    "LocalizedName": "Blade of Souls",
+    "ModelPath": "/Game/Models/Props/Gameplay/Ashen_Age/gmp_BurningSword.gmp_BurningSword",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Food/BP_fod_Generic_IconRad.BP_fod_Generic_IconRad"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "Type": "Blowpipe",
+    "Name": "ai_wpn_blowpipe_bcr_01_a",
+    "LocalizedName": "AI Blowpipe",
+    "ModelPath": "",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_bcr_01_a_IconInv.wpn_blowpipe_bcr_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_bcr_01_a",
+    "LocalizedName": "Bonechiller Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_bcr_01_a.wpn_blowpipe_bcr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_bcr_01_a_IconInv.wpn_blowpipe_bcr_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_bic_01_a",
+    "LocalizedName": "Tundra Wanderer Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_bic_01_a.wpn_blowpipe_bic_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_bic_01_a_IconInv.wpn_blowpipe_bic_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_blb_01_a",
+    "LocalizedName": "Dark Warsmith Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_blb_01_a.wpn_blowpipe_blb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_blb_01_a_IconInv.wpn_blowpipe_blb_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_blb_01_a_v02",
+    "LocalizedName": "Dire Dark Warsmith Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_blb_01_a.wpn_blowpipe_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_blowpipe_blb_01_a_v02.wpn_blowpipe_blb_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_blb_01_a_v02_IconInv.wpn_blowpipe_blb_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_blb_01_a_v03",
+    "LocalizedName": "Damned Dark Warsmith Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_blb_01_a.wpn_blowpipe_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_blowpipe_blb_01_a_v03.wpn_blowpipe_blb_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_blb_01_a_v03_IconInv.wpn_blowpipe_blb_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_ble_01_a",
+    "LocalizedName": "Alter Ego Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_ble_01_a.wpn_blowpipe_ble_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_ble_01_a_IconInv.wpn_blowpipe_ble_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_blk_01_a",
+    "LocalizedName": "Forsaken Ashes Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_blk_01_a.wpn_blowpipe_blk_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_blk_01_a_IconInv.wpn_blowpipe_blk_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_bwy_01_a",
+    "LocalizedName": "Spirit of Blackwyche Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_bwy_01_a.wpn_blowpipe_bwy_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_bwy_01_a_IconInv.wpn_blowpipe_bwy_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_cel_01_a",
+    "LocalizedName": "Lodestar Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_cel_01_a.wpn_blowpipe_cel_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_cel_01_a_IconInv.wpn_blowpipe_cel_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_cel_01_b",
+    "LocalizedName": "Cardinal Lodestar Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_cel_01_b.wpn_blowpipe_cel_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_cel_01_b_IconInv.wpn_blowpipe_cel_01_b_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_cor_01_a",
+    "LocalizedName": "Dashing Duellist Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_cor_01_a.wpn_blowpipe_cor_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_cor_01_a_IconInv.wpn_blowpipe_cor_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_cre_01_a",
+    "LocalizedName": "Gilded Phoenix Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_cre_01_a.wpn_blowpipe_cre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_cre_01_a_IconInv.wpn_blowpipe_cre_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_dco_01_a",
+    "LocalizedName": "Dark Skies Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_dco_01_a.wpn_blowpipe_dco_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_dco_01_a_IconInv.wpn_blowpipe_dco_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_ddf_01_a",
+    "LocalizedName": "Pirate Pugilist Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_ddf_01_a.wpn_blowpipe_ddf_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_ddf_01_a_IconInv.wpn_blowpipe_ddf_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_elb_01_a",
+    "LocalizedName": "Royal Sovereign Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_elb_01_a.wpn_blowpipe_elb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_elb_01_a_IconInv.wpn_blowpipe_elb_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_gkg_01_a",
+    "LocalizedName": "King's Ransom Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_gkg_01_a.wpn_blowpipe_gkg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_gkg_01_a_IconInv.wpn_blowpipe_gkg_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_gkg_01_a_v01",
+    "LocalizedName": "False King's Ransom Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_gkg_01_a.wpn_blowpipe_gkg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_blowpipe_gkg_01_a_v01.wpn_blowpipe_gkg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_gkg_01_a_v01_IconInv.wpn_blowpipe_gkg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_grd_01_a",
+    "LocalizedName": "Bosun Brewmaster Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_grd_01_a.wpn_blowpipe_grd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_grd_01_a_IconInv.wpn_blowpipe_grd_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_jst_01_a",
+    "LocalizedName": "Motley Mariner Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_jst_01_a.wpn_blowpipe_jst_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_jst_01_a_IconInv.wpn_blowpipe_jst_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_kri_01_a",
+    "LocalizedName": "Skin Scriber Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_kri_01_a.wpn_blowpipe_kri_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_kri_01_a_IconInv.wpn_blowpipe_kri_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_leg_01_a",
+    "LocalizedName": "[PH] Legendary Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_leg_01_a.wpn_blowpipe_leg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_leg_01_a_IconInv.wpn_blowpipe_leg_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_leg_01_a_v01",
+    "LocalizedName": "Legendary Fortune Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_leg_01_a.wpn_blowpipe_leg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_blowpipe_leg_01_a_v01.wpn_blowpipe_leg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_leg_01_a_v01_IconInv.wpn_blowpipe_leg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_lmp_01_a",
+    "LocalizedName": "Lamplighter Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_lmp_01_a.wpn_blowpipe_lmp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_lmp_01_a_IconInv.wpn_blowpipe_lmp_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_luc_01_a",
+    "LocalizedName": "Lucky Hand Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_luc_01_a.wpn_blowpipe_luc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_luc_01_a_IconInv.wpn_blowpipe_luc_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_pol_01_a",
+    "LocalizedName": "Admiral Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_pol_01_a.wpn_blowpipe_pol_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_pol_01_a_IconInv.wpn_blowpipe_pol_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_pty_01_a",
+    "LocalizedName": "Party Boat Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_pty_01_a.wpn_blowpipe_pty_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_pty_01_a_IconInv.wpn_blowpipe_pty_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_roc_01_a",
+    "LocalizedName": "Rococo Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_roc_01_a.wpn_blowpipe_roc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_roc_01_a_IconInv.wpn_blowpipe_roc_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_rpr_01_a",
+    "LocalizedName": "Reaper's Bones Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_rpr_01_a.wpn_blowpipe_rpr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_rpr_01_a_IconInv.wpn_blowpipe_rpr_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_rre_01_a",
+    "LocalizedName": "Riptide Rodeo Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_rre_01_a.wpn_blowpipe_rre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_rre_01_a_IconInv.wpn_blowpipe_rre_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_sab_01_a",
+    "LocalizedName": "Night Wulf Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_sab_01_a.wpn_blowpipe_sab_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_sab_01_a_IconInv.wpn_blowpipe_sab_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_sab_01_a_v01",
+    "LocalizedName": "Lone Night Wulf Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_sab_01_a.wpn_blowpipe_sab_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_blowpipe_sab_01_a_v01.wpn_blowpipe_sab_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_sab_01_a_v01_IconInv.wpn_blowpipe_sab_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_slc_01_a",
+    "LocalizedName": "Silver Coin Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_slc_01_a.wpn_blowpipe_slc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_slc_01_a_IconInv.wpn_blowpipe_slc_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_smp_01_a",
+    "LocalizedName": "Sailor Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_smp_01_a.wpn_blowpipe_smp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_smp_01_a_IconInv.wpn_blowpipe_smp_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_snd_01_a",
+    "LocalizedName": "Dreamers' Dust Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_snd_01_a.wpn_blowpipe_snd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_snd_01_a_IconInv.wpn_blowpipe_snd_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_stl_01_a",
+    "LocalizedName": "Shadow Tide Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_stl_01_a.wpn_blowpipe_stl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_stl_01_a_IconInv.wpn_blowpipe_stl_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_tor_01_a",
+    "LocalizedName": "Dynasty of the Deep Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_tor_01_a.wpn_blowpipe_tor_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_tor_01_a_IconInv.wpn_blowpipe_tor_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_val_01_a",
+    "LocalizedName": "Reaper's Heart Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_val_01_a.wpn_blowpipe_val_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_val_01_a_IconInv.wpn_blowpipe_val_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_vmp_01_a",
+    "LocalizedName": "Crimson Crypt Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_vmp_01_a.wpn_blowpipe_vmp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_vmp_01_a_IconInv.wpn_blowpipe_vmp_01_a_IconInv"
+  },
+  {
+    "Type": "Blowpipe",
+    "Name": "wpn_blowpipe_wth_01_a",
+    "LocalizedName": "Sea Dog Blowpipe",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_blowpipe_wth_01_a.wpn_blowpipe_wth_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Blowpipe/wpn_blowpipe_wth_01_a_IconInv.wpn_blowpipe_wth_01_a_IconInv"
+  }
+]

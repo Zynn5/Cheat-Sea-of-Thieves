@@ -1,0 +1,1298 @@
+﻿[
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_arnpvp_boots_01_Desc_C",
+    "LocalizedName": "Glorious Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_arnpvp_boots_01_desc.BP_ipg_arnpvp_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_arnpvp_boots_01_IconInv.ipg_arnpvp_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_arnpvp_boots_01_v01_Desc_C",
+    "LocalizedName": "Triumphant Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_arnpvp_boots_01_v01_desc.BP_ipg_arnpvp_boots_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_arnpvp_boots_01_v02_IconInv.ipg_arnpvp_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_arnpvp_boots_01_v03_Desc_C",
+    "LocalizedName": "Fallen Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_arnpvp_boots_01_v03_desc.BP_ipg_arnpvp_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_arnpvp_boots_01_v03_IconInv.ipg_arnpvp_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_arnrac_boots_01_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Arnrac Boots 01",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_arnrac_boots_01_desc.BP_ipg_arnrac_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_arnrac_boots_01_IconInv.ipg_arnrac_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_atr_boots_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_atr_boots_01_desc.BP_ipg_atr_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_atr_boots_01_IconInv.ipg_atr_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bdu_boots_01_Desc_C",
+    "LocalizedName": "Boots of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bdu_boots_01_desc.BP_ipg_bdu_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bdu_boots_01_IconInv.ipg_bdu_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bhu_boots_01_Desc_C",
+    "LocalizedName": "Boarhunter Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bhu_boots_01_desc.BP_ipg_bhu_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bhu_boots_01_IconInv.ipg_bhu_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bic_boots_01_Desc_C",
+    "LocalizedName": "Tundra Wanderer Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bic_boots_01_desc.BP_ipg_bic_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bic_boots_01_IconInv.ipg_bic_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bil_boots_01_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bil_boots_01_desc.BP_ipg_bil_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bil_boots_01_IconInv.ipg_bil_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bil_boots_01_rstsku_02_Desc_C",
+    "LocalizedName": "Rusted Skulls Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bil_boots_01_rstsku_02_desc.BP_ipg_bil_boots_01_rstsku_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bil_boots_01_rstsku_02_IconInv.ipg_bil_boots_01_rstsku_02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bil_boots_01_v02_Desc_C",
+    "LocalizedName": "Dirty Rotten Bilge Rat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bil_boots_01_v02_desc.BP_ipg_bil_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bil_boots_01_v02_IconInv.ipg_bil_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bil_boots_01_v03_Desc_C",
+    "LocalizedName": "Foul Rotten Bilge Rat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bil_boots_01_v03_desc.BP_ipg_bil_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bil_boots_01_v03_IconInv.ipg_bil_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bil_boots_02_Desc_C",
+    "LocalizedName": "Seafoam Castaway Bilge Rat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bil_boots_02_desc.BP_ipg_bil_boots_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bil_boots_02_IconInv.ipg_bil_boots_02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bil_boots_02_v02_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bil_boots_02_v02_desc.BP_ipg_bil_boots_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bil_boots_02_v02_IconInv.ipg_bil_boots_02_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bil_boots_02_v03_Desc_C",
+    "LocalizedName": "Bedraggled Castaway Bilge Rat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bil_boots_02_v03_desc.BP_ipg_bil_boots_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bil_boots_02_v03_IconInv.ipg_bil_boots_02_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_01_controller_Desc_C",
+    "LocalizedName": "Ferryman Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_01_controller_desc.BP_ipg_boots_01_controller_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_01_controller_IconInv.ipg_boots_01_controller_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_01_Desc_C",
+    "LocalizedName": "Weatherworn Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_01_desc.BP_ipg_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_01_IconInv.ipg_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_02_Desc_C",
+    "LocalizedName": "Cuffed High Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_02_desc.BP_ipg_boots_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_02_IconInv.ipg_boots_02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_03_Desc_C",
+    "LocalizedName": "Runner's Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_03_desc.BP_ipg_boots_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_03_IconInv.ipg_boots_03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_04_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Boots 04",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_04_desc.BP_ipg_boots_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_04_IconInv.ipg_boots_04_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_05_Desc_C",
+    "LocalizedName": "Pointed Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_05_desc.BP_ipg_boots_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_05_IconInv.ipg_boots_05_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_06_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Boots 06",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_06_desc.BP_ipg_boots_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_06_IconInv.ipg_boots_06_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_07_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Boots 07",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_07_desc.BP_ipg_boots_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_07_IconInv.ipg_boots_07_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_08_Desc_C",
+    "LocalizedName": "Mauve Majestic Sovereign Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_08_desc.BP_ipg_boots_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_08_IconInv.ipg_boots_08_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_08_rstsku_03_Desc_C",
+    "LocalizedName": "Rusted Skulls Smart Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_08_rstsku_03_desc.BP_ipg_boots_08_rstsku_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_08_rstsku_03_IconInv.ipg_boots_08_rstsku_03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_08_v02_Desc_C",
+    "LocalizedName": "Olive Majestic Sovereign Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_08_v02_desc.BP_ipg_boots_08_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_08_v02_IconInv.ipg_boots_08_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_08_v03_Desc_C",
+    "LocalizedName": "Majestic Sovereign Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_08_v03_desc.BP_ipg_boots_08_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_08_v03_IconInv.ipg_boots_08_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_09_Desc_C",
+    "LocalizedName": "Crimson Corsair Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_09_desc.BP_ipg_boots_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_09_IconInv.ipg_boots_09_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_09_v02_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_09_v02_desc.BP_ipg_boots_09_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_09_v02_IconInv.ipg_boots_09_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_09_v03_Desc_C",
+    "LocalizedName": "Sandy Corsair Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_09_v03_desc.BP_ipg_boots_09_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_09_v03_IconInv.ipg_boots_09_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_10_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Boots 10",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_10_desc.BP_ipg_boots_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_10_IconInv.ipg_boots_10_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_10_preblack_Desc_C",
+    "LocalizedName": "Black Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_10_preblack_desc.BP_ipg_boots_10_preblack_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_10_preblack_IconInv.ipg_boots_10_preblack_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_10_tvs_Desc_C",
+    "LocalizedName": "Amethyst Mercenary Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_10_tvs_desc.BP_ipg_boots_10_tvs_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_10_tvs_IconInv.ipg_boots_10_tvs_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_10_xli_Desc_C",
+    "LocalizedName": "Mercenary Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_10_xli_desc.BP_ipg_boots_10_xli_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_10_xli_IconInv.ipg_boots_10_xli_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_10_yell_Desc_C",
+    "LocalizedName": "Golden Banana Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_10_yell_desc.BP_ipg_boots_10_yell_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_10_yell_IconInv.ipg_boots_10_yell_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_11_Desc_C",
+    "LocalizedName": "Distinguished Admiral Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_11_desc.BP_ipg_boots_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_11_IconInv.ipg_boots_11_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_11_v02_Desc_C",
+    "LocalizedName": "Redcoat Grand Admiral Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_11_v02_desc.BP_ipg_boots_11_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_11_v02_IconInv.ipg_boots_11_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_11_v03_Desc_C",
+    "LocalizedName": "Grand Admiral Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_11_v03_desc.BP_ipg_boots_11_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_11_v03_IconInv.ipg_boots_11_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_12_Desc_C",
+    "LocalizedName": "Hardy Ruffian Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_12_desc.BP_ipg_boots_12_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_12_IconInv.ipg_boots_12_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_12_legtav_Desc_C",
+    "LocalizedName": "ipg_boots_12_legtav",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_12_legtav_desc.BP_ipg_boots_12_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_12_legtav_IconInv.ipg_boots_12_legtav_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_12_v02_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_12_v02_desc.BP_ipg_boots_12_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_12_v02_IconInv.ipg_boots_12_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_12_v03_Desc_C",
+    "LocalizedName": "Plucky Ruffian Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_12_v03_desc.BP_ipg_boots_12_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_12_v03_IconInv.ipg_boots_12_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_13_Desc_C",
+    "LocalizedName": "Imperial Sovereign Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_13_desc.BP_ipg_boots_13_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_13_IconInv.ipg_boots_13_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_13_v02_Desc_C",
+    "LocalizedName": "Emerald Imperial Sovereign Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_13_v02_desc.BP_ipg_boots_13_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_13_v02_IconInv.ipg_boots_13_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_13_v03_Desc_C",
+    "LocalizedName": "Stonewall Imperial Sovereign Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_13_v03_desc.BP_ipg_boots_13_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_13_v03_IconInv.ipg_boots_13_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_14_Desc_C",
+    "LocalizedName": "Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_14_desc.BP_ipg_boots_14_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_14_IconInv.ipg_boots_14_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_14_s02_Desc_C",
+    "LocalizedName": "Renegade Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_14_s02_desc.BP_ipg_boots_14_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_14_s02_IconInv.ipg_boots_14_s02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_14_s03_Desc_C",
+    "LocalizedName": "Rogue Sea Dog Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_14_s03_desc.BP_ipg_boots_14_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_14_s03_IconInv.ipg_boots_14_s03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_15_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Boots 15",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_15_desc.BP_ipg_boots_15_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_15_IconInv.ipg_boots_15_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_16_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Boots 16",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_16_desc.BP_ipg_boots_16_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_16_IconInv.ipg_boots_16_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_16_legtav_Desc_C",
+    "LocalizedName": "Mysterious Stranger Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_16_legtav_desc.BP_ipg_boots_16_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_16_legtav_IconInv.ipg_boots_16_legtav_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_17_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Boots 17",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_17_desc.BP_ipg_boots_17_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_17_IconInv.ipg_boots_17_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_17_v02_Desc_C",
+    "LocalizedName": "Red Buckled Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_17_v02_desc.BP_ipg_boots_17_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_17_v02_IconInv.ipg_boots_17_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_18_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Boots 18",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_18_desc.BP_ipg_boots_18_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_18_IconInv.ipg_boots_18_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_19_Desc_C",
+    "LocalizedName": "Steadfast Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_19_desc.BP_ipg_boots_19_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_19_IconInv.ipg_boots_19_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_npc_merchant_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Merchant Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_npc_merchant_desc.BP_ipg_boots_npc_merchant_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_npc_merchant_IconInv.ipg_boots_npc_merchant_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_npc_orderofsouls_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Order of Souls Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_npc_orderofsouls_desc.BP_ipg_boots_npc_orderofsouls_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_npc_orderofsouls_IconInv.ipg_boots_npc_orderofsouls_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boots_npc_potionseller_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) NPC Potion Seller Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boots_npc_potionseller_desc.BP_ipg_boots_npc_potionseller_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boots_npc_potionseller_IconInv.ipg_boots_npc_potionseller_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_boot_20_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Boots 20",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_boot_20_desc.BP_ipg_boot_20_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_boot_20_IconInv.ipg_boot_20_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_brd_boots_01_Desc_C",
+    "LocalizedName": "Maestro Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_brd_boots_01_desc.BP_ipg_brd_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_brd_boots_01_IconInv.ipg_brd_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bwb_boots_01_Desc_C",
+    "LocalizedName": "Boots of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bwb_boots_01_desc.BP_ipg_bwb_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bwb_boots_01_IconInv.ipg_bwb_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_bwy_boots_01_Desc_C",
+    "LocalizedName": "Spirit of Blackwyche Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_bwy_boots_01_desc.BP_ipg_bwy_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_bwy_boots_01_IconInv.ipg_bwy_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_can_boots_01_Desc_C",
+    "LocalizedName": "Blasted Cannoneer Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_can_boots_01_desc.BP_ipg_can_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_can_boots_01_IconInv.ipg_can_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_cgh_boots_01_Desc_C",
+    "LocalizedName": "Gold Hoarders Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_cgh_boots_01_desc.BP_ipg_cgh_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_cgh_boots_01_IconInv.ipg_cgh_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_che_boots_01_Desc_C",
+    "LocalizedName": "Chef of the Seas Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_che_boots_01_desc.BP_ipg_che_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_chf_boots_01_IconInv.ipg_chf_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_chi_boots_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_chi_boots_01_desc.BP_ipg_chi_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_chi_boots_01_IconInv.ipg_chi_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_cng_boots_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_cng_boots_01_dark_desc.BP_ipg_cng_boots_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_cng_boots_01_dark_IconInv.ipg_cng_boots_01_dark_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_con_boots_01_Desc_C",
+    "LocalizedName": "Regal Sovereign Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_con_boots_01_desc.BP_ipg_con_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_con_boots_01_IconInv.ipg_con_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_con_boots_01_s02_Desc_C",
+    "LocalizedName": "Royal Sovereign Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_con_boots_01_s02_desc.BP_ipg_con_boots_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_con_boots_01_s02_IconInv.ipg_con_boots_01_s02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_con_boots_01_s03_Desc_C",
+    "LocalizedName": "Sovereign Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_con_boots_01_s03_desc.BP_ipg_con_boots_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_con_boots_01_s03_IconInv.ipg_con_boots_01_s03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_crg_boots_01_Desc_C",
+    "LocalizedName": "Boots of Courage",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_crg_boots_01_desc.BP_ipg_crg_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_crg_boots_01_IconInv.ipg_crg_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_crg_boots_02_Desc_C",
+    "LocalizedName": "Courage of Captaincy Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_crg_boots_02_desc.BP_ipg_crg_boots_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_crg_boots_02_IconInv.ipg_crg_boots_02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_ctg_boots_01_Desc_C",
+    "LocalizedName": "Shoreline Scouts Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_ctg_boots_01_desc.BP_ipg_ctg_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_ctg_boots_01_IconInv.ipg_ctg_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_ctr_boots_01_Desc_C",
+    "LocalizedName": "Gilded Phoenix Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_ctr_boots_01_desc.BP_ipg_ctr_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_ctr_boots_01_IconInv.ipg_ctr_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_dpt_boots_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_dpt_boots_01_desc.BP_ipg_dpt_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_dpt_boots_01_IconInv.ipg_dpt_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_eas_boots_01_ash_Desc_C",
+    "LocalizedName": "Boots of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_eas_boots_01_ash_desc.BP_ipg_eas_boots_01_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_eas_boots_01_ash_IconInv.ipg_eas_boots_01_ash_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_eas_boots_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_eas_boots_01_desc.BP_ipg_eas_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_eas_boots_01_IconInv.ipg_eas_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_eas_boots_01_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_eas_boots_01_v02_desc.BP_ipg_eas_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_eas_boots_01_v02_IconInv.ipg_eas_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_eas_boots_01_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_eas_boots_01_v03_desc.BP_ipg_eas_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_eas_boots_01_v03_IconInv.ipg_eas_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_eas_boots_02_ash_Desc_C",
+    "LocalizedName": "Sturdy Boots of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_eas_boots_02_ash_desc.BP_ipg_eas_boots_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_eas_boots_02_ash_IconInv.ipg_eas_boots_02_ash_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_eas_boots_02_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Sturdy Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_eas_boots_02_v02_desc.BP_ipg_eas_boots_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_eas_boots_02_v02_IconInv.ipg_eas_boots_02_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_eas_boots_02_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Sturdy Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_eas_boots_02_v03_desc.BP_ipg_eas_boots_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_eas_boots_02_v03_IconInv.ipg_eas_boots_02_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_eld_boots_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_eld_boots_01_desc.BP_ipg_eld_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_eld_boots_01_IconInv.ipg_eld_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_exp_boots_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_exp_boots_01_desc.BP_ipg_exp_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_exp_boots_01_IconInv.ipg_exp_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_fear_boots_01_Desc_C",
+    "LocalizedName": "Wicked Web Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_fear_boots_01_desc.BP_ipg_fear_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_fear_boots_01_IconInv.ipg_fear_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_flm_boots_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_flm_boots_01_desc.BP_ipg_flm_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_dkf_boots_01_IconInv.ipg_dkf_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_fms_boots_01_Desc_C",
+    "LocalizedName": "Famous Pirate Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_fms_boots_01_desc.BP_ipg_fms_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_fms_boots_01_IconInv.ipg_fms_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_gdl_boots_01_Desc_C",
+    "LocalizedName": "Gold Leaf Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_gdl_boots_01_desc.BP_ipg_gdl_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_gdl_boots_01_IconInv.ipg_gdl_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_gen_boots_01_Desc_C",
+    "LocalizedName": "Bilge Rat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_gen_boots_01_desc.BP_ipg_gen_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_gen_boots_01_IconInv.ipg_gen_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_gen_boots_01_v02_Desc_C",
+    "LocalizedName": "Grimy Bilge Rat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_gen_boots_01_v02_desc.BP_ipg_gen_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_gen_boots_01_v02_IconInv.ipg_gen_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_gen_boots_01_v03_Desc_C",
+    "LocalizedName": "Scurvy Bilge Rat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_gen_boots_01_v03_desc.BP_ipg_gen_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_gen_boots_01_v03_IconInv.ipg_gen_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_gen_boots_02_Desc_C",
+    "LocalizedName": "Sailor Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_gen_boots_02_desc.BP_ipg_gen_boots_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_gen_boots_02_IconInv.ipg_gen_boots_02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_gkg_boots_01_Desc_C",
+    "LocalizedName": "King's Ransom Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_gkg_boots_01_desc.BP_ipg_gkg_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_gkg_boots_01_IconInv.ipg_gkg_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_gkg_boots_01_v01_Desc_C",
+    "LocalizedName": "False King's Ransom Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_gkg_boots_01_v01_desc.BP_ipg_gkg_boots_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_gkg_boots_01_v01_IconInv.ipg_gkg_boots_01_v01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_gmr_boots_01_Desc_C",
+    "LocalizedName": "Graymarrow's Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_gmr_boots_01_desc.BP_ipg_gmr_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_gmr_boots_01_IconInv.ipg_gmr_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_gpd_boots_01_Desc_C",
+    "LocalizedName": "Warring Seas Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_gpd_boots_01_desc.BP_ipg_gpd_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_gpd_boots_01_IconInv.ipg_gpd_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_hel_boots_01_Desc_C",
+    "LocalizedName": "Heroic Helm's Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_hel_boots_01_desc.BP_ipg_hel_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_hlm_boots_01_IconInv.ipg_hlm_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_hwm_boots_01_Desc_C",
+    "LocalizedName": "Hunter Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_hwm_boots_01_desc.BP_ipg_hwm_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_hwm_boots_01_IconInv.ipg_hwm_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_hwm_boots_01_rstsku_01_Desc_C",
+    "LocalizedName": "Rusted Skulls Bound Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_hwm_boots_01_rstsku_01_desc.BP_ipg_hwm_boots_01_rstsku_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_hwm_boots_01_rstsku_01_IconInv.ipg_hwm_boots_01_rstsku_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_hwm_boots_01_v02_Desc_C",
+    "LocalizedName": "Dawn Hunter Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_hwm_boots_01_v02_desc.BP_ipg_hwm_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_hwm_boots_01_v02_IconInv.ipg_hwm_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_hwm_boots_01_v03_Desc_C",
+    "LocalizedName": "Twilight Hunter Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_hwm_boots_01_v03_desc.BP_ipg_hwm_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_hwm_boots_01_v03_IconInv.ipg_hwm_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_hwm_boots_03_Desc_C",
+    "LocalizedName": "Nightfall Hunter Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_hwm_boots_03_desc.BP_ipg_hwm_boots_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_hwm_boots_03_IconInv.ipg_hwm_boots_03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_lck_boots_01_Desc_C",
+    "LocalizedName": "Lucky Hand Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_lck_boots_01_desc.BP_ipg_lck_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_lck_boots_01_IconInv.ipg_lck_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legblk_boots_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legblk_boots_01_desc.BP_ipg_legblk_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legblk_boots_01_IconInv.ipg_legblk_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legblk_boots_01_v02_Desc_C",
+    "LocalizedName": "Scorched Forsaken Ashes Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legblk_boots_01_v02_desc.BP_ipg_legblk_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legblk_boots_01_v02_IconInv.ipg_legblk_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legblk_boots_01_v03_Desc_C",
+    "LocalizedName": "Seared Forsaken Ashes Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legblk_boots_01_v03_desc.BP_ipg_legblk_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legblk_boots_01_v03_IconInv.ipg_legblk_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legcol_boots_01_Desc_C",
+    "LocalizedName": "Frostbite Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legcol_boots_01_desc.BP_ipg_legcol_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legcol_boots_01_IconInv.ipg_legcol_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legcra_boots_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legcra_boots_01_desc.BP_ipg_legcra_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legcra_boots_01_IconInv.ipg_legcra_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legcra_boots_01_ssd_Desc_C",
+    "LocalizedName": "Painted Peacock Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legcra_boots_01_ssd_desc.BP_ipg_legcra_boots_01_ssd_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legcra_boots_01_ssd_IconInv.ipg_legcra_boots_01_ssd_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legcra_boots_01_v02_Desc_C",
+    "LocalizedName": "Azure Ocean Crawler Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legcra_boots_01_v02_desc.BP_ipg_legcra_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legcra_boots_01_v02_IconInv.ipg_legcra_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legcra_boots_01_v03_Desc_C",
+    "LocalizedName": "Deep Ocean Crawler Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legcra_boots_01_v03_desc.BP_ipg_legcra_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legcra_boots_01_v03_IconInv.ipg_legcra_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legfer_boots_01_Desc_C",
+    "LocalizedName": "Legendary Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legfer_boots_01_desc.BP_ipg_legfer_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legfer_boots_01_IconInv.ipg_legfer_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_leggho_boots_01_Desc_C",
+    "LocalizedName": "Ghost Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_leggho_boots_01_desc.BP_ipg_leggho_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_leggho_boots_01_IconInv.ipg_leggho_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_leggho_boots_01_v02_Desc_C",
+    "LocalizedName": "Guardian Ghost Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_leggho_boots_01_v02_desc.BP_ipg_leggho_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_leggho_boots_01_v02_IconInv.ipg_leggho_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_leggho_boots_01_v03_Desc_C",
+    "LocalizedName": "Legendary Spirit Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_leggho_boots_01_v03_desc.BP_ipg_leggho_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_leggho_boots_01_v03_IconInv.ipg_leggho_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legice_boots_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legice_boots_01_desc.BP_ipg_legice_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legice_boots_01_IconInv.ipg_legice_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legivo_boots_01_Desc_C",
+    "LocalizedName": "Cultured Aristocrat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legivo_boots_01_desc.BP_ipg_legivo_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legivo_boots_01_IconInv.ipg_legivo_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legivo_boots_01_pnr_Desc_C",
+    "LocalizedName": "Silver Blade Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legivo_boots_01_pnr_desc.BP_ipg_legivo_boots_01_pnr_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legivo_boots_01_pnr_IconInv.ipg_legivo_boots_01_pnr_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legivo_boots_01_pnr_v02_Desc_C",
+    "LocalizedName": "Sapphire Blade Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legivo_boots_01_pnr_v02_desc.BP_ipg_legivo_boots_01_pnr_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legivo_boots_01_pnr_v02_IconInv.ipg_legivo_boots_01_pnr_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legivo_boots_01_v02_Desc_C",
+    "LocalizedName": "Aristocrat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legivo_boots_01_v02_desc.BP_ipg_legivo_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legivo_boots_01_v02_IconInv.ipg_legivo_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legivo_boots_01_v03_Desc_C",
+    "LocalizedName": "Aristocrat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legivo_boots_01_v03_desc.BP_ipg_legivo_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legivo_boots_01_v03_IconInv.ipg_legivo_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legkra_boots_01_Desc_C",
+    "LocalizedName": "Kraken Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legkra_boots_01_desc.BP_ipg_legkra_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legkra_boots_01_IconInv.ipg_legkra_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legkra_boots_01_v02_Desc_C",
+    "LocalizedName": "Venomous Kraken Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legkra_boots_01_v02_desc.BP_ipg_legkra_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legkra_boots_01_v02_IconInv.ipg_legkra_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legkra_boots_01_v03_Desc_C",
+    "LocalizedName": "Inky Kraken Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legkra_boots_01_v03_desc.BP_ipg_legkra_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legkra_boots_01_v03_IconInv.ipg_legkra_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legpar_boots_01_Desc_C",
+    "LocalizedName": "Parrot Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legpar_boots_01_desc.BP_ipg_legpar_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legpar_boots_01_IconInv.ipg_legpar_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legpar_boots_01_v02_Desc_C",
+    "LocalizedName": "Sunshine Parrot Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legpar_boots_01_v02_desc.BP_ipg_legpar_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legpar_boots_01_v02_IconInv.ipg_legpar_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legpar_boots_01_v03_Desc_C",
+    "LocalizedName": "Nightshine Parrot Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legpar_boots_01_v03_desc.BP_ipg_legpar_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legpar_boots_01_v03_IconInv.ipg_legpar_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legros_boots_01_Desc_C",
+    "LocalizedName": "Wild Rose Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legros_boots_01_desc.BP_ipg_legros_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legros_boots_01_IconInv.ipg_legros_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legros_boots_01_v02_Desc_C",
+    "LocalizedName": "Thriving Wild Rose Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legros_boots_01_v02_desc.BP_ipg_legros_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legros_boots_01_v02_IconInv.ipg_legros_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legske_boots_01_Desc_C",
+    "LocalizedName": "Bone Crusher Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legske_boots_01_desc.BP_ipg_legske_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legske_boots_01_IconInv.ipg_legske_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legske_boots_01_v02_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legske_boots_01_v02_desc.BP_ipg_legske_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legske_boots_01_v02_IconInv.ipg_legske_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legske_boots_01_v05_Desc_C",
+    "LocalizedName": "Obsidian Bone Crusher Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legske_boots_01_v05_desc.BP_ipg_legske_boots_01_v05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legske_boots_01_v05_IconInv.ipg_legske_boots_01_v05_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legund_boots_01_Desc_C",
+    "LocalizedName": "Boots of the Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legund_boots_01_desc.BP_ipg_legund_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legund_boots_01_IconInv.ipg_legund_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legund_boots_01_v02_Desc_C",
+    "LocalizedName": "Boots of the Bristling Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legund_boots_01_v02_desc.BP_ipg_legund_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legund_boots_01_v02_IconInv.ipg_legund_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_legund_boots_01_v03_Desc_C",
+    "LocalizedName": "Boots of the Silent Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_legund_boots_01_v03_desc.BP_ipg_legund_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_legund_boots_01_v03_IconInv.ipg_legund_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mgh_boots_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mgh_boots_01_desc.BP_ipg_mgh_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mgh_boots_01_IconInv.ipg_mgh_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mhs_boots_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mhs_boots_01_desc.BP_ipg_mhs_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mhs_boots_01_IconInv.ipg_mhs_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mhs_boots_01_v02_Desc_C",
+    "LocalizedName": "Smuggler Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mhs_boots_01_v02_desc.BP_ipg_mhs_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mhs_boots_01_v02_IconInv.ipg_mhs_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mst_boots_01_Desc_C",
+    "LocalizedName": "(PLACEHOLDER) Mst Boots 01",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mst_boots_01_desc.BP_ipg_mst_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mst_boots_01_IconInv.ipg_mst_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mst_boots_01_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mst_boots_01_v02_desc.BP_ipg_mst_boots_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mst_boots_01_v02_IconInv.ipg_mst_boots_01_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mst_boots_01_v03_Desc_C",
+    "LocalizedName": "Reigning Morningstar Boots ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mst_boots_01_v03_desc.BP_ipg_mst_boots_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mst_boots_01_v03_IconInv.ipg_mst_boots_01_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mut_boots_01_Desc_C",
+    "LocalizedName": "Admiral Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mut_boots_01_desc.BP_ipg_mut_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mut_boots_01_IconInv.ipg_mut_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mut_boots_01_s02_Desc_C",
+    "LocalizedName": "Ceremonial Admiral Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mut_boots_01_s02_desc.BP_ipg_mut_boots_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mut_boots_01_s02_IconInv.ipg_mut_boots_01_s02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mut_boots_01_s03_Desc_C",
+    "LocalizedName": "Stygian Admiral Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mut_boots_01_s03_desc.BP_ipg_mut_boots_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mut_boots_01_s03_IconInv.ipg_mut_boots_01_s03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mut_boots_02_Desc_C",
+    "LocalizedName": "Executive Admiral Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mut_boots_02_desc.BP_ipg_mut_boots_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mut_boots_02_IconInv.ipg_mut_boots_02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mut_boots_02_v02_Desc_C",
+    "LocalizedName": "Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mut_boots_02_v02_desc.BP_ipg_mut_boots_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mut_boots_02_v02_IconInv.ipg_mut_boots_02_v02_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_mut_boots_02_v03_Desc_C",
+    "LocalizedName": "Blackcoat Executive Admiral Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_mut_boots_02_v03_desc.BP_ipg_mut_boots_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_mut_boots_02_v03_IconInv.ipg_mut_boots_02_v03_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_nav_boots_01_Desc_C",
+    "LocalizedName": "Constant Navigator Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_nav_boots_01_desc.BP_ipg_nav_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_nav_boots_01_IconInv.ipg_nav_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_pty_boots_01_Desc_C",
+    "LocalizedName": "Party Boat Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_pty_boots_01_desc.BP_ipg_pty_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_pty_boots_01_IconInv.ipg_pty_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_roo_boots_01_Desc_C",
+    "LocalizedName": "Proud Plume Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_roo_boots_01_desc.BP_ipg_roo_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_roo_boots_01_IconInv.ipg_roo_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_roy_boots_01_Desc_C",
+    "LocalizedName": "Regal Fortune Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_roy_boots_01_desc.BP_ipg_roy_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_roy_boots_01_IconInv.ipg_roy_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_rpr_boots_01_Desc_C",
+    "LocalizedName": "Reaper's Bones Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_rpr_boots_01_desc.BP_ipg_rpr_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_rpr_boots_01_IconInv.ipg_rpr_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_rre_boots_01_Desc_C",
+    "LocalizedName": "Riptide Rodeo Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_rre_boots_01_desc.BP_ipg_rre_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_rre_boots_01_IconInv.ipg_rre_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_sfl_boots_01_Desc_C",
+    "LocalizedName": "Scene Stealer Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_sfl_boots_01_desc.BP_ipg_sfl_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_sfl_boots_01_IconInv.ipg_sfl_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_shw_boots_01_Desc_C",
+    "LocalizedName": "Shadow Tide Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_shw_boots_01_desc.BP_ipg_shw_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_shw_boots_01_IconInv.ipg_shw_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_slc_boots_01_Desc_C",
+    "LocalizedName": "Silver Coin Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_slc_boots_01_desc.BP_ipg_slc_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_slc_boots_01_IconInv.ipg_slc_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_smg_boots_01_Desc_C",
+    "LocalizedName": "Smuggler Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_smg_boots_01_desc.BP_ipg_smg_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_smg_boots_01_IconInv.ipg_smg_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_spa_boots_01_Desc_C",
+    "LocalizedName": "Naval Commander Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_spa_boots_01_desc.BP_ipg_spa_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_spa_boots_01_IconInv.ipg_spa_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_spd_boots_01_Desc_C",
+    "LocalizedName": "Spider's Venom Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_spd_boots_01_desc.BP_ipg_spd_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_spd_boots_01_IconInv.ipg_spd_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_sth_boots_01_Desc_C",
+    "LocalizedName": "Midnight Blades Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_sth_boots_01_desc.BP_ipg_sth_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_sth_boots_01_IconInv.ipg_sth_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_wih_boots_01_Desc_C",
+    "LocalizedName": "Coral Coven Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_wih_boots_01_desc.BP_ipg_wih_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_wih_boots_01_IconInv.ipg_wih_boots_01_IconInv"
+  },
+  {
+    "Type": "Boots",
+    "Name": "BP_ipg_yul_boots_01_Desc_C",
+    "LocalizedName": "Bell Brigade Boots",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Boots/bp_ipg_yul_boots_01_desc.BP_ipg_yul_boots_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Boots/ipg_yul_boots_01_IconInv.ipg_yul_boots_01_IconInv"
+  }
+]

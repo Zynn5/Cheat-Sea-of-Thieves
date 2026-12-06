@@ -1,0 +1,2562 @@
+[
+  {
+    "Type": "Sword",
+    "Name": "cmp_cutlass_arn_01_a",
+    "LocalizedName": "Measly Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Companies/cmp_cutlass_arn_01_a.cmp_cutlass_arn_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/cmp_cutlass_arn_01_a_IconInv.cmp_cutlass_arn_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "cmp_cutlass_arn_01_b",
+    "LocalizedName": "Notable Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Companies/cmp_cutlass_arn_01_b.cmp_cutlass_arn_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/cmp_cutlass_arn_01_b_IconInv.cmp_cutlass_arn_01_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "cmp_cutlass_arn_01_c",
+    "LocalizedName": "Renowned Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Companies/cmp_cutlass_arn_01_c.cmp_cutlass_arn_01_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/cmp_cutlass_arn_01_c_IconInv.cmp_cutlass_arn_01_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "cmp_cutlass_arn_01_d",
+    "LocalizedName": "Esteemed Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Companies/cmp_cutlass_arn_01_d.cmp_cutlass_arn_01_d",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/cmp_cutlass_arn_01_d_IconInv.cmp_cutlass_arn_01_d_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "cmp_cutlass_arn_01_e",
+    "LocalizedName": "Notorious Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Companies/cmp_cutlass_arn_01_e.cmp_cutlass_arn_01_e",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/cmp_cutlass_arn_01_e_IconInv.cmp_cutlass_arn_01_e_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "cmp_cutlass_arn_01_e_v02",
+    "LocalizedName": "Fallen Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Companies/cmp_cutlass_arn_01_e.cmp_cutlass_arn_01_e",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_arn_01_e_v02.wpn_cutlass_arn_01_e_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/cmp_cutlass_arn_01_e_v02_IconInv.cmp_cutlass_arn_01_e_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "gmp_swordofsouls_ash_01_a",
+    "LocalizedName": "Sword of Souls",
+    "ModelPath": "/Game/Models/Props/Gameplay/Ashen_Age/gmp_swordofsouls_ash_01_a.gmp_swordofsouls_ash_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/gmp_swordofsouls_ash_01_a_IconInv.gmp_swordofsouls_ash_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "skd_pincher_sword_01_a",
+    "LocalizedName": "Sea King's Cutlass",
+    "ModelPath": "",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/skd_pincher_sword_01_a_IconInv.skd_pincher_sword_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_01_a",
+    "LocalizedName": "Stalwart Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_01_a.wpn_cutlass_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_01_a_IconInv.wpn_cutlass_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_01_b",
+    "LocalizedName": "(PLACEHOLDER) Cutlass 01 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_01_b.wpn_cutlass_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_01_b_IconInv.wpn_cutlass_01_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_01_c",
+    "LocalizedName": "(PLACEHOLDER) Cutlass 01 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_01_c.wpn_cutlass_01_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_01_c_IconInv.wpn_cutlass_01_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_01_d",
+    "LocalizedName": "Refined Gold Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_01_d.wpn_cutlass_01_d",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_01_d_IconInv.wpn_cutlass_01_d_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_02_a",
+    "LocalizedName": "(PLACEHOLDER) Cutlass 02 A",
+    "ModelPath": "",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_02_a_IconInv.wpn_cutlass_02_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_02_b",
+    "LocalizedName": "(PLACEHOLDER) Cutlass 02 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_02_b.wpn_cutlass_02_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_02_b_IconInv.wpn_cutlass_02_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_02_c",
+    "LocalizedName": "(PLACEHOLDER) Cutlass 02 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_02_c.wpn_cutlass_02_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_02_c_IconInv.wpn_cutlass_02_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_03_a",
+    "LocalizedName": "(PLACEHOLDER) Cutlass 03 A",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_03_a.wpn_cutlass_03_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_03_a_IconInv.wpn_cutlass_03_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_03_b",
+    "LocalizedName": "(PLACEHOLDER) Cutlass 03 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_03_b.wpn_cutlass_03_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_03_b_IconInv.wpn_cutlass_03_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_03_c",
+    "LocalizedName": "(PLACEHOLDER) Cutlass 03 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_03_c.wpn_cutlass_03_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_03_c_IconInv.wpn_cutlass_03_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_anc_01_a",
+    "LocalizedName": "Ancient Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_anc_01_a.wpn_cutlass_anc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_anc_01_a_IconInv.wpn_cutlass_anc_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_arn_01_e_v01",
+    "LocalizedName": "Triumphant Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Companies/cmp_cutlass_arn_01_e.cmp_cutlass_arn_01_e",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_arn_01_e_v01.wpn_cutlass_arn_01_e_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_arn_01_e_v01_IconInv.wpn_cutlass_arn_01_e_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_arn_azr_01_a",
+    "LocalizedName": "Azure Scout Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_arn_azr_01_a.wpn_cutlass_arn_azr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_arn_azr_01_a_IconInv.wpn_cutlass_arn_azr_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_arn_jak_01_a",
+    "LocalizedName": "Flaming Jackal Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_arn_jak_01_a.wpn_cutlass_arn_jak_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_arn_jak_01_a_IconInv.wpn_cutlass_arn_jak_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_arn_jak_01_a_v02",
+    "LocalizedName": "Golden Chaser Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_arn_jak_01_a.wpn_cutlass_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_cutlass_arn_gch_01_a.wpn_cutlass_arn_gch_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_arn_jak_01_a_v02_IconInv.wpn_cutlass_arn_jak_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_arn_jak_01_a_v03",
+    "LocalizedName": "Lucky Rover Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_arn_jak_01_a.wpn_cutlass_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_cutlass_arn_rov_01_a.wpn_cutlass_arn_rov_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_arn_jak_01_a_v03_IconInv.wpn_cutlass_arn_jak_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_arn_jak_01_a_v04",
+    "LocalizedName": "Regal Hound Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_arn_jak_01_a.wpn_cutlass_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_cutlass_arnrho_01_a.wpn_cutlass_arnrho_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_arn_jak_01_a_v04_IconInv.wpn_cutlass_arn_jak_01_a_v04_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_arn_jak_01_a_v05",
+    "LocalizedName": "Good Boy Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_arn_jak_01_a.wpn_cutlass_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_cutlass_arnboy_01_a.wpn_cutlass_arnboy_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_arnboy_01_a_IconInv.wpn_cutlass_arnboy_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_arn_jak_01_a_v06",
+    "LocalizedName": "Midnight Prowler Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_arn_jak_01_a.wpn_cutlass_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_cutlass_arnmnp_01_a.wpn_cutlass_arnmnp_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_arn_jak_01_a_v06_IconInv.wpn_cutlass_arn_jak_01_a_v06_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_arn_luc_01_a",
+    "LocalizedName": "Lucky Hand Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_arn_luc_01_a.wpn_cutlass_arn_luc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_arn_luc_01_a_IconInv.wpn_cutlass_arn_luc_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ash_01_a",
+    "LocalizedName": "Cutlass of the Ashen Dragon",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ash_01_a.wpn_cutlass_ash_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ash_01_a_IconInv.wpn_cutlass_ash_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_aws_01_a",
+    "LocalizedName": "Cartographer Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_aws_01_a.wpn_cutlass_aws_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_aws_01_a_IconInv.wpn_cutlass_aws_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ban_01_a",
+    "LocalizedName": "Cronch Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ban_01_a.wpn_cutlass_ban_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ban_01_a_IconInv.wpn_cutlass_ban_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bcr_01_a",
+    "LocalizedName": "Bonechiller Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bcr_01_a.wpn_cutlass_bcr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bcr_01_a_IconInv.wpn_cutlass_bcr_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bdg_01_a",
+    "LocalizedName": "Black Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bdg_01_a.wpn_cutlass_bdg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bdg_01_a_IconInv.wpn_cutlass_bdg_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bdg_01_a_v01",
+    "LocalizedName": "Ruby Viper Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bdg_01_a.wpn_cutlass_bdg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_bdg_01_a_v01.wpn_cutlass_bdg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bdg_01_a_v01_IconInv.wpn_cutlass_bdg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bdg_01_a_v02",
+    "LocalizedName": "Cobalt Kestrel Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bdg_01_a.wpn_cutlass_bdg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_bdg_01_a_v02.wpn_cutlass_bdg_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bdg_01_a_v02_IconInv.wpn_cutlass_bdg_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bhu_01_a",
+    "LocalizedName": "Boarhunter Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bhu_01_a.wpn_cutlass_bhu_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bhu_01_a_IconInv.wpn_cutlass_bhu_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bic_01_a",
+    "LocalizedName": "Tundra Wanderer Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bic_01_a.wpn_cutlass_bic_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bic_01_a_IconInv.wpn_cutlass_bic_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bik_01_a",
+    "LocalizedName": "Islehopper Outlaw Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bik_01_a.wpn_cutlass_bik_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bik_01_a_IconInv.wpn_cutlass_bik_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bik_01_a_v02",
+    "LocalizedName": "Stone Islehopper Outlaw Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bik_01_a.wpn_cutlass_bik_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_bik_01_a_v02.wpn_cutlass_bik_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bik_01_a_v02_IconInv.wpn_cutlass_bik_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_blb_01_a",
+    "LocalizedName": "Dark Warsmith Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_blb_01_a.wpn_cutlass_blb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_blb_01_a_IconInv.wpn_cutlass_blb_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_blb_01_a_v02",
+    "LocalizedName": "Dire Dark Warsmith Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_blb_01_a.wpn_cutlass_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_blb_01_a_v02.wpn_cutlass_blb_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_blb_01_a_v02_IconInv.wpn_cutlass_blb_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_blb_01_a_v03",
+    "LocalizedName": "Damned Dark Warsmith Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_blb_01_a.wpn_cutlass_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_blb_01_a_v03.wpn_cutlass_blb_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_blb_01_a_v03_IconInv.wpn_cutlass_blb_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ble_01_a",
+    "LocalizedName": "Alter Ego Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ble_01_a.wpn_cutlass_ble_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ble_01_a_IconInv.wpn_cutlass_ble_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_blk_01_a",
+    "LocalizedName": "Forsaken Ashes Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_blk_01_a.wpn_cutlass_blk_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_blk_01_a_IconInv.wpn_cutlass_blk_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_blk_01_a_v01",
+    "LocalizedName": "Scorched Forsaken Ashes Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_blk_01_a.wpn_cutlass_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_blk_01_a_v01.wpn_cutlass_blk_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_blk_01_a_v01_IconInv.wpn_cutlass_blk_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_blk_01_a_v02",
+    "LocalizedName": "Seared Forsaken Ashes Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_blk_01_a.wpn_cutlass_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_blk_01_a_v02.wpn_cutlass_blk_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_blk_01_a_v02_IconInv.wpn_cutlass_blk_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bns_01_a",
+    "LocalizedName": "Bleakheart Banshee Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bns_01_a.wpn_cutlass_bns_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bns_01_a_IconInv.wpn_cutlass_bns_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_brg_01_a",
+    "LocalizedName": "Briggsy's Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_brg_01_a.wpn_cutlass_brg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_brg_01_a_IconInv.wpn_cutlass_brg_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bri_01_a",
+    "LocalizedName": "Cursed Adventurer Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bri_01_a.wpn_cutlass_bri_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bri_01_a_IconInv.wpn_cutlass_bri_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_bwy_01_a",
+    "LocalizedName": "Spirit of Blackwyche Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_bwy_01_a.wpn_cutlass_bwy_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_bwy_01_a_IconInv.wpn_cutlass_bwy_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cde_01_a",
+    "LocalizedName": "LeChuck's Legacy Cutlass",
+    "ModelPath": "",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cde_01_a_IconInv.wpn_cutlass_cde_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cel_01_a",
+    "LocalizedName": "Lodestar Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_cel_01_a.wpn_cutlass_cel_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cel_01_a_IconInv.wpn_cutlass_cel_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cel_01_b",
+    "LocalizedName": "Cardinal Lodestar Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_cel_01_b.wpn_cutlass_cel_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cel_01_b_IconInv.wpn_cutlass_cel_01_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_chi_01_a",
+    "LocalizedName": "Fates of Fortune Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_chi_01_a.wpn_cutlass_chi_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_chi_01_a_IconInv.wpn_cutlass_chi_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cmr_01_a",
+    "LocalizedName": "Checkmate Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_cmr_01_a.wpn_cutlass_cmr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cmr_01_a_IconInv.wpn_cutlass_cmr_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_col_01_a",
+    "LocalizedName": "Frostbite Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_col_01_a.wpn_cutlass_col_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_col_01_a_IconInv.wpn_cutlass_col_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cor_01_a",
+    "LocalizedName": "Dashing Duellist Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_cor_01_a.wpn_cutlass_cor_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cor_01_a_IconInv.wpn_cutlass_cor_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cou_01_a",
+    "LocalizedName": "Cutlass of Courage",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_cou_01_a.wpn_cutlass_cou_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cou_01_a_IconInv.wpn_cutlass_cou_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cra_01_a",
+    "LocalizedName": "Ocean Crawler Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_cra_01_a.wpn_cutlass_cra_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cra_01_a_IconInv.wpn_cutlass_cra_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cra_01_a_v01",
+    "LocalizedName": "Azure Ocean Crawler Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_cra_01_a.wpn_cutlass_cra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_cra_01_a_v01.wpn_cutlass_cra_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cra_01_a_v01_IconInv.wpn_cutlass_cra_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cra_01_a_v02",
+    "LocalizedName": "Deep Ocean Crawler Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_cra_01_a.wpn_cutlass_cra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_cra_01_a_v02.wpn_cutlass_cra_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cra_01_a_v02_IconInv.wpn_cutlass_cra_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cra_01_a_v03",
+    "LocalizedName": "Emerald Ocean Crawler Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/Seasons/wpn_cutlass_cra_01_a_v03.wpn_cutlass_cra_01_a_v03",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cra_01_a_v03_IconInv.wpn_cutlass_cra_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_cre_01_a",
+    "LocalizedName": "Gilded Phoenix Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_cre_01_a.wpn_cutlass_cre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_cre_01_a_IconInv.wpn_cutlass_cre_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_crv_01_a",
+    "LocalizedName": "Carpenter’s Cutlass ",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_crv_01_a.wpn_cutlass_crv_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_crv_01_a_IconInv.wpn_cutlass_crv_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_crv_01_a_v01",
+    "LocalizedName": "Ironwood Carpenter’s Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_crv_01_a.wpn_cutlass_crv_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_crv_01_a_v01.wpn_cutlass_crv_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_crv_01_a_v01_IconInv.wpn_cutlass_crv_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_crv_01_a_v02",
+    "LocalizedName": "Stonebark Carpenter’s Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_crv_01_a.wpn_cutlass_crv_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_crv_01_a_v02.wpn_cutlass_crv_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_crv_01_a_v02_IconInv.wpn_cutlass_crv_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ctg_01_a",
+    "LocalizedName": "Shoreline Scouts Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ctg_01_a.wpn_cutlass_ctg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ctg_01_a_IconInv.wpn_cutlass_ctg_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_dbn_01_a",
+    "LocalizedName": "Doubloon Hoarder Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_dbn_01_a.wpn_cutlass_dbn_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_dbn_01_a_IconInv.wpn_cutlass_dbn_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_dco_01_a",
+    "LocalizedName": "Dark Skies Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_dco_01_a.wpn_cutlass_dco_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_dco_01_a_IconInv.wpn_cutlass_dco_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_dde_01_a",
+    "LocalizedName": "Wrecker Wrangler Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_dde_01_a.wpn_cutlass_dde_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_dde_01_a_IconInv.wpn_cutlass_dde_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ddf_01_a",
+    "LocalizedName": "Pirate Pugilist Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ddf_01_a.wpn_cutlass_ddf_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ddf_01_a_IconInv.wpn_cutlass_ddf_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_eas_01_a",
+    "LocalizedName": "Eastern Winds Jade Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_eas_01_a.wpn_cutlass_eas_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_eas_01_a_IconInv.wpn_cutlass_eas_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_eas_01_a_v01",
+    "LocalizedName": "Eastern Winds Sapphire Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_eas_01_a.wpn_cutlass_eas_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_eas_01_a_v01.wpn_cutlass_eas_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_eas_01_a_v01_IconInv.wpn_cutlass_eas_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_eas_01_a_v02",
+    "LocalizedName": "Eastern Winds Ruby Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_eas_01_a.wpn_cutlass_eas_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_eas_01_a_v02.wpn_cutlass_eas_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_eas_01_a_v02_IconInv.wpn_cutlass_eas_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ecp_01_a",
+    "LocalizedName": "Eclipse Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ecp_01_a.wpn_cutlass_ecp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ecp_01_a_IconInv.wpn_cutlass_ecp_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_elb_01_a",
+    "LocalizedName": "Royal Sovereign Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_elb_01_a.wpn_cutlass_elb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_elb_01_a_IconInv.wpn_cutlass_elb_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_elb_01_a_v01",
+    "LocalizedName": "Imperial Sovereign Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_elb_01_a.wpn_cutlass_elb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_elb_01_a_v01.wpn_cutlass_elb_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_elb_01_a_v01_IconInv.wpn_cutlass_elb_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_elb_01_a_v02",
+    "LocalizedName": "Sovereign Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_elb_01_a.wpn_cutlass_elb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_elb_01_a_v02.wpn_cutlass_elb_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_elb_01_a_v02_IconInv.wpn_cutlass_elb_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_elb_01_a_v03",
+    "LocalizedName": "Ruby Stinger Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_elb_01_a.wpn_cutlass_elb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_elb_01_a_v03.wpn_cutlass_elb_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_elb_01_a_v03_IconInv.wpn_cutlass_elb_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_elb_01_b",
+    "LocalizedName": "Royal Sovereign Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_elb_01_b.wpn_cutlass_elb_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_elb_01_b_IconInv.wpn_cutlass_elb_01_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_elb_01_c",
+    "LocalizedName": "Imperial Sovereign Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_elb_01_c.wpn_cutlass_elb_01_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_elb_01_c_IconInv.wpn_cutlass_elb_01_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_eri_01_a",
+    "LocalizedName": "Lightbearer Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_eri_01_a.wpn_cutlass_eri_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_eri_01_a_IconInv.wpn_cutlass_eri_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_evp_01_a",
+    "LocalizedName": "Mad Monkey Cutlass",
+    "ModelPath": "",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_evp_01_a_IconInv.wpn_cutlass_evp_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_fhu_01_a",
+    "LocalizedName": "Prehistoric Plunderer Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_fhu_01_a.wpn_cutlass_fhu_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_fhu_01_a_IconInv.wpn_cutlass_fhu_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_flh_01_a",
+    "LocalizedName": "Flameheart's Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_flh_01_a.wpn_cutlass_flh_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_flh_01_a_IconInv.wpn_cutlass_flh_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_frb_01_a",
+    "LocalizedName": "Dark Adventurers Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_frb_01_a.wpn_cutlass_frb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_frb_01_a_IconInv.wpn_cutlass_frb_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_fym_01_a",
+    "LocalizedName": "Ferryman Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_fym_01_a.wpn_cutlass_fym_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_fym_01_a_IconInv.wpn_cutlass_fym_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_gdl_01_a",
+    "LocalizedName": "Gold Leaf Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_gdl_01_a.wpn_cutlass_gdl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_gdl_01_a_IconInv.wpn_cutlass_gdl_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_gho_01_a",
+    "LocalizedName": "Ghost Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_gho_01_a.wpn_cutlass_gho_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_gho_01_a_IconInv.wpn_cutlass_gho_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_gho_01_a_v01",
+    "LocalizedName": "Guardian Ghost Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_gho_01_a.wpn_cutlass_gho_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_gho_01_a_v01.wpn_cutlass_gho_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_gho_01_a_v01_IconInv.wpn_cutlass_gho_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_gho_01_a_v03",
+    "LocalizedName": "Legendary Spirit Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_gho_01_a.wpn_cutlass_gho_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Seasons/wpn_cutlass_gho_01_a_v03.wpn_cutlass_gho_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_gho_01_a_v03_IconInv.wpn_cutlass_gho_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_gkg_01_a",
+    "LocalizedName": "King's Ransom Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_gkg_01_a.wpn_cutlass_gkg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_gkg_01_a_IconInv.wpn_cutlass_gkg_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_gkg_01_a_v01",
+    "LocalizedName": "False King's Ransom Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_gkg_01_a.wpn_cutlass_gkg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_gkg_01_a_v01.wpn_cutlass_gkg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_gkg_01_a_v01_IconInv.wpn_cutlass_gkg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_gla_01_a",
+    "LocalizedName": "Graveyard Gladiator Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_gla_01_a.wpn_cutlass_gla_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_gla_01_a_IconInv.wpn_cutlass_gla_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_gld_01_a",
+    "LocalizedName": "Gold Hoarders Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_gld_01_a.wpn_cutlass_gld_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_gld_01_a_IconInv.wpn_cutlass_gld_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_gld_ghw_01_a",
+    "LocalizedName": "Tribute Peak Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_gld_ghw_01_a.wpn_cutlass_gld_ghw_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_gld_ghw_01_a_IconInv.wpn_cutlass_gld_ghw_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_gnl_01_a",
+    "LocalizedName": "Golden Nile Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_gnl_01_a.wpn_cutlass_gnl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_gnl_01_a_IconInv.wpn_cutlass_gnl_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_grd_01_a",
+    "LocalizedName": "Bosun Brewmaster Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_grd_01_a.wpn_cutlass_grd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_grd_01_a_IconInv.wpn_cutlass_grd_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_grm_01_a",
+    "LocalizedName": "Inner Sanctum Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_grm_01_a.wpn_cutlass_grm_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_grm_01_a_IconInv.wpn_cutlass_grm_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_hal_01_a",
+    "LocalizedName": "Soulflame Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_hal_01_a.wpn_cutlass_hal_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_hal_01_a_IconInv.wpn_cutlass_hal_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_hlo_02_a",
+    "LocalizedName": "Infinite Depths Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_hlo_02_a.wpn_cutlass_hlo_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_hlo_02_a_IconInv.wpn_cutlass_hlo_02_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_hnt_01_a",
+    "LocalizedName": "Living Depths Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_hnt_01_a.wpn_cutlass_hnt_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_hnt_01_a_IconInv.wpn_cutlass_hnt_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_hwm_01_a",
+    "LocalizedName": "Hunter Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_hwm_01_a.wpn_cutlass_hwm_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_hwm_01_a_IconInv.wpn_cutlass_hwm_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_hwm_01_a_v01",
+    "LocalizedName": "Dawn Hunter Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_hwm_01_a.wpn_cutlass_hwm_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_hwm_01_a_v01.wpn_cutlass_hwm_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_hwm_01_a_v01_IconInv.wpn_cutlass_hwm_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_hwm_01_a_v02",
+    "LocalizedName": "Twilight Hunter Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_hwm_01_a.wpn_cutlass_hwm_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_hwm_01_a_v02.wpn_cutlass_hwm_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_hwm_01_a_v02_IconInv.wpn_cutlass_hwm_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_hwm_02_a",
+    "LocalizedName": "Meridian Hunter Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_hwm_02_a.wpn_cutlass_hwm_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_hwm_02_a_IconInv.wpn_cutlass_hwm_02_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ice_01_a",
+    "LocalizedName": "Frozen Horizon Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ice_01_a.wpn_cutlass_ice_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ice_01_a_IconInv.wpn_cutlass_ice_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ild_01_a",
+    "LocalizedName": "Beachcomber's Bounty Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ild_01_a.wpn_cutlass_ild_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ild_01_a_IconInv.wpn_cutlass_ild_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_irt_01_a",
+    "LocalizedName": "Iron Turtle Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_irt_01_a.wpn_cutlass_irt_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_irt_01_a_IconInv.wpn_cutlass_irt_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ivo_01_a",
+    "LocalizedName": "Cultured Aristocrat Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ivo_01_a.wpn_cutlass_ivo_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ivo_01_a_IconInv.wpn_cutlass_ivo_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ivo_01_a_v02",
+    "LocalizedName": "Aristocrat Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ivo_01_a.wpn_cutlass_ivo_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_ivo_01_a_v02.wpn_cutlass_ivo_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ivo_01_a_v02_IconInv.wpn_cutlass_ivo_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_jlf_01_a",
+    "LocalizedName": "Sting Tide Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_jlf_01_a.wpn_cutlass_jlf_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_jlf_01_a_IconInv.wpn_cutlass_jlf_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_jlr_01_a",
+    "LocalizedName": "Jailor's Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_jlr_01_a.wpn_cutlass_jlr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_jlr_01_a_IconInv.wpn_cutlass_jlr_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_jms_01_a",
+    "LocalizedName": "Deadlock Jailer Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_jms_01_a.wpn_cutlass_jms_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_jms_01_a_IconInv.wpn_cutlass_jms_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_jst_01_a",
+    "LocalizedName": "[PH] Dark Jester Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_jst_01_a.wpn_cutlass_jst_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_jst_01_a_IconInv.wpn_cutlass_jst_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_kil_01_a",
+    "LocalizedName": "Cutthroat Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_kil_01_a.wpn_cutlass_kil_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_kil_01_a_IconInv.wpn_cutlass_kil_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_klw_01_a",
+    "LocalizedName": "Killer Whale Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_klw_01_a.wpn_cutlass_klw_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_klw_01_a_IconInv.wpn_cutlass_klw_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_kra_01_a",
+    "LocalizedName": "Kraken Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_kra_01_a.wpn_cutlass_kra_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_kra_01_a_IconInv.wpn_cutlass_kra_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_kra_01_a_v01",
+    "LocalizedName": "Venomous Kraken Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_kra_01_a.wpn_cutlass_kra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_kra_01_a_v01.wpn_cutlass_kra_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_kra_01_a_v01_IconInv.wpn_cutlass_kra_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_kra_01_a_v02",
+    "LocalizedName": "Inky Kraken Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_kra_01_a.wpn_cutlass_kra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_kra_01_a_v02.wpn_cutlass_kra_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_kra_01_a_v02_IconInv.wpn_cutlass_kra_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_kri_01_a",
+    "LocalizedName": "Skin Scriber Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_kri_01_a.wpn_cutlass_kri_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_kri_01_a_IconInv.wpn_cutlass_kri_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_leg_01_a",
+    "LocalizedName": "Legendary Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_leg_01_a.wpn_cutlass_leg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_leg_01_a_IconInv.wpn_cutlass_leg_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_leg_01_a_v01",
+    "LocalizedName": "Legendary Fortune Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_leg_01_a.wpn_cutlass_leg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_cutlass_leg_01_a_v01.wpn_cutlass_leg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_leg_01_a_v01_IconInv.wpn_cutlass_leg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_lfs_01_a",
+    "LocalizedName": "Lionfish Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_lfs_01_a.wpn_cutlass_lfs_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_lfs_01_a_IconInv.wpn_cutlass_lfs_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_lmp_01_a",
+    "LocalizedName": "Lamplighter Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_lmp_01_a.wpn_cutlass_lmp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_lmp_01_a_IconInv.wpn_cutlass_lmp_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_lun_01_a",
+    "LocalizedName": "Lunar Festival Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_lun_01_a.wpn_cutlass_lun_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_lun_01_a_IconInv.wpn_cutlass_lun_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_maidenvoyage_smp_01_a",
+    "LocalizedName": "Sailor Cutlass",
+    "ModelPath": "",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_smp_01_a_IconInv.wpn_cutlass_smp_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_mdu_01_a",
+    "LocalizedName": "Gorgon Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_mdu_01_a.wpn_cutlass_mdu_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_mdu_01_a_IconInv.wpn_cutlass_mdu_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_mnt_01_a",
+    "LocalizedName": "Labyrinth Looter Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_mnt_01_a.wpn_cutlass_mnt_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_mnt_01_a_IconInv.wpn_cutlass_mnt_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_mrh_01_a",
+    "LocalizedName": "Merchant Alliance Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_mrh_01_a.wpn_cutlass_mrh_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_mrh_01_a_IconInv.wpn_cutlass_mrh_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_mrh_gmu_01_a",
+    "LocalizedName": "Merchant Ambassador Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_mrh_gmu_01_a.wpn_cutlass_mrh_gmu_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_mrh_gmu_01_a_IconInv.wpn_cutlass_mrh_gmu_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_nhn_01_a",
+    "LocalizedName": "Silver Sepulchre Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_nhn_01_a.wpn_cutlass_nhn_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_nhn_01_a_IconInv.wpn_cutlass_nhn_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_nhn_01_a_v01",
+    "LocalizedName": "Sunlit Sepulchre Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_nhn_01_a.wpn_cutlass_nhn_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_nhn_01_a_v01.wpn_cutlass_nhn_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_nhn_01_a_v01_IconInv.wpn_cutlass_nhn_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_oos_01_a",
+    "LocalizedName": "Order of Souls Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_oos_01_a.wpn_cutlass_oos_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_oos_01_a_IconInv.wpn_cutlass_oos_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_oos_dre_01_a",
+    "LocalizedName": "Relic of Darkness Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_oos_dre_01_a.wpn_cutlass_oos_dre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_oos_dre_01_a_IconInv.wpn_cutlass_oos_dre_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_owl_01_a",
+    "LocalizedName": "Soaring Oracle Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_owl_01_a.wpn_cutlass_owl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_owl_01_a_IconInv.wpn_cutlass_owl_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_par_01_a",
+    "LocalizedName": "Parrot Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_par_01_a.wpn_cutlass_par_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_par_01_a_IconInv.wpn_cutlass_par_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_par_01_a_v01",
+    "LocalizedName": "Sunshine Parrot Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_par_01_a.wpn_cutlass_par_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_par_01_a_v01.wpn_cutlass_par_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_par_01_a_v01_IconInv.wpn_cutlass_par_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_par_01_a_v02",
+    "LocalizedName": "Nightshine Parrot Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_par_01_a.wpn_cutlass_par_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_par_01_a_v02.wpn_cutlass_par_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_par_01_a_v02_IconInv.wpn_cutlass_par_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_par_01_a_v03",
+    "LocalizedName": "Accomplished Parrot Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_par_01_a.wpn_cutlass_par_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_par_01_a_v03.wpn_cutlass_par_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_par_01_a_v03_IconInv.wpn_cutlass_par_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pin_01_a",
+    "LocalizedName": "Paradise Garden Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pin_01_a.wpn_cutlass_pin_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pin_01_a_IconInv.wpn_cutlass_pin_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pio_01_a",
+    "LocalizedName": "Silver Blade Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pio_01_a.wpn_cutlass_pio_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pio_01_a_IconInv.wpn_cutlass_pio_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pio_01_a_v01",
+    "LocalizedName": "Sapphire Blade Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pio_01_a.wpn_cutlass_pio_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_pio_01_a_v01.wpn_cutlass_pio_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pio_01_a_v01_IconInv.wpn_cutlass_pio_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_plg_01_a",
+    "LocalizedName": "Sawbones Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_plg_01_a.wpn_cutlass_plg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_plg_01_a_IconInv.wpn_cutlass_plg_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_plt_01_a",
+    "LocalizedName": "Mandrake Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_plt_01_a.wpn_cutlass_plt_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_plt_01_a_IconInv.wpn_cutlass_plt_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pol_01_a",
+    "LocalizedName": "Admiral Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pol_01_a.wpn_cutlass_pol_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pol_01_a_IconInv.wpn_cutlass_pol_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pol_01_a_v01",
+    "LocalizedName": "Ceremonial Admiral Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pol_01_a.wpn_cutlass_pol_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_pol_01_a_v01.wpn_cutlass_pol_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pol_01_a_v01_IconInv.wpn_cutlass_pol_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pol_01_a_v02",
+    "LocalizedName": "Grand Admiral Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pol_01_a.wpn_cutlass_pol_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_pol_01_a_v02.wpn_cutlass_pol_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pol_01_a_v02_IconInv.wpn_cutlass_pol_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pol_01_b",
+    "LocalizedName": "Ceremonial Admiral Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pol_01_b.wpn_cutlass_pol_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pol_01_b_IconInv.wpn_cutlass_pol_01_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pol_01_c",
+    "LocalizedName": "Grand Admiral Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pol_01_c.wpn_cutlass_pol_01_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pol_01_c_IconInv.wpn_cutlass_pol_01_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_prm_xms_01_a",
+    "LocalizedName": "Festival of Giving Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_prm_xms_01_a.wpn_cutlass_prm_xms_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_prm_xms_01_a_IconInv.wpn_cutlass_prm_xms_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pty_01_a",
+    "LocalizedName": "Party Boat Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pty_01_a.wpn_cutlass_pty_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pty_01_a_IconInv.wpn_cutlass_pty_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pum_01_a",
+    "LocalizedName": "Jack O' Looter Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pum_01_a.wpn_cutlass_pum_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pum_01_a_IconInv.wpn_cutlass_pum_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_pyr_01_a",
+    "LocalizedName": "Barrel Bombardier Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_pyr_01_a.wpn_cutlass_pyr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_pyr_01_a_IconInv.wpn_cutlass_pyr_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_rea_01_a",
+    "LocalizedName": "Servant of the Flame Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_rea_01_a.wpn_cutlass_rea_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_rea_01_a_IconInv.wpn_cutlass_rea_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_rea_mys_01_a",
+    "LocalizedName": "Masked Renegade Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_rea_mys_01_a.wpn_cutlass_rea_mys_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_rea_mys_01_a_IconInv.wpn_cutlass_rea_mys_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_roc_01_a",
+    "LocalizedName": "Rococo Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_roc_01_a.wpn_cutlass_roc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_roc_01_a_IconInv.wpn_cutlass_roc_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ros_01_a",
+    "LocalizedName": "Wild Rose Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ros_01_a.wpn_cutlass_ros_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ros_01_a_IconInv.wpn_cutlass_ros_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ros_01_a_v01",
+    "LocalizedName": "Thriving Wild Rose Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ros_01_a.wpn_cutlass_ros_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_ros_01_a_v01.wpn_cutlass_ros_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ros_01_a_v01_IconInv.wpn_cutlass_ros_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_ros_01_a_v02",
+    "LocalizedName": "Wild Rose v02 Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_ros_01_a.wpn_cutlass_ros_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_ros_01_a_v02.wpn_cutlass_ros_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_ros_01_a_v02_IconInv.wpn_cutlass_ros_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_roy_01_a",
+    "LocalizedName": "Regal Fortune Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_roy_01_a.wpn_cutlass_roy_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_roy_01_a_IconInv.wpn_cutlass_roy_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_rpr_01_a_v01",
+    "LocalizedName": "Legendary Spirit Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_rpr_01_a.wpn_cutlass_rpr_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_rpr_01_a_V01.wpn_cutlass_rpr_01_a_V01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_rpr_01_a_V01_IconInv.wpn_cutlass_rpr_01_a_V01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_rpr_02_a",
+    "LocalizedName": "Reaper's Bones Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_rpr_02_a.wpn_cutlass_rpr_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_rpr_02_a_IconInv.wpn_cutlass_rpr_02_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_rre_01_a",
+    "LocalizedName": "Riptide Rodeo Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_rre_01_a.wpn_cutlass_rre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_rre_01_a_IconInv.wpn_cutlass_rre_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_rrv_01_a",
+    "LocalizedName": "Royal Revenge Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_rrv_01_a.wpn_cutlass_rrv_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_rrv_01_a_IconInv.wpn_cutlass_rrv_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_rvn_01_a",
+    "LocalizedName": "Ravenwood Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_rvn_01_a.wpn_cutlass_rvn_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_rvn_01_a_IconInv.wpn_cutlass_rvn_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_s13_01_a",
+    "LocalizedName": "Scaly Skeleton Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_s13_01_a.wpn_cutlass_s13_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_s13_01_a_IconInv.wpn_cutlass_s13_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_s15_01_a",
+    "LocalizedName": "Steely Hammerhead Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_s15_01_a.wpn_cutlass_s15_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_s15_01_a_IconInv.wpn_cutlass_s15_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_s18_01_a",
+    "LocalizedName": "Creepy Crawlers Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_s18_01_a.wpn_cutlass_s18_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_s18_01_a_IconInv.wpn_cutlass_s18_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_s19_01_a",
+    "LocalizedName": "Warring Seas Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_s19_01_a.wpn_cutlass_s19_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_s19_01_a_IconInv.wpn_cutlass_s19_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_s19_02_a",
+    "LocalizedName": "Scourge of the Sirens Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_s19_02_a.wpn_cutlass_s19_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_s19_02_a_IconInv.wpn_cutlass_s19_02_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_s20_01_a",
+    "LocalizedName": "Greed's Reach Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_s20_01_a.wpn_cutlass_s20_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_cutlass_s20_01_a.wpn_cutlass_s20_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_s20_01_a_IconInv.wpn_cutlass_s20_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_s6_01_a",
+    "LocalizedName": "Stranger's Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_s6_01_a.wpn_cutlass_s6_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_s6_01_a_IconInv.wpn_cutlass_s6_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_s7_01_a",
+    "LocalizedName": "Merrick's Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_s7_01_a.wpn_cutlass_s7_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_s7_01_a_IconInv.wpn_cutlass_s7_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_s9_01_a",
+    "LocalizedName": "Chef's Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_s9_01_a.wpn_cutlass_s9_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_s9_01_a_IconInv.wpn_cutlass_s9_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_sab_01_a",
+    "LocalizedName": "Night Wulf Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_sab_01_a.wpn_cutlass_sab_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_sab_01_a_IconInv.wpn_cutlass_sab_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_sab_01_a_v01",
+    "LocalizedName": "Lone Night Wulf Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_sab_01_a.wpn_cutlass_sab_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_sab_01_a_v01.wpn_cutlass_sab_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_sab_01_a_v01_IconInv.wpn_cutlass_sab_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_sak_01_a",
+    "LocalizedName": "Spring Blossom Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_sak_01_a.wpn_cutlass_sak_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_sak_01_a_IconInv.wpn_cutlass_sak_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_sdr_01_a",
+    "LocalizedName": "Sea Serpent Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_sdr_01_a.wpn_cutlass_sdr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_sdr_01_a_IconInv.wpn_cutlass_sdr_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_sfl_01_a",
+    "LocalizedName": "Scene Stealer Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_sfl_01_a.wpn_cutlass_sfl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_sfl_01_a_IconInv.wpn_cutlass_sfl_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_shd_01_a",
+    "LocalizedName": "Bilge Rat Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_shd_01_a.wpn_cutlass_shd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_shd_01_a_IconInv.wpn_cutlass_shd_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_shd_01_a_v01",
+    "LocalizedName": "Castaway Bilge Rat Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_shd_01_a.wpn_cutlass_shd_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_shd_01_a_v01.wpn_cutlass_shd_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_shd_01_a_v01_IconInv.wpn_cutlass_shd_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_shd_01_a_v02",
+    "LocalizedName": "Scurvy Bilge Rat Cutlass ",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_shd_01_a.wpn_cutlass_shd_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_shd_01_a_v02.wpn_cutlass_shd_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_shd_01_a_v02_IconInv.wpn_cutlass_shd_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_shd_01_b",
+    "LocalizedName": "(PLACEHOLDER) SHD Cutlass 01 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_shd_01_b.wpn_cutlass_shd_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_shd_01_b_IconInv.wpn_cutlass_shd_01_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_shd_01_c",
+    "LocalizedName": "(PLACEHOLDER) SHD Cutlass 01 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_shd_01_c.wpn_cutlass_shd_01_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_shd_01_c_IconInv.wpn_cutlass_shd_01_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_shs_01_a",
+    "LocalizedName": "Radiant Comet Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_shs_01_a.wpn_cutlass_shs_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_shs_01_a_IconInv.wpn_cutlass_shs_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_skl_01_a",
+    "LocalizedName": "Bone Crusher Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_skl_01_a.wpn_cutlass_skl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_skl_01_a_IconInv.wpn_cutlass_skl_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_skl_01_a_v01",
+    "LocalizedName": "Fearless Bone Crusher Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_skl_01_a.wpn_cutlass_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_skl_01_a_v01.wpn_cutlass_skl_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_skl_01_a_v01_IconInv.wpn_cutlass_skl_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_skl_01_a_v02",
+    "LocalizedName": "Bone Crusher Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_skl_01_a.wpn_cutlass_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_skl_01_a_v02.wpn_cutlass_skl_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_skl_01_a_v02_IconInv.wpn_cutlass_skl_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_skl_01_a_v03",
+    "LocalizedName": "Obsidian Bone Crusher Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_skl_01_a.wpn_cutlass_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_skl_01_a_v03.wpn_cutlass_skl_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_skl_01_b_IconInv.wpn_cutlass_skl_01_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_slc_01_a",
+    "LocalizedName": "[PH] Silver Coin Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_slc_01_a.wpn_cutlass_slc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_slc_01_a_IconInv.wpn_cutlass_slc_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_smc_01_a",
+    "LocalizedName": "Stormfish Chaser Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_smc_01_a.wpn_cutlass_smc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_smc_01_a_IconInv.wpn_cutlass_smc_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_smp_01_a",
+    "LocalizedName": "Sailor Cutlass",
+    "ModelPath": "",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_smp_01_a_IconInv.wpn_cutlass_smp_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_smp_01_a_v03",
+    "LocalizedName": "Cutlass of the Damned",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_smp_01_a.wpn_cutlass_smp_01_a",
+    "MaterialPath": "/Game/Materials/Instances/Ghosts/M_shroud_wieldable.M_shroud_wieldable",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_smp_01_a_v03_IconInv.wpn_cutlass_smp_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_snd_01_a",
+    "LocalizedName": "Dreamers' Dust Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_snd_01_a.wpn_cutlass_snd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_snd_01_a_IconInv.wpn_cutlass_snd_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_sos_01_a",
+    "LocalizedName": "Sea of Sands Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_sos_01_a.wpn_cutlass_sos_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_sos_01_a_IconInv.wpn_cutlass_sos_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_stl_01_a",
+    "LocalizedName": "Shadow Tide Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_stl_01_a.wpn_cutlass_stl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_stl_01_a_IconInv.wpn_cutlass_stl_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_tnk_01_a",
+    "LocalizedName": "Rogue Tinkerer Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_tnk_01_a.wpn_cutlass_tnk_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_tnk_01_a_IconInv.wpn_cutlass_tnk_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_tor_01_a",
+    "LocalizedName": "Dynasty of the Deep Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_tor_01_a.wpn_cutlass_tor_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_tor_01_a_IconInv.wpn_cutlass_tor_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_tpd_01_a",
+    "LocalizedName": "Cerulean Sheen Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_tpd_01_a.wpn_cutlass_tpd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_tpd_01_a_IconInv.wpn_cutlass_tpd_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_tvs_01_a",
+    "LocalizedName": "Indigo Tides Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_tvs_01_a.wpn_cutlass_tvs_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_tvs_01_a_IconInv.wpn_cutlass_tvs_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_und_01_a",
+    "LocalizedName": "Cutlass of The Wailing Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_und_01_a.wpn_cutlass_und_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_und_01_a_IconInv.wpn_cutlass_und_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_und_01_a_v01",
+    "LocalizedName": "Cutlass of the Bristling Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_und_01_a.wpn_cutlass_und_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_und_01_a_v01.wpn_cutlass_und_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_und_01_a_v01_IconInv.wpn_cutlass_und_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_und_01_a_v02",
+    "LocalizedName": "Cutlass of the Silent Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_und_01_a.wpn_cutlass_und_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_und_01_a_v02.wpn_cutlass_und_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_und_01_a_v02_IconInv.wpn_cutlass_und_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_val_01_a",
+    "LocalizedName": "Reaper's Heart Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_val_01_a.wpn_cutlass_val_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_val_01_a_IconInv.wpn_cutlass_val_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_vmp_01_a",
+    "LocalizedName": "Crimson Crypt Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_vmp_01_a.wpn_cutlass_vmp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_vmp_01_a_IconInv.wpn_cutlass_vmp_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_wih_01_a",
+    "LocalizedName": "Coral Coven Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_wih_01_a.wpn_cutlass_wih_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_wih_01_a_IconInv.wpn_cutlass_wih_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_win_01_a",
+    "LocalizedName": "Shining Pegasus Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_win_01_a.wpn_cutlass_win_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_win_01_a_IconInv.wpn_cutlass_win_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_win_01_a_v01",
+    "LocalizedName": "Smouldering Pegasus Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_win_01_a.wpn_cutlass_win_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_win_01_a_v01.wpn_cutlass_win_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_win_01_a_v01_IconInv.wpn_cutlass_win_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_wth_01_a",
+    "LocalizedName": "Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_wth_01_a.wpn_cutlass_wth_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_wth_01_a_IconInv.wpn_cutlass_wth_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_wth_01_a_v01",
+    "LocalizedName": "Ruffian Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_wth_01_a.wpn_cutlass_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_wth_01_a_v01.wpn_cutlass_wth_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_wth_01_a_v01_IconInv.wpn_cutlass_wth_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_wth_01_a_v02",
+    "LocalizedName": "Rogue Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_wth_01_a.wpn_cutlass_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_cutlass_wth_01_a_v02.wpn_cutlass_wth_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_wth_01_a_v02_IconInv.wpn_cutlass_wth_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_wth_01_b",
+    "LocalizedName": "Ruffian Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_wth_01_b.wpn_cutlass_wth_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_wth_01_b_IconInv.wpn_cutlass_wth_01_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_wth_01_c",
+    "LocalizedName": "Rogue Sea Dog Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_wth_01_c.wpn_cutlass_wth_01_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_wth_01_c_IconInv.wpn_cutlass_wth_01_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_xli_01_a",
+    "LocalizedName": "Mercenary Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_xli_01_a.wpn_cutlass_xli_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_xli_01_a_IconInv.wpn_cutlass_xli_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_cutlass_yr1_01_a",
+    "LocalizedName": "Captain Bones' Original Pirate Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_cutlass_yr1_01_a.wpn_cutlass_yr1_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_cutlass_yr1_01_a_IconInv.wpn_cutlass_yr1_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_01_a",
+    "LocalizedName": "Seasoned Sailor Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_01_a.wpn_heavy_sword_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_01_a_IconInv.wpn_heavy_sword_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_01_b",
+    "LocalizedName": "(PLACEHOLDER) Heavy Sword 01 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_01_b.wpn_heavy_sword_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_01_b_IconInv.wpn_heavy_sword_01_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_01_c",
+    "LocalizedName": "(PLACEHOLDER) Heavy Sword 01 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_01_c.wpn_heavy_sword_01_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_01_c_IconInv.wpn_heavy_sword_01_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_02_a",
+    "LocalizedName": "(PLACEHOLDER) Heavy Sword 02 A",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_02_a.wpn_heavy_sword_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_02_a_IconInv.wpn_heavy_sword_02_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_02_b",
+    "LocalizedName": "(PLACEHOLDER) Heavy Sword 02 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_02_b.wpn_heavy_sword_02_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_02_b_IconInv.wpn_heavy_sword_02_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_02_c",
+    "LocalizedName": "(PLACEHOLDER) Heavy Sword 02 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_02_c.wpn_heavy_sword_02_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_02_c_IconInv.wpn_heavy_sword_02_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_03_a",
+    "LocalizedName": "(PLACEHOLDER) Heavy Sword 03 A",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_03_a.wpn_heavy_sword_03_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_03_a_IconInv.wpn_heavy_sword_03_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_03_b",
+    "LocalizedName": "(PLACEHOLDER) Heavy Sword 03 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_03_b.wpn_heavy_sword_03_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_03_b_IconInv.wpn_heavy_sword_03_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_03_c",
+    "LocalizedName": "(PLACEHOLDER) Heavy Sword 03 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_03_c.wpn_heavy_sword_03_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_03_c_IconInv.wpn_heavy_sword_03_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_03_d",
+    "LocalizedName": "Barnacled Beast Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_03_d.wpn_heavy_sword_03_d",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_03_d_IconInv.wpn_heavy_sword_03_d_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_arn_01_a_v02",
+    "LocalizedName": "Fallen Sea Dog Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_arn_01_a.wpn_heavy_sword_arn_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_arn_01_a_v02.wpn_heavy_sword_arn_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_arn_01_a_v02_IconInv.wpn_heavy_sword_arn_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_arn_azr_01_a",
+    "LocalizedName": "Azure Scout Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_arn_azr_01_a.wpn_heavy_sword_arn_azr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_arn_azr_01_a_IconInv.wpn_heavy_sword_arn_azr_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_arn_jak_01_a",
+    "LocalizedName": "Flaming Jackal Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_arn_jak_01_a.wpn_heavy_sword_arn_jak_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_arn_jak_01_a_IconInv.wpn_heavy_sword_arn_jak_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_arn_jak_01_a_v02",
+    "LocalizedName": "Golden Chaser Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_arn_jak_01_a.wpn_heavy_sword_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_heavy_sword_arn_gch_01_a.wpn_heavy_sword_arn_gch_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_arn_jak_01_a_v02_IconInv.wpn_heavy_sword_arn_jak_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_arn_jak_01_a_v03",
+    "LocalizedName": "Lucky Rover Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_arn_jak_01_a.wpn_heavy_sword_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_heavy_sword_arn_rov_01_a.wpn_heavy_sword_arn_rov_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_arn_jak_01_a_v03_IconInv.wpn_heavy_sword_arn_jak_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_arn_jak_01_a_v04",
+    "LocalizedName": "Regal Hound Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_arn_jak_01_a.wpn_heavy_sword_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_heavy_sword_arnrho_01_a.wpn_heavy_sword_arnrho_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_arn_jak_01_a_v04_IconInv.wpn_heavy_sword_arn_jak_01_a_v04_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_arn_jak_01_a_v05",
+    "LocalizedName": "Good Boy Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_arn_jak_01_a.wpn_heavy_sword_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_heavy_sword_arnboy_01_a.wpn_heavy_sword_arnboy_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_arnboy_01_a_IconInv.wpn_heavy_sword_arnboy_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_arn_jak_01_a_v06",
+    "LocalizedName": "Midnight Prowler Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_arn_jak_01_a.wpn_heavy_sword_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_heavy_sword_arnmnp_01_a.wpn_heavy_sword_arnmnp_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_arn_jak_01_a_v06_IconInv.wpn_heavy_sword_arn_jak_01_a_v06_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_ash_01_a",
+    "LocalizedName": "Heavy Sword of the Ashen Dragon",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_ash_01_a.wpn_heavy_sword_ash_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_ash_01_a_IconInv.wpn_heavy_sword_ash_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_blk_01_a",
+    "LocalizedName": "Forsaken Ashes Heavy Sword ",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_blk_01_a.wpn_heavy_sword_blk_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_blk_01_a_IconInv.wpn_heavy_sword_blk_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_blk_01_a_v01",
+    "LocalizedName": "Scorched Forsaken Ashes Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_blk_01_a.wpn_heavy_sword_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_blk_01_a_v01.wpn_heavy_sword_blk_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_blk_01_a_v01_IconInv.wpn_heavy_sword_blk_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_blk_01_a_v02",
+    "LocalizedName": "Seared Forsaken Ashes Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_blk_01_a.wpn_heavy_sword_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_blk_01_a_v02.wpn_heavy_sword_blk_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_blk_01_a_v02_IconInv.wpn_heavy_sword_blk_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_cra_01_a",
+    "LocalizedName": "Ocean Crawler Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_cra_01_a.wpn_heavy_sword_cra_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_cra_01_a_IconInv.wpn_heavy_sword_cra_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_cra_01_a_v01",
+    "LocalizedName": "Azure Ocean Crawler Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_cra_01_a.wpn_heavy_sword_cra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_cra_01_a_v01.wpn_heavy_sword_cra_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_cra_01_a_v01_IconInv.wpn_heavy_sword_cra_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_cra_01_a_v02",
+    "LocalizedName": "Deep Ocean Crawler Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_cra_01_a.wpn_heavy_sword_cra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_cra_01_a_v02.wpn_heavy_sword_cra_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_cra_01_a_v02_IconInv.wpn_heavy_sword_cra_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_frb_01_a",
+    "LocalizedName": "Athena's Might Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_frb_01_a.wpn_heavy_sword_frb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_frb_01_a_IconInv.wpn_heavy_sword_frb_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_gho_01_a",
+    "LocalizedName": "Ghost Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_gho_01_a.wpn_heavy_sword_gho_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_gho_01_a_IconInv.wpn_heavy_sword_gho_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_gho_01_a_v01",
+    "LocalizedName": "[PH] Ghost Heavy Cutlass 02",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_gho_01_a.wpn_heavy_sword_gho_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_gho_01_a_v01.wpn_heavy_sword_gho_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_gho_01_a_v01_IconInv.wpn_heavy_sword_gho_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_gho_01_a_v02",
+    "LocalizedName": "[PH] Ghost Heavy Cutlass 03",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_gho_01_a.wpn_heavy_sword_gho_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_gho_01_a_v02.wpn_heavy_sword_gho_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_gho_01_a_v02_IconInv.wpn_heavy_sword_gho_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_gld_01_a",
+    "LocalizedName": "Gold Hoarders Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_gld_01_a.wpn_heavy_sword_gld_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_gld_01_a_IconInv.wpn_heavy_sword_gld_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_kra_01_a",
+    "LocalizedName": "Kraken Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_kra_01_a.wpn_heavy_sword_kra_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_kra_01_a_IconInv.wpn_heavy_sword_kra_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_kra_01_a_v01",
+    "LocalizedName": "Venomous Kraken Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_kra_01_a.wpn_heavy_sword_kra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_kra_01_a_v01.wpn_heavy_sword_kra_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_kra_01_a_v01_IconInv.wpn_heavy_sword_kra_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_kra_01_a_v02",
+    "LocalizedName": "Inky Kraken Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_kra_01_a.wpn_heavy_sword_kra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_kra_01_a_v02.wpn_heavy_sword_kra_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_kra_01_a_v02_IconInv.wpn_heavy_sword_kra_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_leg_01_a",
+    "LocalizedName": "Legendary Fortune Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_leg_01_a.wpn_heavy_sword_leg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_heavy_sword_leg_01_a_v01.wpn_heavy_sword_leg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_leg_01_a_IconInv.wpn_heavy_sword_leg_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_mrh_01_a",
+    "LocalizedName": "Merchant Alliance Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_mrh_01_a.wpn_heavy_sword_mrh_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_mrh_01_a_IconInv.wpn_heavy_sword_mrh_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_oos_01_a",
+    "LocalizedName": "Order of Souls Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_oos_01_a.wpn_heavy_sword_oos_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_oos_01_a_IconInv.wpn_heavy_sword_oos_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_par_01_a",
+    "LocalizedName": "Parrot Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_par_01_a.wpn_heavy_sword_par_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_par_01_a_IconInv.wpn_heavy_sword_par_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_par_01_a_v01",
+    "LocalizedName": "Sunshine Parrot Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_par_01_a.wpn_heavy_sword_par_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_par_01_a_v01.wpn_heavy_sword_par_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_par_01_a_v01_IconInv.wpn_heavy_sword_par_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_par_01_a_v02",
+    "LocalizedName": "Nightshine Parrot Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_par_01_a.wpn_heavy_sword_par_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_par_01_a_v02.wpn_heavy_sword_par_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_par_01_a_v02_IconInv.wpn_heavy_sword_par_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_ros_01_a",
+    "LocalizedName": "Wild Rose Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_ros_01_a.wpn_heavy_sword_ros_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_ros_01_a_IconInv.wpn_heavy_sword_ros_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_ros_01_a_v01",
+    "LocalizedName": "Thriving Wild Rose Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_ros_01_a.wpn_heavy_sword_ros_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_ros_01_a_v01.wpn_heavy_sword_ros_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_ros_01_a_v01_IconInv.wpn_heavy_sword_ros_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_ros_01_a_v02",
+    "LocalizedName": "Flourishing Wild Rose Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_ros_01_a.wpn_heavy_sword_ros_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_ros_01_a_v02.wpn_heavy_sword_ros_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_ros_01_a_v02_IconInv.wpn_heavy_sword_ros_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_skl_01_a",
+    "LocalizedName": "Bone Crusher Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_skl_01_a.wpn_heavy_sword_skl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_skl_01_a_IconInv.wpn_heavy_sword_skl_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_skl_01_a_v01",
+    "LocalizedName": "[PH] Fearless Bone Crusher Heavy Cutlass",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_skl_01_a.wpn_heavy_sword_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_skl_01_a_v01.wpn_heavy_sword_skl_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_skl_01_a_v01_IconInv.wpn_heavy_sword_skl_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_skl_01_a_v02",
+    "LocalizedName": "[PH] Bone Crusher 03 Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_skl_01_a.wpn_heavy_sword_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_skl_01_a_v02.wpn_heavy_sword_skl_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_skl_01_a_v02_IconInv.wpn_heavy_sword_skl_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_und_01_a",
+    "LocalizedName": "Heavy Sword of the Wailing Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_und_01_a.wpn_heavy_sword_und_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_und_01_a_IconInv.wpn_heavy_sword_und_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_und_01_a_v01",
+    "LocalizedName": "Heavy Sword of the Bristling Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_und_01_a.wpn_heavy_sword_und_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_und_01_a_v01.wpn_heavy_sword_und_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_und_01_a_v01_IconInv.wpn_heavy_sword_und_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_und_01_a_v02",
+    "LocalizedName": "Heavy Sword of the Silent Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_und_01_a.wpn_heavy_sword_und_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_und_01_a_v02.wpn_heavy_sword_und_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_und_01_a_v02_IconInv.wpn_heavy_sword_und_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_wth_01_a",
+    "LocalizedName": "Sea Dog Heavy Sword",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_wth_01_a.wpn_heavy_sword_wth_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_wth_01_a_IconInv.wpn_heavy_sword_wth_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_wth_01_a_v01",
+    "LocalizedName": "[PH] WTH Sword v01",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_wth_01_a.wpn_heavy_sword_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_wth_01_a_v01.wpn_heavy_sword_wth_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_wth_01_a_v01_IconInv.wpn_heavy_sword_wth_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_heavy_sword_wth_01_a_v02",
+    "LocalizedName": "[PH] WTH Sword v02",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_heavy_sword_wth_01_a.wpn_heavy_sword_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_heavy_sword_wth_01_a_v02.wpn_heavy_sword_wth_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_heavy_sword_wth_01_a_v02_IconInv.wpn_heavy_sword_wth_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_01_a",
+    "LocalizedName": "Battleworn Bilge Rat Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_01_a.wpn_rapier_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_01_a_IconInv.wpn_rapier_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_01_b",
+    "LocalizedName": "(PLACEHOLDER) Rapier 01 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_01_b.wpn_rapier_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_01_b_IconInv.wpn_rapier_01_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_01_c",
+    "LocalizedName": "Captain's Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_01_c.wpn_rapier_01_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_01_c_IconInv.wpn_rapier_01_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_01_d",
+    "LocalizedName": "Ocean's Myth Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_01_d.wpn_rapier_01_d",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_01_d_IconInv.wpn_rapier_01_d_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_02_a",
+    "LocalizedName": "(PLACEHOLDER) Rapier 02 A",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_02_a.wpn_rapier_02_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_02_a_IconInv.wpn_rapier_02_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_02_b",
+    "LocalizedName": "(PLACEHOLDER) Rapier 02 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_02_b.wpn_rapier_02_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_02_b_IconInv.wpn_rapier_02_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_02_c",
+    "LocalizedName": "(PLACEHOLDER) Rapier 02 C",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_02_c.wpn_rapier_02_c",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_02_c_IconInv.wpn_rapier_02_c_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_02_d",
+    "LocalizedName": "Rapier of the Damned",
+    "ModelPath": "/Game/Models/VFX/capsule_invertednormals.capsule_invertednormals",
+    "MaterialPath": "/Game/Materials/Instances/Ghosts/M_shroud_wieldable.M_shroud_wieldable",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_02_d_IconInv.wpn_rapier_02_d_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_03_a",
+    "LocalizedName": "Seasoned Sailor Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_03_a.wpn_rapier_03_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_03_a_IconInv.wpn_rapier_03_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_03_b",
+    "LocalizedName": "(PLACEHOLDER) Rapier 03 B",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_03_b.wpn_rapier_03_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_03_b_IconInv.wpn_rapier_03_b_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_03_d",
+    "LocalizedName": "Seaglass Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_03_d.wpn_rapier_03_d",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_03_d_IconInv.wpn_rapier_03_d_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_arn_01_a_v02",
+    "LocalizedName": "Fallen Sea Dog Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_arn_01_a.wpn_rapier_arn_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_arn_01_a_v02.wpn_rapier_arn_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_arn_01_a_v02_IconInv.wpn_rapier_arn_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_arn_azr_01_a",
+    "LocalizedName": "Azure Scout Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_arn_azr_01_a.wpn_rapier_arn_azr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_arn_azr_01_a_IconInv.wpn_rapier_arn_azr_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_arn_jak_01_a",
+    "LocalizedName": "Flaming Jackal Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_arn_jak_01_a.wpn_rapier_arn_jak_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_arn_jak_01_a_IconInv.wpn_rapier_arn_jak_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_arn_jak_01_a_v02",
+    "LocalizedName": "Golden Chaser Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_arn_jak_01_a.wpn_rapier_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_rapier_arn_gch_01_a.wpn_rapier_arn_gch_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_arn_jak_01_a_v02_IconInv.wpn_rapier_arn_jak_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_arn_jak_01_a_v03",
+    "LocalizedName": "Lucky Rover Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_arn_jak_01_a.wpn_rapier_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_rapier_arn_rov_01_a.wpn_rapier_arn_rov_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_arn_jak_01_a_v03_IconInv.wpn_rapier_arn_jak_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_arn_jak_01_a_v04",
+    "LocalizedName": "Regal Hound Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_arn_jak_01_a.wpn_rapier_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_rapier_arnrho_01_a.wpn_rapier_arnrho_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_arn_jak_01_a_v04_IconInv.wpn_rapier_arn_jak_01_a_v04_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_arn_jak_01_a_v05",
+    "LocalizedName": "Good Boy Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_arn_jak_01_a.wpn_rapier_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_rapier_arnboy_01_a.wpn_rapier_arnboy_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_arnboy_01_a_IconInv.wpn_rapier_arnboy_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_arn_jak_01_a_v06",
+    "LocalizedName": "Midnight Prowler Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_arn_jak_01_a.wpn_rapier_arn_jak_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_rapier_arnmnp_01_a.wpn_rapier_arnmnp_01_a",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_arn_jak_01_a_v06_IconInv.wpn_rapier_arn_jak_01_a_v06_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_ash_01_a",
+    "LocalizedName": "Rapier of the Ashen Dragon",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_ash_01_a.wpn_rapier_ash_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_ash_01_a_IconInv.wpn_rapier_ash_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_bdg_01_a",
+    "LocalizedName": "Ebon Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_bdg_01_a.wpn_rapier_bdg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_bdg_01_a_IconInv.wpn_rapier_bdg_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_blk_01_a",
+    "LocalizedName": "Forsaken Ashes Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_blk_01_a.wpn_rapier_blk_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_blk_01_a_IconInv.wpn_rapier_blk_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_blk_01_a_v01",
+    "LocalizedName": "Scorched Forsaken Ashes Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_blk_01_a.wpn_rapier_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_blk_01_a_v01.wpn_rapier_blk_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_blk_01_a_v01_IconInv.wpn_rapier_blk_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_blk_01_a_v02",
+    "LocalizedName": "Seared Forsaken Ashes Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_blk_01_a.wpn_rapier_blk_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_blk_01_a_v02.wpn_rapier_blk_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_blk_01_a_v02_IconInv.wpn_rapier_blk_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_cra_01_a",
+    "LocalizedName": "Ocean Crawler Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_cra_01_a.wpn_rapier_cra_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_cra_01_a_IconInv.wpn_rapier_cra_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_cra_01_a_v01",
+    "LocalizedName": "[PH] Azure Ocean Crawler Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_cra_01_a.wpn_rapier_cra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_cra_01_a_v01.wpn_rapier_cra_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_cra_01_a_v01_IconInv.wpn_rapier_cra_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_cra_01_a_v02",
+    "LocalizedName": "[PH] Deep Ocean Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_cra_01_a.wpn_rapier_cra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_cra_01_a_v02.wpn_rapier_cra_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_cra_01_a_v02_IconInv.wpn_rapier_cra_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_elb_01_a_v03",
+    "LocalizedName": "Ruby Stinger Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_elb_01_a_v03.wpn_rapier_elb_01_a_v03",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_elb_01_a_v03_IconInv.wpn_rapier_elb_01_a_v03_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_gho_01_a",
+    "LocalizedName": "[PH] Ghost Heavy Cutlass 01",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_gho_01_a.wpn_rapier_gho_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_gho_01_a_IconInv.wpn_rapier_gho_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_gho_01_a_v01",
+    "LocalizedName": "[PH] Ghost Heavy Cutlass 02",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_gho_01_a.wpn_rapier_gho_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_gho_01_a_v01.wpn_rapier_gho_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_gho_01_a_v01_IconInv.wpn_rapier_gho_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_gho_01_a_v02",
+    "LocalizedName": "[PH] Ghost Heavy Cutlass 03",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_gho_01_a.wpn_rapier_gho_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_gho_01_a_v02.wpn_rapier_gho_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_gho_01_a_v02_IconInv.wpn_rapier_gho_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_gld_01_a",
+    "LocalizedName": "Gold Hoarders Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_gld_01_a.wpn_rapier_gld_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_gld_01_a_IconInv.wpn_rapier_gld_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_kra_01_a",
+    "LocalizedName": "[PH] Kraken Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_kra_01_a.wpn_rapier_kra_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_kra_01_a_IconInv.wpn_rapier_kra_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_kra_01_a_v01",
+    "LocalizedName": "Venomous Kraken Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_kra_01_a.wpn_rapier_kra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_kra_01_a_v01.wpn_rapier_kra_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_kra_01_a_v01_IconInv.wpn_rapier_kra_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_kra_01_a_v02",
+    "LocalizedName": "Inky Kraken Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_kra_01_a.wpn_rapier_kra_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_kra_01_a_v02.wpn_rapier_kra_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_kra_01_a_v02_IconInv.wpn_rapier_kra_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_leg_01_a",
+    "LocalizedName": "Legendary Fortune Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_leg_01_a.wpn_rapier_leg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_rapier_leg_01_a_v01.wpn_rapier_leg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_leg_01_a_IconInv.wpn_rapier_leg_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_mrh_01_a",
+    "LocalizedName": "Merchant Alliance Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_mrh_01_a.wpn_rapier_mrh_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_mrh_01_a_IconInv.wpn_rapier_mrh_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_oos_01_a",
+    "LocalizedName": "Order of Souls Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_oos_01_a.wpn_rapier_oos_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_oos_01_a_IconInv.wpn_rapier_oos_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_par_01_a",
+    "LocalizedName": "Parrot Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_par_01_a.wpn_rapier_par_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_par_01_a_IconInv.wpn_rapier_par_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_par_01_a_v01",
+    "LocalizedName": "Sunshine Parrot Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_par_01_a.wpn_rapier_par_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_par_01_a_v01.wpn_rapier_par_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_par_01_a_v01_IconInv.wpn_rapier_par_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_par_01_a_v02",
+    "LocalizedName": "Nightshine Parrot Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_par_01_a.wpn_rapier_par_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_par_01_a_v02.wpn_rapier_par_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_par_01_a_v02_IconInv.wpn_rapier_par_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_ros_01_a",
+    "LocalizedName": "Wild Rose Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_ros_01_a.wpn_rapier_ros_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_ros_01_a_IconInv.wpn_rapier_ros_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_ros_01_a_v01",
+    "LocalizedName": "Thriving Wild Rose Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_ros_01_a.wpn_rapier_ros_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_ros_01_a_v01.wpn_rapier_ros_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_ros_01_a_v01_IconInv.wpn_rapier_ros_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_ros_01_a_v02",
+    "LocalizedName": "Flourishing Wild Rose Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_ros_01_a.wpn_rapier_ros_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_ros_01_a_v02.wpn_rapier_ros_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_ros_01_a_v02_IconInv.wpn_rapier_ros_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_skl_01_a",
+    "LocalizedName": "Bone Crusher Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_skl_01_a.wpn_rapier_skl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_skl_01_a_IconInv.wpn_rapier_skl_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_skl_01_a_v01",
+    "LocalizedName": "[PH] Fearless Bone Crusher Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_skl_01_a.wpn_rapier_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_skl_01_a_v01.wpn_rapier_skl_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_skl_01_a_v01_IconInv.wpn_rapier_skl_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_skl_01_a_v02",
+    "LocalizedName": "[PH] Bone Crusher 03 Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_skl_01_a.wpn_rapier_skl_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_skl_01_a_v02.wpn_rapier_skl_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_skl_01_a_v02_IconInv.wpn_rapier_skl_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_und_01_a",
+    "LocalizedName": "Rapier of the Wailing Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_und_01_a.wpn_rapier_und_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_und_01_a_IconInv.wpn_rapier_und_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_und_01_a_v01",
+    "LocalizedName": "Rapier of the Bristling Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_und_01_a.wpn_rapier_und_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_und_01_a_v01.wpn_rapier_und_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_und_01_a_v01_IconInv.wpn_rapier_und_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_und_01_a_v02",
+    "LocalizedName": "Rapier of the Silent Barnacle",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_und_01_a.wpn_rapier_und_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_und_01_a_v02.wpn_rapier_und_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_und_01_a_v02_IconInv.wpn_rapier_und_01_a_v02_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_wth_01_a",
+    "LocalizedName": "Sea Dog Rapier",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_wth_01_a.wpn_rapier_wth_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_wth_01_a_IconInv.wpn_rapier_wth_01_a_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_wth_01_a_v01",
+    "LocalizedName": "[PH] WTH Rapier v01",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_wth_01_a.wpn_rapier_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_wth_01_a_v01.wpn_rapier_wth_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_wth_01_a_v01_IconInv.wpn_rapier_wth_01_a_v01_IconInv"
+  },
+  {
+    "Type": "Sword",
+    "Name": "wpn_rapier_wth_01_a_v02",
+    "LocalizedName": "[PH] WTH Rapier v02",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_rapier_wth_01_a.wpn_rapier_wth_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_rapier_wth_01_a_v02.wpn_rapier_wth_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/Sword/wpn_rapier_wth_01_a_v02_IconInv.wpn_rapier_wth_01_a_v02_IconInv"
+  }
+]

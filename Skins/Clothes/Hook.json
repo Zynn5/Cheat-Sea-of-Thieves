@@ -1,0 +1,994 @@
+﻿[
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_arnpvp_hook_01_v01_Desc_C",
+    "LocalizedName": "Triumphant Sea Dog Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_arnpvp_hook_01_v01_desc.BP_ipg_arnpvp_hook_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_arnpvp_hook_01_v02_IconInv.ipg_arnpvp_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_arnpvp_hook_01_v03_Desc_C",
+    "LocalizedName": "Fallen Sea Dog Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_arnpvp_hook_01_v03_desc.BP_ipg_arnpvp_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_arnpvp_hook_01_v03_IconInv.ipg_arnpvp_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_atr_hook_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_atr_hook_01_desc.BP_ipg_atr_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_atr_hook_01_IconInv.ipg_atr_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bdu_hook_01_Desc_C",
+    "LocalizedName": "Hook of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bdu_hook_01_desc.BP_ipg_bdu_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_bdu_hook_01_IconInv.ipg_bdu_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bil_hook_01_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bil_hook_01_desc.BP_ipg_bil_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/hooks/ipg_bil_hook_01_IconInv.ipg_bil_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bil_hook_01_meg_Desc_C",
+    "LocalizedName": "ipg_bil_hook_01_meg",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bil_hook_01_meg_desc.BP_ipg_bil_hook_01_meg_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/DefaultIcon.DefaultIcon"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bil_hook_01_v02_Desc_C",
+    "LocalizedName": "Dirty Rotten Bilge Rat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bil_hook_01_v02_desc.BP_ipg_bil_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_bil_hook_01_v02_IconInv.ipg_bil_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bil_hook_01_v03_Desc_C",
+    "LocalizedName": "Foul Rotten Bilge Rat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bil_hook_01_v03_desc.BP_ipg_bil_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_bil_hook_01_v03_IconInv.ipg_bil_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bil_hook_02_Desc_C",
+    "LocalizedName": "Seafoam Castaway Bilge Rat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bil_hook_02_desc.BP_ipg_bil_hook_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_bil_hook_02_IconInv.ipg_bil_hook_02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bil_hook_02_v02_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bil_hook_02_v02_desc.BP_ipg_bil_hook_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_bil_hook_02_v02_IconInv.ipg_bil_hook_02_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bil_hook_02_v03_Desc_C",
+    "LocalizedName": "Bedraggled Castaway Bilge Rat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bil_hook_02_v03_desc.BP_ipg_bil_hook_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_bil_hook_02_v03_IconInv.ipg_bil_hook_02_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bsm_hook_01_Desc_C",
+    "LocalizedName": "Legendary Smith of Bones Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bsm_hook_01_desc.BP_ipg_bsm_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_bsm_hook_01_IconInv.ipg_bsm_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bwb_hook_01_Desc_C",
+    "LocalizedName": "Hook of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bwb_hook_01_desc.BP_ipg_bwb_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_bwb_hook_01_IconInv.ipg_bwb_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_bwy_hook_01_Desc_C",
+    "LocalizedName": "Spirit of Blackwyche Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_bwy_hook_01_desc.BP_ipg_bwy_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_bwy_hook_01_IconInv.ipg_bwy_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_cgh_hook_01_Desc_C",
+    "LocalizedName": "Gold Hoarders Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_cgh_hook_01_desc.BP_ipg_cgh_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_cgh_hook_01_IconInv.ipg_cgh_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_chi_hook_01_Desc_C",
+    "LocalizedName": "Fates of Fortune Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_chi_hook_01_desc.BP_ipg_chi_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_chi_hook_01_IconInv.ipg_chi_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_cme_hook_01_Desc_C",
+    "LocalizedName": "Merchant Alliance Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_cme_hook_01_desc.BP_ipg_cme_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_cme_hook_01_IconInv.ipg_cme_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_cmr_hook_01_Desc_C",
+    "LocalizedName": "Checkmate Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_cmr_hook_01_desc.BP_ipg_cmr_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_cmr_hook_01_IconInv.ipg_cmr_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_cng_hook_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_cng_hook_01_dark_desc.BP_ipg_cng_hook_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_cng_hook_01_dark_IconInv.ipg_cng_hook_01_dark_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_coo_hook_01_Desc_C",
+    "LocalizedName": "Order of Souls Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_coo_hook_01_desc.BP_ipg_coo_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_coo_hook_01_IconInv.ipg_coo_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_crg_hook_02_Desc_C",
+    "LocalizedName": "Courage of Captaincy Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_crg_hook_02_desc.BP_ipg_crg_hook_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_crg_hook_02_IconInv.ipg_crg_hook_02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_ctr_hook_01_Desc_C",
+    "LocalizedName": "Gilded Phoenix Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_ctr_hook_01_desc.BP_ipg_ctr_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_ctr_hook_01_IconInv.ipg_ctr_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_dpt_hook_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_dpt_hook_01_desc.BP_ipg_dpt_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_dpt_hook_01_IconInv.ipg_dpt_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_eas_hook_01_ash_Desc_C",
+    "LocalizedName": "Hook of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_eas_hook_01_ash_desc.BP_ipg_eas_hook_01_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_eas_hook_01_ash_IconInv.ipg_eas_hook_01_ash_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_eas_hook_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_eas_hook_01_desc.BP_ipg_eas_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_eas_hook_01_IconInv.ipg_eas_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_eas_hook_01_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_eas_hook_01_v02_desc.BP_ipg_eas_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_eas_hook_01_v02_IconInv.ipg_eas_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_eas_hook_01_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_eas_hook_01_v03_desc.BP_ipg_eas_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_eas_hook_01_v03_IconInv.ipg_eas_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_eas_hook_02_ash_Desc_C",
+    "LocalizedName": "Wooden Hook of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_eas_hook_02_ash_desc.BP_ipg_eas_hook_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_eas_hook_02_ash_IconInv.ipg_eas_hook_02_ash_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_eas_hook_03_ash_Desc_C",
+    "LocalizedName": "Secure Hook of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_eas_hook_03_ash_desc.BP_ipg_eas_hook_03_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_eas_hook_03_ash_IconInv.ipg_eas_hook_03_ash_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_eld_hook_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_eld_hook_01_desc.BP_ipg_eld_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_eld_hook_01_IconInv.ipg_eld_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_exp_hook_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_exp_hook_01_desc.BP_ipg_exp_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_exp_hook_01_IconInv.ipg_exp_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_fear_hook_01_Desc_C",
+    "LocalizedName": "Wicked Web Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_fear_hook_01_desc.BP_ipg_fear_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_fear_hook_01_IconInv.ipg_fear_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_flm_hook_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_flm_hook_01_desc.BP_ipg_flm_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_dkf_hook_01_IconInv.ipg_dkf_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_fms_hook_01_Desc_C",
+    "LocalizedName": "Famous Pirate Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_fms_hook_01_desc.BP_ipg_fms_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_fms_hook_01_IconInv.ipg_fms_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_gdl_hook_01_Desc_C",
+    "LocalizedName": "Gold Leaf Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_gdl_hook_01_desc.BP_ipg_gdl_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_gdl_hook_01_IconInv.ipg_gdl_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_gen_hook_01_Desc_C",
+    "LocalizedName": "Sailor Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_gen_hook_01_desc.BP_ipg_gen_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_gen_hook_01_IconInv.ipg_gen_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_gpd_hook_01_Desc_C",
+    "LocalizedName": "Warring Seas Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_gpd_hook_01_desc.BP_ipg_gpd_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_gpd_hook_01_IconInv.ipg_gpd_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_01_Desc_C",
+    "LocalizedName": "Bilge Rat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_01_desc.BP_ipg_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_01_IconInv.ipg_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_01_v02_Desc_C",
+    "LocalizedName": "Grimy Bilge Rat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_01_v02_desc.BP_ipg_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_01_v02_IconInv.ipg_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_01_v03_Desc_C",
+    "LocalizedName": "Scurvy Bilge Rat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_01_v03_desc.BP_ipg_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_01_v03_IconInv.ipg_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_02_Desc_C",
+    "LocalizedName": "Sea Dog Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_02_desc.BP_ipg_hook_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_02_IconInv.ipg_hook_02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_02_v02_Desc_C",
+    "LocalizedName": "Renegade Sea Dog Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_02_v02_desc.BP_ipg_hook_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/hooks/ipg_hook_02_v02_IconInv.ipg_hook_02_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_02_v03_Desc_C",
+    "LocalizedName": "Plucky Ruffian Sea Dog Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_02_v03_desc.BP_ipg_hook_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/hooks/ipg_hook_02_v03_IconInv.ipg_hook_02_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_03_Desc_C",
+    "LocalizedName": "Hooks",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_03_desc.BP_ipg_hook_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_03_IconInv.ipg_hook_03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_03_rstsku_02_Desc_C",
+    "LocalizedName": "Rusted Skulls Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_03_rstsku_02_desc.BP_ipg_hook_03_rstsku_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_03_rstsku_02_IconInv.ipg_hook_03_rstsku_02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_04_controller_Desc_C",
+    "LocalizedName": "Ferryman Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_04_controller_desc.BP_ipg_hook_04_controller_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_04_controller_IconInv.ipg_hook_04_controller_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_04_Desc_C",
+    "LocalizedName": "Hardy Ruffian Sea Dog Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_04_desc.BP_ipg_hook_04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_04_IconInv.ipg_hook_04_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_04_v02_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Hook ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_04_v02_desc.BP_ipg_hook_04_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_04_v02_IconInv.ipg_hook_04_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_04_v03_Desc_C",
+    "LocalizedName": "Rogue Sea Dog Hook ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_04_v03_desc.BP_ipg_hook_04_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_04_v03_IconInv.ipg_hook_04_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_05_Desc_C",
+    "LocalizedName": "Regal Sovereign Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_05_desc.BP_ipg_hook_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_05_IconInv.ipg_hook_05_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_05_s02_Desc_C",
+    "LocalizedName": "Royal Sovereign Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_05_s02_desc.BP_ipg_hook_05_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_05_s02_IconInv.ipg_hook_05_s02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_05_s03_Desc_C",
+    "LocalizedName": "Sovereign Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_05_s03_desc.BP_ipg_hook_05_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_05_s03_IconInv.ipg_hook_05_s03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_06_Desc_C",
+    "LocalizedName": "Crimson Corsair Sea Dog Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_06_desc.BP_ipg_hook_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_06_IconInv.ipg_hook_06_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_06_v02_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Hook ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_06_v02_desc.BP_ipg_hook_06_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/hooks/ipg_hook_06_v02_IconInv.ipg_hook_06_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_06_v03_Desc_C",
+    "LocalizedName": "Sandy Corsair Sea Dog Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_06_v03_desc.BP_ipg_hook_06_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_06_v03_IconInv.ipg_hook_06_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_07_Desc_C",
+    "LocalizedName": "Imperial Sovereign Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_07_desc.BP_ipg_hook_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/hooks/ipg_hook_07_IconInv.ipg_hook_07_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_07_v02_Desc_C",
+    "LocalizedName": "Emerald Imperial Sovereign Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_07_v02_desc.BP_ipg_hook_07_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_07_v02_IconInv.ipg_hook_07_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_07_v03_Desc_C",
+    "LocalizedName": "Stonewall Imperial Sovereign Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_07_v03_desc.BP_ipg_hook_07_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_07_v03_IconInv.ipg_hook_07_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_08_Desc_C",
+    "LocalizedName": "Admiral Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_08_desc.BP_ipg_hook_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_08_IconInv.ipg_hook_08_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_08_s02_Desc_C",
+    "LocalizedName": "Ceremonial Admiral Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_08_s02_desc.BP_ipg_hook_08_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_08_s02_IconInv.ipg_hook_08_s02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_08_s03_Desc_C",
+    "LocalizedName": "Stygian Admiral Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_08_s03_desc.BP_ipg_hook_08_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_08_s03_IconInv.ipg_hook_08_s03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_09_Desc_C",
+    "LocalizedName": "Mauve Majestic Sovereign Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_09_desc.BP_ipg_hook_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_09_IconInv.ipg_hook_09_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_09_v02_Desc_C",
+    "LocalizedName": "Olive Majestic Sovereign Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_09_v02_desc.BP_ipg_hook_09_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_09_v02_IconInv.ipg_hook_09_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_09_v03_Desc_C",
+    "LocalizedName": "Majestic Sovereign Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_09_v03_desc.BP_ipg_hook_09_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_09_v03_IconInv.ipg_hook_09_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_10_Desc_C",
+    "LocalizedName": "Executive Admiral Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_10_desc.BP_ipg_hook_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/hooks/ipg_hook_10_IconInv.ipg_hook_10_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_10_v02_Desc_C",
+    "LocalizedName": "Redcoat Executive Admiral Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_10_v02_desc.BP_ipg_hook_10_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_10_v02_IconInv.ipg_hook_10_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hook_10_v03_Desc_C",
+    "LocalizedName": "Blackcoat Executive Admiral Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hook_10_v03_desc.BP_ipg_hook_10_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hook_10_v03_IconInv.ipg_hook_10_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hwm_hook_01_Desc_C",
+    "LocalizedName": "Hunter Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hwm_hook_01_desc.BP_ipg_hwm_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hwm_hook_01_IconInv.ipg_hwm_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hwm_hook_01_v02_Desc_C",
+    "LocalizedName": "Dawn Hunter Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hwm_hook_01_v02_desc.BP_ipg_hwm_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hwm_hook_01_v02_IconInv.ipg_hwm_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hwm_hook_01_v03_Desc_C",
+    "LocalizedName": "Twilight Hunter Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hwm_hook_01_v03_desc.BP_ipg_hwm_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hwm_hook_01_v03_IconInv.ipg_hwm_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_hwm_hook_03_Desc_C",
+    "LocalizedName": "Nightfall Hunter Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_hwm_hook_03_desc.BP_ipg_hwm_hook_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_hwm_hook_03_IconInv.ipg_hwm_hook_03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_krk_hook_01_Desc_C",
+    "LocalizedName": "Kraken's Ruin Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_krk_hook_01_desc.BP_ipg_krk_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_krk_hook_01_IconInv.ipg_krk_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_lck_hook_01_Desc_C",
+    "LocalizedName": "Lucky Hand Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_lck_hook_01_desc.BP_ipg_lck_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_lck_hook_01_IconInv.ipg_lck_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legblk_hook_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legblk_hook_01_desc.BP_ipg_legblk_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legblk_hook_01_IconInv.ipg_legblk_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legblk_hook_01_v02_Desc_C",
+    "LocalizedName": "Scorched Forsaken Ashes Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legblk_hook_01_v02_desc.BP_ipg_legblk_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legblk_hook_01_v02_IconInv.ipg_legblk_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legblk_hook_01_v03_Desc_C",
+    "LocalizedName": "Seared Forsaken Ashes Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legblk_hook_01_v03_desc.BP_ipg_legblk_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legblk_hook_01_v03_IconInv.ipg_legblk_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legcol_hook_01_Desc_C",
+    "LocalizedName": "Frostbite Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legcol_hook_01_desc.BP_ipg_legcol_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legcol_hook_01_IconInv.ipg_legcol_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legcra_hook_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legcra_hook_01_desc.BP_ipg_legcra_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legcra_hook_01_IconInv.ipg_legcra_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legcra_hook_01_ssd_Desc_C",
+    "LocalizedName": "Painted Peacock Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legcra_hook_01_ssd_desc.BP_ipg_legcra_hook_01_ssd_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legcra_hook_01_ssd_IconInv.ipg_legcra_hook_01_ssd_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legcra_hook_01_v02_Desc_C",
+    "LocalizedName": "Azure Ocean Crawler Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legcra_hook_01_v02_desc.BP_ipg_legcra_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legcra_hook_01_v02_IconInv.ipg_legcra_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legcra_hook_01_v03_Desc_C",
+    "LocalizedName": "Deep Ocean Crawler Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legcra_hook_01_v03_desc.BP_ipg_legcra_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legcra_hook_01_v03_IconInv.ipg_legcra_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legfer_hook_01_Desc_C",
+    "LocalizedName": "Legendary Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legfer_hook_01_desc.BP_ipg_legfer_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legfer_hook_01_IconInv.ipg_legfer_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_leggho_hook_01_Desc_C",
+    "LocalizedName": "Ghost Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_leggho_hook_01_desc.BP_ipg_leggho_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_leggho_hook_01_IconInv.ipg_leggho_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_leggho_hook_01_v02_Desc_C",
+    "LocalizedName": "Guardian Ghost Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_leggho_hook_01_v02_desc.BP_ipg_leggho_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/hooks/ipg_leggho_hook_01_v02_IconInv.ipg_leggho_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_leggho_hook_01_v03_Desc_C",
+    "LocalizedName": "ipg_leggho_hook_01_v03",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_leggho_hook_01_v03_desc.BP_ipg_leggho_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/hooks/ipg_leggho_hook_01_v03_IconInv.ipg_leggho_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legice_hook_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legice_hook_01_desc.BP_ipg_legice_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legice_hook_01_IconInv.ipg_legice_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legivo_hook_01_Desc_C",
+    "LocalizedName": "Cultured Aristocrat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legivo_hook_01_desc.BP_ipg_legivo_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legivo_hook_01_IconInv.ipg_legivo_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legivo_hook_01_pnr_Desc_C",
+    "LocalizedName": "Silver Blade Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legivo_hook_01_pnr_desc.BP_ipg_legivo_hook_01_pnr_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legivo_hook_01_pnr_IconInv.ipg_legivo_hook_01_pnr_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legivo_hook_01_pnr_v02_Desc_C",
+    "LocalizedName": "Sapphire Blade Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legivo_hook_01_pnr_v02_desc.BP_ipg_legivo_hook_01_pnr_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legivo_hook_01_pnr_v02_IconInv.ipg_legivo_hook_01_pnr_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legivo_hook_01_v02_Desc_C",
+    "LocalizedName": "Aristocrat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legivo_hook_01_v02_desc.BP_ipg_legivo_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legivo_hook_01_v02_IconInv.ipg_legivo_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legivo_hook_01_v03_Desc_C",
+    "LocalizedName": "Aristocrat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legivo_hook_01_v03_desc.BP_ipg_legivo_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legivo_hook_01_v03_IconInv.ipg_legivo_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legkra_hook_01_Desc_C",
+    "LocalizedName": "Kraken Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legkra_hook_01_desc.BP_ipg_legkra_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legkra_hook_01_IconInv.ipg_legkra_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legkra_hook_01_v02_Desc_C",
+    "LocalizedName": "Venomous Kraken Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legkra_hook_01_v02_desc.BP_ipg_legkra_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legkra_hook_01_v02_IconInv.ipg_legkra_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legkra_hook_01_v03_Desc_C",
+    "LocalizedName": "Inky Kraken Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legkra_hook_01_v03_desc.BP_ipg_legkra_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legkra_hook_01_v03_IconInv.ipg_legkra_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legpar_hook_01_Desc_C",
+    "LocalizedName": "Parrot Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legpar_hook_01_desc.BP_ipg_legpar_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legpar_hook_01_IconInv.ipg_legpar_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legpar_hook_01_v02_Desc_C",
+    "LocalizedName": "Sunshine Parrot Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legpar_hook_01_v02_desc.BP_ipg_legpar_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legpar_hook_01_v02_IconInv.ipg_legpar_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legpar_hook_01_v03_Desc_C",
+    "LocalizedName": "Nightshine Parrot Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legpar_hook_01_v03_desc.BP_ipg_legpar_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legpar_hook_01_v03_IconInv.ipg_legpar_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legros_hook_01_Desc_C",
+    "LocalizedName": "Wild Rose Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legros_hook_01_desc.BP_ipg_legros_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/hooks/ipg_legros_hook_01_IconInv.ipg_legros_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legros_hook_01_v02_Desc_C",
+    "LocalizedName": "Thriving Wild Rose Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legros_hook_01_v02_desc.BP_ipg_legros_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legros_hook_01_v02_IconInv.ipg_legros_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legske_hook_01_Desc_C",
+    "LocalizedName": "Bone Crusher Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legske_hook_01_desc.BP_ipg_legske_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legske_hook_01_IconInv.ipg_legske_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legske_hook_01_v02_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legske_hook_01_v02_desc.BP_ipg_legske_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legske_hook_01_v02_IconInv.ipg_legske_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legske_hook_01_v05_Desc_C",
+    "LocalizedName": "[PH] Recoloured bonecrusher hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legske_hook_01_v05_desc.BP_ipg_legske_hook_01_v05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legske_hook_01_v05_IconInv.ipg_legske_hook_01_v05_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legund_hook_01_Desc_C",
+    "LocalizedName": "Hook of the Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legund_hook_01_desc.BP_ipg_legund_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legund_hook_01_IconInv.ipg_legund_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legund_hook_01_v02_Desc_C",
+    "LocalizedName": "Hook of the Bristling Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legund_hook_01_v02_desc.BP_ipg_legund_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legund_hook_01_v02_IconInv.ipg_legund_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_legund_hook_01_v03_Desc_C",
+    "LocalizedName": "Hook of the Silent Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_legund_hook_01_v03_desc.BP_ipg_legund_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_legund_hook_01_v03_IconInv.ipg_legund_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_mgh_hook_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_mgh_hook_01_desc.BP_ipg_mgh_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_mgh_hook_01_IconInv.ipg_mgh_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_mhs_hook_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_mhs_hook_01_desc.BP_ipg_mhs_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_mhs_hook_01_IconInv.ipg_mhs_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_mst_hook_01_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_mst_hook_01_v02_desc.BP_ipg_mst_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_mst_hook_01_v02_IconInv.ipg_mst_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_mut_hook_01_Desc_C",
+    "LocalizedName": "Distinguished Admiral Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_mut_hook_01_desc.BP_ipg_mut_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/hooks/ipg_mut_hook_01_IconInv.ipg_mut_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_mut_hook_01_v02_Desc_C",
+    "LocalizedName": "Redcoat Grand Admiral Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_mut_hook_01_v02_desc.BP_ipg_mut_hook_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_mut_hook_01_v02_IconInv.ipg_mut_hook_01_v02_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_mut_hook_01_v03_Desc_C",
+    "LocalizedName": "Grand Admiral Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_mut_hook_01_v03_desc.BP_ipg_mut_hook_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_mut_hook_01_v03_IconInv.ipg_mut_hook_01_v03_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_pty_hook_01_Desc_C",
+    "LocalizedName": "Party Boat Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_pty_hook_01_desc.BP_ipg_pty_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_pty_hook_01_IconInv.ipg_pty_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_roo_hook_01_Desc_C",
+    "LocalizedName": "Proud Plume Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_roo_hook_01_desc.BP_ipg_roo_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_roo_hook_01_IconInv.ipg_roo_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_roy_hook_01_Desc_C",
+    "LocalizedName": "Regal Fortune Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_roy_hook_01_desc.BP_ipg_roy_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_roy_hook_01_IconInv.ipg_roy_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_rpr_hook_01_Desc_C",
+    "LocalizedName": "Reaper Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_rpr_hook_01_desc.BP_ipg_rpr_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_rpr_hook_01_IconInv.ipg_rpr_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_s18_hook_01_Desc_C",
+    "LocalizedName": "Creepy Crawlers Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_s18_hook_01_desc.BP_ipg_s18_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_s18_hook_01_IconInv.ipg_s18_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_shw_hook_01_Desc_C",
+    "LocalizedName": "Shadow Tide Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_shw_hook_01_desc.BP_ipg_shw_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_shw_hook_01_IconInv.ipg_shw_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_slc_hook_01_Desc_C",
+    "LocalizedName": "Silver Coin Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_slc_hook_01_desc.BP_ipg_slc_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_slc_hook_01_IconInv.ipg_slc_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_smc_hook_01_Desc_C",
+    "LocalizedName": "Stormfish Chaser Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_smc_hook_01_desc.BP_ipg_smc_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_smc_hook_01_IconInv.ipg_smc_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_smg_hook_01_Desc_C",
+    "LocalizedName": "Saltbones Elias' Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_smg_hook_01_desc.BP_ipg_smg_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_smg_hook_01_IconInv.ipg_smg_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_spa_hook_01_Desc_C",
+    "LocalizedName": "Naval Commander Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_spa_hook_01_desc.BP_ipg_spa_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_spa_hook_01_IconInv.ipg_spa_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_spd_hook_01_Desc_C",
+    "LocalizedName": "Spider's Venom Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_spd_hook_01_desc.BP_ipg_spd_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_spd_hook_01_IconInv.ipg_spd_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_sth_hook_01_Desc_C",
+    "LocalizedName": "Midnight Blades Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_sth_hook_01_desc.BP_ipg_sth_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_sth_hook_01_IconInv.ipg_sth_hook_01_IconInv"
+  },
+  {
+    "Type": "Hook",
+    "Name": "BP_ipg_yul_hook_01_Desc_C",
+    "LocalizedName": "Bell Brigade Hook",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Hooks/bp_ipg_yul_hook_01_desc.BP_ipg_yul_hook_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Hooks/ipg_yul_hook_01_IconInv.ipg_yul_hook_01_IconInv"
+  }
+]

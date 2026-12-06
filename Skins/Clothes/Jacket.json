@@ -1,0 +1,1474 @@
+﻿[
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_amw_jacket_01_Desc_C",
+    "LocalizedName": "Nightshade Sentry Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_amw_jacket_01_desc.BP_ipg_amw_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_amw_jacket_01_IconInv.ipg_amw_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_arnpvp_jacket_01_v01_Desc_C",
+    "LocalizedName": "Triumphant Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_arnpvp_jacket_01_v01_desc.BP_ipg_arnpvp_jacket_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_arnpvp_jacket_01_v02_IconInv.ipg_arnpvp_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_arnpvp_jacket_01_v03_Desc_C",
+    "LocalizedName": "Fallen Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_arnpvp_jacket_01_v03_desc.BP_ipg_arnpvp_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_arnpvp_jacket_01_v03_IconInv.ipg_arnpvp_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_ash_jacket_01_Desc_C",
+    "LocalizedName": "Grimm's Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_ash_jacket_01_desc.BP_ipg_ash_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_ash_jacket_01_IconInv.ipg_ash_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_atr_jacket_01_Desc_C",
+    "LocalizedName": "Dark Adventurers Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_atr_jacket_01_desc.BP_ipg_atr_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_atr_jacket_01_IconInv.ipg_atr_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_bdu_jacket_01_Desc_C",
+    "LocalizedName": "Jacket of Cursed Bone",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_bdu_jacket_01_desc.BP_ipg_bdu_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_bdu_jacket_01_IconInv.ipg_bdu_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_bhu_jacket_01_Desc_C",
+    "LocalizedName": "Boarhunter Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_bhu_jacket_01_desc.BP_ipg_bhu_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_bhu_jacket_01_IconInv.ipg_bhu_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_bic_jacket_01_Desc_C",
+    "LocalizedName": "Tundra Wanderer Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_bic_jacket_01_desc.BP_ipg_bic_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_bic_jacket_01_IconInv.ipg_bic_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_bil_jacket_01_Desc_C",
+    "LocalizedName": "Bilge Rat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_bil_jacket_01_desc.BP_ipg_bil_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_bil_jacket_01_IconInv.ipg_bil_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_bil_jacket_01_v02_Desc_C",
+    "LocalizedName": "Grimy Bilge Rat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_bil_jacket_01_v02_desc.BP_ipg_bil_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_bil_jacket_01_v02_IconInv.ipg_bil_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_bil_jacket_01_v03_Desc_C",
+    "LocalizedName": "Scurvy Bilge Rat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_bil_jacket_01_v03_desc.BP_ipg_bil_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_bil_jacket_01_v03_IconInv.ipg_bil_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_brd_jacket_01_Desc_C",
+    "LocalizedName": "Maestro Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_brd_jacket_01_desc.BP_ipg_brd_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_brd_jacket_01_IconInv.ipg_brd_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_bry_jacket_02_Desc_C",
+    "LocalizedName": "Captain Briggsy's Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_bry_jacket_02_desc.BP_ipg_bry_jacket_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_bry_jacket_02_IconInv.ipg_bry_jacket_02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_bsm_jacket_01_Desc_C",
+    "LocalizedName": "Forge of the Bonesmith Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_bsm_jacket_01_desc.BP_ipg_bsm_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_bsm_jacket_01_IconInv.ipg_bsm_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_bwb_jacket_01_Desc_C",
+    "LocalizedName": "Jacket of Boneward Blade",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_bwb_jacket_01_desc.BP_ipg_bwb_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_bwb_jacket_01_IconInv.ipg_bwb_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_bwy_jacket_01_Desc_C",
+    "LocalizedName": "Spirit of Blackwyche Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_bwy_jacket_01_desc.BP_ipg_bwy_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_bwy_jacket_01_IconInv.ipg_bwy_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_cgh_jacket_01_Desc_C",
+    "LocalizedName": "Gold Hoarder Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_cgh_jacket_01_desc.BP_ipg_cgh_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_cgh_jacket_01_IconInv.ipg_cgh_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_che_jacket_01_Desc_C",
+    "LocalizedName": "Chef of the Seas Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_che_jacket_01_desc.BP_ipg_che_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_chf_jacket_01_IconInv.ipg_chf_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_cme_jacket_01_Desc_C",
+    "LocalizedName": "Merchant Alliance Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_cme_jacket_01_desc.BP_ipg_cme_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_cme_jacket_01_IconInv.ipg_cme_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_cmr_jacket_01_Desc_C",
+    "LocalizedName": "Checkmate Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_cmr_jacket_01_desc.BP_ipg_cmr_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_cmr_jacket_01_IconInv.ipg_cmr_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_cng_jacket_01_dark_Desc_C",
+    "LocalizedName": "Cunning Serpent Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_cng_jacket_01_dark_desc.BP_ipg_cng_jacket_01_dark_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_cng_jacket_01_dark_IconInv.ipg_cng_jacket_01_dark_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_con_jacket_01_Desc_C",
+    "LocalizedName": "Mauve Majestic Sovereign Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_con_jacket_01_desc.BP_ipg_con_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_con_jacket_01_IconInv.ipg_con_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_con_jacket_01_v02_Desc_C",
+    "LocalizedName": "Olive Majestic Sovereign Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_con_jacket_01_v02_desc.BP_ipg_con_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_con_jacket_01_v02_IconInv.ipg_con_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_con_jacket_01_v03_Desc_C",
+    "LocalizedName": "Majestic Sovereign Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_con_jacket_01_v03_desc.BP_ipg_con_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_con_jacket_01_v03_IconInv.ipg_con_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_con_jacket_02_Desc_C",
+    "LocalizedName": "Regal Sovereign Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_con_jacket_02_desc.BP_ipg_con_jacket_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_con_jacket_02_IconInv.ipg_con_jacket_02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_con_jacket_02_s02_Desc_C",
+    "LocalizedName": "Royal Sovereign Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_con_jacket_02_s02_desc.BP_ipg_con_jacket_02_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_con_jacket_02_s02_IconInv.ipg_con_jacket_02_s02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_con_jacket_02_s03_Desc_C",
+    "LocalizedName": "Sovereign Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_con_jacket_02_s03_desc.BP_ipg_con_jacket_02_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_con_jacket_02_s03_IconInv.ipg_con_jacket_02_s03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_con_jacket_03_Desc_C",
+    "LocalizedName": "Imperial Sovereign Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_con_jacket_03_desc.BP_ipg_con_jacket_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_con_jacket_03_IconInv.ipg_con_jacket_03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_con_jacket_03_v02_Desc_C",
+    "LocalizedName": "Emerald Imperial Sovereign Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_con_jacket_03_v02_desc.BP_ipg_con_jacket_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_con_jacket_03_v02_IconInv.ipg_con_jacket_03_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_con_jacket_03_v03_Desc_C",
+    "LocalizedName": "Stonewall Imperial Sovereign Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_con_jacket_03_v03_desc.BP_ipg_con_jacket_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_con_jacket_03_v03_IconInv.ipg_con_jacket_03_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_crg_jacket_02_Desc_C",
+    "LocalizedName": "Courage of Captaincy Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_crg_jacket_02_desc.BP_ipg_crg_jacket_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_crg_jacket_02_IconInv.ipg_crg_jacket_02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_ctg_jacket_01_Desc_C",
+    "LocalizedName": "Shoreline Scouts Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_ctg_jacket_01_desc.BP_ipg_ctg_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_ctg_jacket_01_IconInv.ipg_ctg_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_ctr_jacket_01_Desc_C",
+    "LocalizedName": "Gilded Phoenix Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_ctr_jacket_01_desc.BP_ipg_ctr_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_ctr_jacket_01_IconInv.ipg_ctr_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_ddf_jacket_01_Desc_C",
+    "LocalizedName": "Pirate Pugilist Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_ddf_jacket_01_desc.BP_ipg_ddf_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_ddf_jacket_01_IconInv.ipg_ddf_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_dpt_jacket_01_Desc_C",
+    "LocalizedName": "Daring Deceiver's Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_dpt_jacket_01_desc.BP_ipg_dpt_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_dpt_jacket_01_IconInv.ipg_dpt_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eas_jacket_01_ash_Desc_C",
+    "LocalizedName": "Jacket of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eas_jacket_01_ash_desc.BP_ipg_eas_jacket_01_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eas_jacket_01_ash_IconInv.ipg_eas_jacket_01_ash_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eas_jacket_01_Desc_C",
+    "LocalizedName": "Eastern Winds Jade Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eas_jacket_01_desc.BP_ipg_eas_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eas_jacket_01_IconInv.ipg_eas_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eas_jacket_01_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eas_jacket_01_v02_desc.BP_ipg_eas_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eas_jacket_01_v02_IconInv.ipg_eas_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eas_jacket_01_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eas_jacket_01_v03_desc.BP_ipg_eas_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eas_jacket_01_v03_IconInv.ipg_eas_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eas_jacket_02_ash_Desc_C",
+    "LocalizedName": "Short Jacket of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eas_jacket_02_ash_desc.BP_ipg_eas_jacket_02_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eas_jacket_02_ash_IconInv.ipg_eas_jacket_02_ash_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eas_jacket_02_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Pristine Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eas_jacket_02_v02_desc.BP_ipg_eas_jacket_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eas_jacket_02_v02_IconInv.ipg_eas_jacket_02_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eas_jacket_02_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Pristine Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eas_jacket_02_v03_desc.BP_ipg_eas_jacket_02_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eas_jacket_02_v03_IconInv.ipg_eas_jacket_02_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eas_jacket_04_ash_Desc_C",
+    "LocalizedName": "Dapper Jacket of the Ashen Dragon",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eas_jacket_04_ash_desc.BP_ipg_eas_jacket_04_ash_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eas_jacket_04_ash_IconInv.ipg_eas_jacket_04_ash_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eas_jacket_04_v02_Desc_C",
+    "LocalizedName": "Eastern Winds Sapphire Short Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eas_jacket_04_v02_desc.BP_ipg_eas_jacket_04_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eas_jacket_04_v02_IconInv.ipg_eas_jacket_04_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eas_jacket_04_v03_Desc_C",
+    "LocalizedName": "Eastern Winds Ruby Short Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eas_jacket_04_v03_desc.BP_ipg_eas_jacket_04_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eas_jacket_04_v03_IconInv.ipg_eas_jacket_04_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_ecp_hat_01_Desc_C",
+    "LocalizedName": "ipg_ecp_hat_01",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_ecp_hat_01_desc.BP_ipg_ecp_hat_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/PirateEmporium/Permanent/Placeholder/emporium_placeholder_0.emporium_placeholder_0"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_ecp_hat_01_Desc2_C",
+    "LocalizedName": "Eclipse Hat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_ecp_hat_01_desc2.BP_ipg_ecp_hat_01_Desc2_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Masks/ipg_ecp_hat_01_IconInv.ipg_ecp_hat_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_ecp_jacket_01_Desc_C",
+    "LocalizedName": "Eclipse Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_ecp_jacket_01_desc.BP_ipg_ecp_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_ecp_jacket_01_IconInv.ipg_ecp_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eld_jacket_01_Desc_C",
+    "LocalizedName": "Prosperous Privateer Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eld_jacket_01_desc.BP_ipg_eld_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eld_jacket_01_IconInv.ipg_eld_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_exp_jacket_01_Desc_C",
+    "LocalizedName": "Intrepid Explorer Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_exp_jacket_01_desc.BP_ipg_exp_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_exp_jacket_01_IconInv.ipg_exp_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_eye_jacket_01_Desc_C",
+    "LocalizedName": "Nine Lives Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_eye_jacket_01_desc.BP_ipg_eye_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_eye_jacket_01_IconInv.ipg_eye_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_fear_jacket_01_Desc_C",
+    "LocalizedName": "Wicked Web Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_fear_jacket_01_desc.BP_ipg_fear_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_fear_jacket_01_IconInv.ipg_fear_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_flm_jacket_01_Desc_C",
+    "LocalizedName": "Bloodstone Dragon Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_flm_jacket_01_desc.BP_ipg_flm_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_dkf_jacket_01_IconInv.ipg_dkf_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_fms_jacket_01_Desc_C",
+    "LocalizedName": "Famous Pirate Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_fms_jacket_01_desc.BP_ipg_fms_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_fms_jacket_01_IconInv.ipg_fms_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_gdl_jacket_01_Desc_C",
+    "LocalizedName": "Gold Leaf Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_gdl_jacket_01_desc.BP_ipg_gdl_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_gdl_jacket_01_IconInv.ipg_gdl_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_gkg_jacket_01_Desc_C",
+    "LocalizedName": "King's Ransom Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_gkg_jacket_01_desc.BP_ipg_gkg_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_gkg_jacket_01_IconInv.ipg_gkg_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_gkg_jacket_01_v01_Desc_C",
+    "LocalizedName": "False King's Ransom Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_gkg_jacket_01_v01_desc.BP_ipg_gkg_jacket_01_v01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_gkg_jacket_01_v01_IconInv.ipg_gkg_jacket_01_v01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_gpd_jacket_01_Desc_C",
+    "LocalizedName": "Warring Seas Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_gpd_jacket_01_desc.BP_ipg_gpd_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_gpd_jacket_01_IconInv.ipg_gpd_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_grm_jacket_01_Desc_C",
+    "LocalizedName": "Inner Sanctum Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_grm_jacket_01_desc.BP_ipg_grm_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_grm_jacket_01_IconInv.ipg_grm_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_hal_jacket_01_Desc_C",
+    "LocalizedName": "Jacket of the Damned",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_hal_jacket_01_desc.BP_ipg_hal_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_hal_jacket_01_IconInv.ipg_hal_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_hel_jacket_01_Desc_C",
+    "LocalizedName": "Heroic Helm's Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_hel_jacket_01_desc.BP_ipg_hel_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_hlm_jacket_01_IconInv.ipg_hlm_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_hlm_jacket_01_ssd_Desc_C",
+    "LocalizedName": "Painted Peacock Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_hlm_jacket_01_ssd_desc.BP_ipg_hlm_jacket_01_ssd_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_hlm_jacket_01_ssd_IconInv.ipg_hlm_jacket_01_ssd_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_hnt_jacket_01_Desc_C",
+    "LocalizedName": "Legendary Hunter's Call Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_hnt_jacket_01_desc.BP_ipg_hnt_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_hnt_jacket_01_IconInv.ipg_hnt_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_hwm_jacket_01_Desc_C",
+    "LocalizedName": "Hunter Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_hwm_jacket_01_desc.BP_ipg_hwm_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_hwm_jacket_01_IconInv.ipg_hwm_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_hwm_jacket_01_mer_Desc_C",
+    "LocalizedName": "Ocean Hunter Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_hwm_jacket_01_mer_desc.BP_ipg_hwm_jacket_01_mer_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_hwm_jacket_01_mer_IconInv.ipg_hwm_jacket_01_mer_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_hwm_jacket_01_v02_Desc_C",
+    "LocalizedName": "Dawn Hunter Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_hwm_jacket_01_v02_desc.BP_ipg_hwm_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_hwm_jacket_01_v02_IconInv.ipg_hwm_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_hwm_jacket_01_v03_Desc_C",
+    "LocalizedName": "Twilight Hunter Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_hwm_jacket_01_v03_desc.BP_ipg_hwm_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_hwm_jacket_01_v03_IconInv.ipg_hwm_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_hwm_jacket_03_Desc_C",
+    "LocalizedName": "Nightfall Hunter Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_hwm_jacket_03_desc.BP_ipg_hwm_jacket_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_hwm_jacket_03_IconInv.ipg_hwm_jacket_03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_irt_jacket_01_Desc_C",
+    "LocalizedName": "Iron Turtle Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_irt_jacket_01_desc.BP_ipg_irt_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_irt_jacket_01_IconInv.ipg_irt_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_01_Desc_C",
+    "LocalizedName": "Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_01_desc.BP_ipg_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_01_IconInv.ipg_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_01_s02_Desc_C",
+    "LocalizedName": "Renegade Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_01_s02_desc.BP_ipg_jacket_01_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_01_s02_IconInv.ipg_jacket_01_s02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_01_s03_Desc_C",
+    "LocalizedName": "Rogue Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_01_s03_desc.BP_ipg_jacket_01_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_01_s03_IconInv.ipg_jacket_01_s03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_02_Desc_C",
+    "LocalizedName": "Jackets",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_02_desc.BP_ipg_jacket_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_02_IconInv.ipg_jacket_02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_03_Desc_C",
+    "LocalizedName": "Rotten Bilge Rat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_03_desc.BP_ipg_jacket_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_03_IconInv.ipg_jacket_03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_03_v02_Desc_C",
+    "LocalizedName": "Dirty Rotten Bilge Rat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_03_v02_desc.BP_ipg_jacket_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_03_v02_IconInv.ipg_jacket_03_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_03_v03_Desc_C",
+    "LocalizedName": "Foul Rotten Bilge Rat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_03_v03_desc.BP_ipg_jacket_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_03_v03_IconInv.ipg_jacket_03_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_05_Desc_C",
+    "LocalizedName": "Seafoam Castaway Bilge Rat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_05_desc.BP_ipg_jacket_05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_05_IconInv.ipg_jacket_05_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_05_v02_Desc_C",
+    "LocalizedName": "Castaway Bilge Rat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_05_v02_desc.BP_ipg_jacket_05_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_05_v02_IconInv.ipg_jacket_05_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_05_v03_Desc_C",
+    "LocalizedName": "Bedraggled Castaway Bilge Rat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_05_v03_desc.BP_ipg_jacket_05_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_05_v03_IconInv.ipg_jacket_05_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_06_Desc_C",
+    "LocalizedName": "Rakish Jacket and Scarf",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_06_desc.BP_ipg_jacket_06_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_06_IconInv.ipg_jacket_06_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_07_Desc_C",
+    "LocalizedName": "Jackets",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_07_desc.BP_ipg_jacket_07_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_07_IconInv.ipg_jacket_07_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_08_Desc_C",
+    "LocalizedName": "Legendary Bone Hunter Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_08_desc.BP_ipg_jacket_08_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_jacket_08_IconInv.ipg_jacket_08_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_09_Desc_C",
+    "LocalizedName": "Crimson Corsair Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_09_desc.BP_ipg_jacket_09_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_09_IconInv.ipg_jacket_09_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_09_v02_Desc_C",
+    "LocalizedName": "Corsair Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_09_v02_desc.BP_ipg_jacket_09_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_09_v02_IconInv.ipg_jacket_09_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_09_v03_Desc_C",
+    "LocalizedName": "Sandy Corsair Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_09_v03_desc.BP_ipg_jacket_09_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_09_v03_IconInv.ipg_jacket_09_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_10_Desc_C",
+    "LocalizedName": "Hardy Longcoat",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_10_desc.BP_ipg_jacket_10_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_10_IconInv.ipg_jacket_10_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_10_legtav_Desc_C",
+    "LocalizedName": "Jackets",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_10_legtav_desc.BP_ipg_jacket_10_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_10_legtav_IconInv.ipg_jacket_10_legtav_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_11_Desc_C",
+    "LocalizedName": "Mender's Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_11_desc.BP_ipg_jacket_11_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_11_IconInv.ipg_jacket_11_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_13_Desc_C",
+    "LocalizedName": "Jackets",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_13_desc.BP_ipg_jacket_13_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_13_IconInv.ipg_jacket_13_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_14_Desc_C",
+    "LocalizedName": "Jackets",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_14_desc.BP_ipg_jacket_14_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_14_IconInv.ipg_jacket_14_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_14_preblack_Desc_C",
+    "LocalizedName": "Black Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_14_preblack_desc.BP_ipg_jacket_14_preblack_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_14_preblack_IconInv.ipg_jacket_14_preblack_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_14_tvs_Desc_C",
+    "LocalizedName": "Amethyst Mercenary Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_14_tvs_desc.BP_ipg_jacket_14_tvs_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_jacket_14_tvs_IconInv.ipg_jacket_14_tvs_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_14_xli_Desc_C",
+    "LocalizedName": "Mercenary Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_14_xli_desc.BP_ipg_jacket_14_xli_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_14_xli_IconInv.ipg_jacket_14_xli_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_14_yell_Desc_C",
+    "LocalizedName": "Golden Banana Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_14_yell_desc.BP_ipg_jacket_14_yell_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_jacket_14_yell_IconInv.ipg_jacket_14_yell_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_15_Desc_C",
+    "LocalizedName": "Jackets",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_15_desc.BP_ipg_jacket_15_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_15_IconInv.ipg_jacket_15_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_15_legtav_Desc_C",
+    "LocalizedName": "Mysterious Stranger Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_15_legtav_desc.BP_ipg_jacket_15_legtav_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_jacket_15_legtav_IconInv.ipg_jacket_15_legtav_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_17_Desc_C",
+    "LocalizedName": "Jackets",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_17_desc.BP_ipg_jacket_17_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_17_IconInv.ipg_jacket_17_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_19_Desc_C",
+    "LocalizedName": "Sailor Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_19_desc.BP_ipg_jacket_19_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_19_IconInv.ipg_jacket_19_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_20_Desc_C",
+    "LocalizedName": "High Collar Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_20_desc.BP_ipg_jacket_20_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_20_IconInv.ipg_jacket_20_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_21_Desc_C",
+    "LocalizedName": "Midshipman's Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_21_desc.BP_ipg_jacket_21_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_21_IconInv.ipg_jacket_21_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_23_Desc_C",
+    "LocalizedName": "Hardy Ruffian Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_23_desc.BP_ipg_jacket_23_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_23_IconInv.ipg_jacket_23_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_23_v02_Desc_C",
+    "LocalizedName": "Ruffian Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_23_v02_desc.BP_ipg_jacket_23_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_23_v02_IconInv.ipg_jacket_23_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_23_v03_Desc_C",
+    "LocalizedName": "Plucky Ruffian Sea Dog Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_23_v03_desc.BP_ipg_jacket_23_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_23_v03_IconInv.ipg_jacket_23_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_jacket_controller_Desc_C",
+    "LocalizedName": "Ferryman Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_jacket_controller_desc.BP_ipg_jacket_controller_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_jacket_controller_IconInv.ipg_jacket_controller_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_kng_jacket_01_Desc_C",
+    "LocalizedName": "Crustacean Courtly Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_kng_jacket_01_desc.BP_ipg_kng_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_kng_jacket_01_IconInv.ipg_kng_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_kng_jacket_01_v02_Desc_C",
+    "LocalizedName": "Piscine Courtly Jacket ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_kng_jacket_01_v02_desc.BP_ipg_kng_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_kng_jacket_01_v02_IconInv.ipg_kng_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_kng_jacket_01_v03_Desc_C",
+    "LocalizedName": "Simian Courtly Jacket ",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_kng_jacket_01_v03_desc.BP_ipg_kng_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_kng_jacket_01_v03_IconInv.ipg_kng_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_kng_jacket_01_v04_Desc_C",
+    "LocalizedName": "Cephalopod Courtly Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_kng_jacket_01_v04_desc.BP_ipg_kng_jacket_01_v04_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_kng_jacket_01_v04_IconInv.ipg_kng_jacket_01_v04_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_kng_jacket_01_v05_Desc_C",
+    "LocalizedName": "Avian Courtly Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_kng_jacket_01_v05_desc.BP_ipg_kng_jacket_01_v05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_kng_jacket_01_v05_IconInv.ipg_kng_jacket_01_v05_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_krk_jacket_01_Desc_C",
+    "LocalizedName": "Kraken's Ruin Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_krk_jacket_01_desc.BP_ipg_krk_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_krk_jacket_01_IconInv.ipg_krk_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_lck_jacket_01_Desc_C",
+    "LocalizedName": "Lucky Hand Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_lck_jacket_01_desc.BP_ipg_lck_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_lck_jacket_01_IconInv.ipg_lck_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legblk_jacket_01_Desc_C",
+    "LocalizedName": "Forsaken Ashes Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legblk_jacket_01_desc.BP_ipg_legblk_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legblk_jacket_01_IconInv.ipg_legblk_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legblk_jacket_01_rstsku_01_Desc_C",
+    "LocalizedName": "Rusted Skulls Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legblk_jacket_01_rstsku_01_desc.BP_ipg_legblk_jacket_01_rstsku_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legblk_jacket_01_rstsku_01_IconInv.ipg_legblk_jacket_01_rstsku_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legblk_jacket_01_v02_Desc_C",
+    "LocalizedName": "Scorched Forsaken Ashes Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legblk_jacket_01_v02_desc.BP_ipg_legblk_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legblk_jacket_01_v02_IconInv.ipg_legblk_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legblk_jacket_01_v03_Desc_C",
+    "LocalizedName": "Seared Forsaken Ashes Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legblk_jacket_01_v03_desc.BP_ipg_legblk_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legblk_jacket_01_v03_IconInv.ipg_legblk_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legcol_jacket_01_Desc_C",
+    "LocalizedName": "Frostbite Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legcol_jacket_01_desc.BP_ipg_legcol_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legcol_jacket_01_IconInv.ipg_legcol_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legcra_jacket_01_Desc_C",
+    "LocalizedName": "Ocean Crawler Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legcra_jacket_01_desc.BP_ipg_legcra_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legcra_jacket_01_IconInv.ipg_legcra_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legcra_jacket_01_v02_Desc_C",
+    "LocalizedName": "Azure Ocean Crawler Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legcra_jacket_01_v02_desc.BP_ipg_legcra_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legcra_jacket_01_v02_IconInv.ipg_legcra_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legcra_jacket_01_v03_Desc_C",
+    "LocalizedName": "Deep Ocean Crawler Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legcra_jacket_01_v03_desc.BP_ipg_legcra_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legcra_jacket_01_v03_IconInv.ipg_legcra_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legfer_jacket_01_Desc_C",
+    "LocalizedName": "Legendary Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legfer_jacket_01_desc.BP_ipg_legfer_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legfer_jacket_01_IconInv.ipg_legfer_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_leggho_jacket_01_Desc_C",
+    "LocalizedName": "Ghost Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_leggho_jacket_01_desc.BP_ipg_leggho_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_leggho_jacket_01_IconInv.ipg_leggho_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_leggho_jacket_01_v02_Desc_C",
+    "LocalizedName": "Guardian Ghost Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_leggho_jacket_01_v02_desc.BP_ipg_leggho_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_leggho_jacket_01_v02_IconInv.ipg_leggho_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legice_jacket_01_Desc_C",
+    "LocalizedName": "Frozen Horizon Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legice_jacket_01_desc.BP_ipg_legice_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legice_jacket_01_IconInv.ipg_legice_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legivo_jacket_01_Desc_C",
+    "LocalizedName": "Cultured Aristocrat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legivo_jacket_01_desc.BP_ipg_legivo_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legivo_jacket_01_IconInv.ipg_legivo_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legivo_jacket_01_pnr_Desc_C",
+    "LocalizedName": "Silver Blade Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legivo_jacket_01_pnr_desc.BP_ipg_legivo_jacket_01_pnr_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legivo_jacket_01_pnr_IconInv.ipg_legivo_jacket_01_pnr_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legivo_jacket_01_pnr_v02_Desc_C",
+    "LocalizedName": "Sapphire Blade Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legivo_jacket_01_pnr_v02_desc.BP_ipg_legivo_jacket_01_pnr_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legivo_jacket_01_pnr_v02_IconInv.ipg_legivo_jacket_01_pnr_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legivo_jacket_01_v02_Desc_C",
+    "LocalizedName": "Aristocrat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legivo_jacket_01_v02_desc.BP_ipg_legivo_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legivo_jacket_01_v02_IconInv.ipg_legivo_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legkra_jacket_01_Desc_C",
+    "LocalizedName": "Kraken Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legkra_jacket_01_desc.BP_ipg_legkra_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legkra_jacket_01_IconInv.ipg_legkra_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legkra_jacket_01_v02_Desc_C",
+    "LocalizedName": "Venomous Kraken Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legkra_jacket_01_v02_desc.BP_ipg_legkra_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legkra_jacket_01_v02_IconInv.ipg_legkra_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legkra_jacket_01_v03_Desc_C",
+    "LocalizedName": "Inky Kraken Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legkra_jacket_01_v03_desc.BP_ipg_legkra_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legkra_jacket_01_v03_IconInv.ipg_legkra_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legpar_jacket_01_Desc_C",
+    "LocalizedName": "Parrot Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legpar_jacket_01_desc.BP_ipg_legpar_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legpar_jacket_01_IconInv.ipg_legpar_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legpar_jacket_01_v02_Desc_C",
+    "LocalizedName": "Sunshine Parrot Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legpar_jacket_01_v02_desc.BP_ipg_legpar_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legpar_jacket_01_v02_IconInv.ipg_legpar_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legpar_jacket_01_v03_Desc_C",
+    "LocalizedName": "Nightshine Parrot Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legpar_jacket_01_v03_desc.BP_ipg_legpar_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legpar_jacket_01_v03_IconInv.ipg_legpar_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legros_jacket_01_Desc_C",
+    "LocalizedName": "Wild Rose Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legros_jacket_01_desc.BP_ipg_legros_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legros_jacket_01_IconInv.ipg_legros_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legros_jacket_01_v02_Desc_C",
+    "LocalizedName": "Thriving Wild Rose Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legros_jacket_01_v02_desc.BP_ipg_legros_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legros_jacket_01_v02_IconInv.ipg_legros_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legske_jacket_01_Desc_C",
+    "LocalizedName": "Bone Crusher Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legske_jacket_01_desc.BP_ipg_legske_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legske_jacket_01_IconInv.ipg_legske_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legske_jacket_01_rstsku_03_Desc_C",
+    "LocalizedName": "Rusted Skulls Braced Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legske_jacket_01_rstsku_03_desc.BP_ipg_legske_jacket_01_rstsku_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legske_jacket_01_rstsku_03_IconInv.ipg_legske_jacket_01_rstsku_03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legske_jacket_01_v02_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legske_jacket_01_v02_desc.BP_ipg_legske_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legske_jacket_01_v02_IconInv.ipg_legske_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legske_jacket_01_v03_Desc_C",
+    "LocalizedName": "Fearless Bone Crusher Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legske_jacket_01_v03_desc.BP_ipg_legske_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legske_jacket_01_v03_IconInv.ipg_legske_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legske_jacket_01_v05_Desc_C",
+    "LocalizedName": "Obsidian Bone Crusher Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legske_jacket_01_v05_desc.BP_ipg_legske_jacket_01_v05_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_legske_jacket_01_v05_IconInv.ipg_legske_jacket_01_v05_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legund_jacket_01_Desc_C",
+    "LocalizedName": "Jacket of The Wailing Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legund_jacket_01_desc.BP_ipg_legund_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legund_jacket_01_IconInv.ipg_legund_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legund_jacket_01_v02_Desc_C",
+    "LocalizedName": "Jacket of the Bristling Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legund_jacket_01_v02_desc.BP_ipg_legund_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legund_jacket_01_v02_IconInv.ipg_legund_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_legund_jacket_01_v03_Desc_C",
+    "LocalizedName": "Jacket of The Silent Barnacle",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_legund_jacket_01_v03_desc.BP_ipg_legund_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_legund_jacket_01_v03_IconInv.ipg_legund_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mgh_jacket_01_Desc_C",
+    "LocalizedName": "Hungering One Hunter's Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mgh_jacket_01_desc.BP_ipg_mgh_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_mgh_jacket_01_IconInv.ipg_mgh_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mhs_jacket_01_Desc_C",
+    "LocalizedName": "Master of the High Seas Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mhs_jacket_01_desc.BP_ipg_mhs_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_mhs_jacket_01_IconInv.ipg_mhs_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_Ipg_mst_jacket_01_Desc_C",
+    "LocalizedName": "Morningstar Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mst_jacket_01_desc.BP_Ipg_mst_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_mst_jacket_01_IconInv.ipg_mst_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mst_jacket_01_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Dress Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mst_jacket_01_v02_desc.BP_ipg_mst_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_mst_jacket_01_v02_IconInv.ipg_mst_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_Ipg_mst_jacket_02_Desc_C",
+    "LocalizedName": "Morningstar Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mst_jacket_02_desc.BP_Ipg_mst_jacket_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_mst_jacket_02_IconInv.ipg_mst_jacket_02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mst_jacket_02_v02_Desc_C",
+    "LocalizedName": "Rising Morningstar Crew Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mst_jacket_02_v02_desc.BP_ipg_mst_jacket_02_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_mst_jacket_02_v02_IconInv.ipg_mst_jacket_02_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mut_jacket_01_Desc_C",
+    "LocalizedName": "Executive Admiral Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mut_jacket_01_desc.BP_ipg_mut_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_mut_jacket_01_IconInv.ipg_mut_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mut_jacket_01_v02_Desc_C",
+    "LocalizedName": "Redcoat Executive Admiral Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mut_jacket_01_v02_desc.BP_ipg_mut_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_mut_jacket_01_v02_IconInv.ipg_mut_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mut_jacket_01_v03_Desc_C",
+    "LocalizedName": "Blackcoat Executive Admiral Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mut_jacket_01_v03_desc.BP_ipg_mut_jacket_01_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_mut_jacket_01_v03_IconInv.ipg_mut_jacket_01_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mut_jacket_02_Desc_C",
+    "LocalizedName": "Admiral Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mut_jacket_02_desc.BP_ipg_mut_jacket_02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_mut_jacket_02_IconInv.ipg_mut_jacket_02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mut_jacket_02_s02_Desc_C",
+    "LocalizedName": "Ceremonial Admiral Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mut_jacket_02_s02_desc.BP_ipg_mut_jacket_02_s02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_mut_jacket_02_s02_IconInv.ipg_mut_jacket_02_s02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mut_jacket_02_s03_Desc_C",
+    "LocalizedName": "Stygian Admiral Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mut_jacket_02_s03_desc.BP_ipg_mut_jacket_02_s03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_mut_jacket_02_s03_IconInv.ipg_mut_jacket_02_s03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mut_jacket_03_Desc_C",
+    "LocalizedName": "Distinguished Admiral Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mut_jacket_03_desc.BP_ipg_mut_jacket_03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_mut_jacket_03_IconInv.ipg_mut_jacket_03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mut_jacket_03_v02_Desc_C",
+    "LocalizedName": "Redcoat Grand Admiral Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mut_jacket_03_v02_desc.BP_ipg_mut_jacket_03_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_mut_jacket_03_v02_IconInv.ipg_mut_jacket_03_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_mut_jacket_03_v03_Desc_C",
+    "LocalizedName": "Grand Admiral Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_mut_jacket_03_v03_desc.BP_ipg_mut_jacket_03_v03_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/jackets/ipg_mut_jacket_03_v03_IconInv.ipg_mut_jacket_03_v03_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_nhn_jacket_01_Desc_C",
+    "LocalizedName": "Silver Sepulchre Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_nhn_jacket_01_desc.BP_ipg_nhn_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_nhn_jacket_01_IconInv.ipg_nhn_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_nhn_jacket_01_v02_Desc_C",
+    "LocalizedName": "Sunlit Sepulchre Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_nhn_jacket_01_v02_desc.BP_ipg_nhn_jacket_01_v02_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_nhn_jacket_01_v02_IconInv.ipg_nhn_jacket_01_v02_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_obp_jacket_01_Desc_C",
+    "LocalizedName": "Oyster's Prize Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_obp_jacket_01_desc.BP_ipg_obp_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_obp_jacket_01_IconInv.ipg_obp_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_plg_jacket_01_Desc_C",
+    "LocalizedName": "Sawbones Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_plg_jacket_01_desc.BP_ipg_plg_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_plg_jacket_01_IconInv.ipg_plg_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_prl_jacket_01_Desc_C",
+    "LocalizedName": "Pirate Lord Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_prl_jacket_01_desc.BP_ipg_prl_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_prl_jacket_01_IconInv.ipg_prl_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_pty_jacket_01_Desc_C",
+    "LocalizedName": "Party Boat Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_pty_jacket_01_desc.BP_ipg_pty_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_pty_jacket_01_IconInv.ipg_pty_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_roo_jacket_01_Desc_C",
+    "LocalizedName": "Proud Plume Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_roo_jacket_01_desc.BP_ipg_roo_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_roo_jacket_01_IconInv.ipg_roo_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_roy_jacket_01_Desc_C",
+    "LocalizedName": "Regal Fortune Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_roy_jacket_01_desc.BP_ipg_roy_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_roy_jacket_01_IconInv.ipg_roy_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_rpr_jacket_01_Desc_C",
+    "LocalizedName": "Reaper's Bones Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_rpr_jacket_01_desc.BP_ipg_rpr_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_rpr_jacket_01_IconInv.ipg_rpr_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_rre_jacket_01_Desc_C",
+    "LocalizedName": "Riptide Rodeo Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_rre_jacket_01_desc.BP_ipg_rre_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_rre_jacket_01_IconInv.ipg_rre_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_rub_jacket_01_Desc_C",
+    "LocalizedName": "Rare Regalia Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_rub_jacket_01_desc.BP_ipg_rub_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_rub_jacket_01_IconInv.ipg_rub_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_s19a_jacket_01_Desc_C",
+    "LocalizedName": "Guardian Chief's Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_s19a_jacket_01_desc.BP_ipg_s19a_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_s19a_jacket_01_IconInv.ipg_s19a_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_s5_jacket_01_Desc_C",
+    "LocalizedName": "Snug Scarf Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_s5_jacket_01_desc.BP_ipg_s5_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_s5_jacket_01_IconInv.ipg_s5_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_s7_jacket_01_Desc_C",
+    "LocalizedName": "Merrick's Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_s7_jacket_01_desc.BP_ipg_s7_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_s7_jacket_01_IconInv.ipg_s7_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_sds_jacket_01_Desc_C",
+    "LocalizedName": "Sudds' Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_sds_jacket_01_desc.BP_ipg_sds_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_sds_jacket_01_IconInv.ipg_sds_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_sfl_jacket_01_Desc_C",
+    "LocalizedName": "Scene Stealer Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_sfl_jacket_01_desc.BP_ipg_sfl_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_sfl_jacket_01_IconInv.ipg_sfl_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_shw_jacket_01_Desc_C",
+    "LocalizedName": "Shadow Tide Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_shw_jacket_01_desc.BP_ipg_shw_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_shw_jacket_01_IconInv.ipg_shw_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_slc_jacket_01_Desc_C",
+    "LocalizedName": "Silver Coin Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_slc_jacket_01_desc.BP_ipg_slc_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_slc_jacket_01_IconInv.ipg_slc_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_smc_jacket_01_Desc_C",
+    "LocalizedName": "Stormfish Chaser Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_smc_jacket_01_desc.BP_ipg_smc_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_smc_jacket_01_IconInv.ipg_smc_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_smg_jacket_01_Desc_C",
+    "LocalizedName": "Smuggler Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_smg_jacket_01_desc.BP_ipg_smg_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_smg_jacket_01_IconInv.ipg_smg_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_spa_jacket_01_Desc_C",
+    "LocalizedName": "Naval Commander Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_spa_jacket_01_desc.BP_ipg_spa_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_spa_jacket_01_IconInv.ipg_spa_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_spd_jacket_01_Desc_C",
+    "LocalizedName": "Spider's Venom Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_spd_jacket_01_desc.BP_ipg_spd_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_spd_jacket_01_IconInv.ipg_spd_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_sth_jacket_01_Desc_C",
+    "LocalizedName": "Midnight Blades Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_sth_jacket_01_desc.BP_ipg_sth_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_sth_jacket_01_IconInv.ipg_sth_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_tor_jacket_01_Desc_C",
+    "LocalizedName": "Dynasty of the Deep Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_tor_jacket_01_desc.BP_ipg_tor_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_tor_jacket_01_IconInv.ipg_tor_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_trd_jacket_01_Desc_C",
+    "LocalizedName": "Well-Travelled Trader Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_trd_jacket_01_desc.BP_ipg_trd_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_trd_jacket_01_IconInv.ipg_trd_jacket_01_IconInv"
+  },
+  {
+    "Type": "Jacket",
+    "Name": "BP_ipg_yul_jacket_01_Desc_C",
+    "LocalizedName": "Bell Brigade Jacket",
+    "ModelPath": "/Game/Blueprints/Character/IPG/Wardrobe/Jackets/bp_ipg_yul_jacket_01_desc.BP_ipg_yul_jacket_01_Desc_C",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/Character/IPG/Wardrobe/Jackets/ipg_yul_jacket_01_IconInv.ipg_yul_jacket_01_IconInv"
+  }
+]

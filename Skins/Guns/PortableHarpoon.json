@@ -1,0 +1,354 @@
+[
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_arn_luc_01_a",
+    "LocalizedName": "Lucky Hand Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_arn_luc_01_a.wpn_harpoon_gun_arn_luc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_arn_luc_01_a_IconInv.wpn_harpoon_gun_arn_luc_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_bcr_01_a",
+    "LocalizedName": "Bonechiller Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_bcr_01_a.wpn_harpoon_gun_bcr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_bcr_01_a_IconInv.wpn_harpoon_gun_bcr_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_bdg_01_a",
+    "LocalizedName": "Obsidian Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_bdg_01_a.wpn_harpoon_gun_bdg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_bdg_01_a_IconInv.wpn_harpoon_gun_bdg_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_bic_01_a",
+    "LocalizedName": "Tundra Wanderer Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_bic_01_a.wpn_harpoon_gun_bic_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_bic_01_a_IconInv.wpn_harpoon_gun_bic_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_blb_01_a",
+    "LocalizedName": "Dark Warsmith Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_blb_01_a.wpn_harpoon_gun_blb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_blb_01_a_IconInv.wpn_harpoon_gun_blb_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_blb_01_a_v02",
+    "LocalizedName": "Dire Dark Warsmith Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_blb_01_a.wpn_harpoon_gun_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_harpoon_gun_blb_01_a_v02.wpn_harpoon_gun_blb_01_a_v02",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_blb_01_a_v02_IconInv.wpn_harpoon_gun_blb_01_a_v02_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_blb_01_a_v03",
+    "LocalizedName": "Damned Dark Warsmith Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_blb_01_a.wpn_harpoon_gun_blb_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_harpoon_gun_blb_01_a_v03.wpn_harpoon_gun_blb_01_a_v03",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_blb_01_a_v03_IconInv.wpn_harpoon_gun_blb_01_a_v03_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_ble_01_a",
+    "LocalizedName": "Alter Ego Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_ble_01_a.wpn_harpoon_gun_ble_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_ble_01_a_IconInv.wpn_harpoon_gun_ble_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_blk_01_a",
+    "LocalizedName": "Forsaken Ashes Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_blk_01_a.wpn_harpoon_gun_blk_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_blk_01_a_IconInv.wpn_harpoon_gun_blk_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_bwy_01_a",
+    "LocalizedName": "Spirit of Blackwyche Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_bwy_01_a.wpn_harpoon_gun_bwy_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_bwy_01_a_IconInv.wpn_harpoon_gun_bwy_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_cel_01_a",
+    "LocalizedName": "Lodestar Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_cel_01_a.wpn_harpoon_gun_cel_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_cel_01_a_IconInv.wpn_harpoon_gun_cel_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_cel_01_b",
+    "LocalizedName": "Cardinal Lodestar Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_cel_01_b.wpn_harpoon_gun_cel_01_b",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_cel_01_b_IconInv.wpn_harpoon_gun_cel_01_b_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_cor_01_a",
+    "LocalizedName": "Dashing Duellist Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_cor_01_a.wpn_harpoon_gun_cor_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_cor_01_a_IconInv.wpn_harpoon_gun_cor_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_cre_01_a",
+    "LocalizedName": "Gilded Phoenix Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_cre_01_a.wpn_harpoon_gun_cre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_cre_01_a_IconInv.wpn_harpoon_gun_cre_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_dco_01_a",
+    "LocalizedName": "Dark Skies Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_dco_01_a.wpn_harpoon_gun_dco_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_dco_01_a_IconInv.wpn_harpoon_gun_dco_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_ddf_01_a",
+    "LocalizedName": "Pirate Pugilist Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_ddf_01_a.wpn_harpoon_gun_ddf_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_ddf_01_a_IconInv.wpn_harpoon_gun_ddf_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_elb_01_a",
+    "LocalizedName": "Royal Sovereign Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_elb_01_a.wpn_harpoon_gun_elb_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_elb_01_a_IconInv.wpn_harpoon_gun_elb_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_gkg_01_a",
+    "LocalizedName": "King's Ransom Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_gkg_01_a.wpn_harpoon_gun_gkg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_gkg_01_a_IconInv.wpn_harpoon_gun_gkg_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_gkg_01_a_v01",
+    "LocalizedName": "False King's Ransom Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_gkg_01_a.wpn_harpoon_gun_gkg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_harpoon_gun_gkg_01_a_v01.wpn_harpoon_gun_gkg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_gkg_01_a_v01_IconInv.wpn_harpoon_gun_gkg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_grd_01_a",
+    "LocalizedName": "Bosun Brewmaster Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_grd_01_a.wpn_harpoon_gun_grd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_grd_01_a_IconInv.wpn_harpoon_gun_grd_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_irt_01_a",
+    "LocalizedName": "Iron Turtle Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_irt_01_a.wpn_harpoon_gun_irt_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_irt_01_a_IconInv.wpn_harpoon_gun_irt_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_jms_01_a",
+    "LocalizedName": "Deadlock Jailer Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_jms_01_a.wpn_harpoon_gun_jms_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_jms_01_a_IconInv.wpn_harpoon_gun_jms_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_jst_01_a",
+    "LocalizedName": "Motley Mariner Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_jst_01_a.wpn_harpoon_gun_jst_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_jst_01_a_IconInv.wpn_harpoon_gun_jst_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_klw_01_a",
+    "LocalizedName": "Killer Whale Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_klw_01_a.wpn_harpoon_gun_klw_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_klw_01_a_IconInv.wpn_harpoon_gun_klw_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_kri_01_a",
+    "LocalizedName": "Skin Scriber Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_kri_01_a.wpn_harpoon_gun_kri_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_kri_01_a_IconInv.wpn_harpoon_gun_kri_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_leg_01_a",
+    "LocalizedName": "[PH] Legendary Harpoon Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_leg_01_a.wpn_harpoon_gun_leg_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_leg_01_a_IconInv.wpn_harpoon_gun_leg_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_leg_01_a_v01",
+    "LocalizedName": "Legendary Fortune Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_leg_01_a.wpn_harpoon_gun_leg_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/wpn_harpoon_gun_leg_01_a_v01.wpn_harpoon_gun_leg_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_leg_01_a_v01_IconInv.wpn_harpoon_gun_leg_01_a_v01_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_lmp_01_a",
+    "LocalizedName": "Lamplighter Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_lmp_01_a.wpn_harpoon_gun_lmp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_lmp_01_a_IconInv.wpn_harpoon_gun_lmp_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_pol_01_a",
+    "LocalizedName": "Admiral Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_pol_01_a.wpn_harpoon_gun_pol_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_pol_01_a_IconInv.wpn_harpoon_gun_pol_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_pty_01_a",
+    "LocalizedName": "Party Boat Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_pty_01_a.wpn_harpoon_gun_pty_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_pty_01_a_IconInv.wpn_harpoon_gun_pty_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_roc_01_a",
+    "LocalizedName": "Rococo Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_roc_01_a.wpn_harpoon_gun_roc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_roc_01_a_IconInv.wpn_harpoon_gun_roc_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_rpr_01_a",
+    "LocalizedName": "Reaper's Bones Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_rpr_01_a.wpn_harpoon_gun_rpr_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_rpr_01_a_IconInv.wpn_harpoon_gun_rpr_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_rre_01_a",
+    "LocalizedName": "Riptide Rodeo Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_rre_01_a.wpn_harpoon_gun_rre_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_rre_01_a_IconInv.wpn_harpoon_gun_rre_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_sab_01_a",
+    "LocalizedName": "Night Wulf Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_sab_01_a.wpn_harpoon_gun_sab_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_sab_01_a_IconInv.wpn_harpoon_gun_sab_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_sab_01_a_v01",
+    "LocalizedName": "Lone Night Wulf Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_sab_01_a.wpn_harpoon_gun_sab_01_a",
+    "MaterialPath": "/Game/Materials/Props/Weapons/Variation/wpn_harpoon_gun_sab_01_a_v01.wpn_harpoon_gun_sab_01_a_v01",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_sab_01_a_v01_IconInv.wpn_harpoon_gun_sab_01_a_v01_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_slc_01_a",
+    "LocalizedName": "Silver Coin Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_slc_01_a.wpn_harpoon_gun_slc_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_slc_01_a_IconInv.wpn_harpoon_gun_slc_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_smp_01_a",
+    "LocalizedName": "Sailor Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_smp_01_a.wpn_harpoon_gun_smp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_smp_01_a_IconInv.wpn_harpoon_gun_smp_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_snd_01_a",
+    "LocalizedName": "Dreamers' Dust Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_snd_01_a.wpn_harpoon_gun_snd_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_snd_01_a_IconInv.wpn_harpoon_gun_snd_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_stl_01_a",
+    "LocalizedName": "Shadow Tide Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_stl_01_a.wpn_harpoon_gun_stl_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_stl_01_a_IconInv.wpn_harpoon_gun_stl_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_tor_01_a",
+    "LocalizedName": "Dynasty of the Deep Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_tor_01_a.wpn_harpoon_gun_tor_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_tor_01_a_IconInv.wpn_harpoon_gun_tor_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_val_01_a",
+    "LocalizedName": "Reaper's Heart Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_val_01_a.wpn_harpoon_gun_val_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_val_01_a_IconInv.wpn_harpoon_gun_val_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_vmp_01_a",
+    "LocalizedName": "Crimson Crypt Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_vmp_01_a.wpn_harpoon_gun_vmp_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_vmp_01_a_IconInv.wpn_harpoon_gun_vmp_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_wih_01_a",
+    "LocalizedName": "Coral Coven Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_wih_01_a.wpn_harpoon_gun_wih_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_wih_01_a_IconInv.wpn_harpoon_gun_wih_01_a_IconInv"
+  },
+  {
+    "Type": "PortableHarpoon",
+    "Name": "wpn_harpoon_gun_wth_01_a",
+    "LocalizedName": "Sea Dog Grapple Gun",
+    "ModelPath": "/Game/Models/Props/Weapons/wpn_harpoon_gun_wth_01_a.wpn_harpoon_gun_wth_01_a",
+    "MaterialPath": "",
+    "IconPath": "/Game/Textures/UI/Icons/GameObjects/Props/Weapons/PortableHarpoon/wpn_harpoon_gun_wth_01_a_IconInv.wpn_harpoon_gun_wth_01_a_IconInv"
+  }
+]
