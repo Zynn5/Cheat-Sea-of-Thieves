@@ -1,6 +1,6 @@
 # 🏴‍☠️ PrivateCheat
 
-Selected feature implementations, hooks, and cosmetic presets from a private *Sea of Thieves* internal project (`Xore`).
+Selected feature implementations, hooks, and cosmetic presets from a private *Sea of Thieves* internal project.
 
 > [!IMPORTANT]
 > **All features included in this repository are fully working and functional.**
